@@ -24,7 +24,18 @@ If the feature is properly accessible, you can simply use the keyboard brightnes
 
 <img width="297" alt="Screenshot 2023-03-13 at 12 18 14" src="https://user-images.githubusercontent.com/37590873/224687139-5494ee79-5f0e-42b8-a076-57885d9a22c7.png">
 
+## Customize XDR/HDR upscale calibration (advanced)
 
+The app can read the display's maximum luminance and automatically calibrate XDR/HDR upscaling feature accordingly to achieve maximum brightness. You can also customize the upscaling level on third party HDR displays.
 
+### Dynamic calibration of upscaling level for Apple XDR displays
 
+_TODO_
 
+### Calibrating upscaling for third party HDR displays automatically and manually
+
+_TODO_
+
+## Additional settings that influence the availability and reachability of the XDR/HDR upscale feature  (advanced)
+
+_TODO_
