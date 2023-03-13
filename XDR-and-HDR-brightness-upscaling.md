@@ -28,13 +28,26 @@ More information about brightness control: [[Brightness Control]]
 
 ## How to enable XDR/HDR upscaling?
 
-If you are using an XDR or a third party HDR display in HDR mode, the feature is activated by default. If your third party HDR display is not in HDR mode, you need to enable HDR by clicking the `Enable HDR`:
+If you are using an XDR or a third party HDR display in HDR mode, the feature is enabled by default. If your third party HDR display is not in HDR mode, you need to enable HDR by clicking the `Enable HDR`:
 
 <img width="297" alt="Screenshot 2023-03-13 at 12 14 49" src="https://user-images.githubusercontent.com/37590873/224686446-e3a45529-f74a-479f-a677-a16cb625a6f5.png">
 
 If the feature is properly accessible, you can simply use the keyboard brightness controls and the slider as usual - the brightness range is automatically extended. You can confirm this by looking at the brightness percentage shown in the slider which should reach beyond 100%:
 
 <img width="297" alt="Screenshot 2023-03-13 at 12 18 14" src="https://user-images.githubusercontent.com/37590873/224687139-5494ee79-5f0e-42b8-a076-57885d9a22c7.png">
+
+### Manually enable/disable the feature
+
+You can manually enable/disable the feature (if available) under :gear (`Settings`) > `Displays`:
+
+<img width="400" alt="Screenshot 2023-03-13 at 14 17 46" src="https://user-images.githubusercontent.com/37590873/224713311-2aaedc2d-fd78-480a-a855-e0c9644f2778.png">
+<img width="400" alt="Screenshot 2023-03-13 at 14 17 50" src="https://user-images.githubusercontent.com/37590873/224713322-d0feb744-45fb-463b-b1e7-a3c49e325532.png">
+
+Note: the setting is worded slightly differently for XDR and third party HDR displays.
+
+### Reasons why XDR/HDR upscaling might not be available for a display
+
+_TODO_
 
 ## Customize XDR/HDR upscale calibration (advanced)
 
