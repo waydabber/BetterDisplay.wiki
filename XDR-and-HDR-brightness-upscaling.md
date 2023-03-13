@@ -2,7 +2,7 @@ _(This entry is under construction)_
 
 The XDR/HDR upscaling feature lets you to increase your display's brightness beyond the standard 100% limit (which corresponds to the maximum SDR - Standard Dynamic Range - brightness of your display).
 
-💰 **This feature requires a Pro license.**
+💰 **This feature requires a [[Pro license|Getting a Pro License]].**
 
 ## Compatibility
 
@@ -13,6 +13,18 @@ The feature is compatible with the following Macs:
 - Any HDR capable third party display in HDR mode
 
 In case of third party HDR displays, at least a VESA DisplayHDR 600 or equivalent is recommended for meaningful results (works best on newer display techs - mini-LED etc).
+
+## How to use XDR/HDR upscaling?
+
+You can simply adjust the display brightness as usual - when the feature is available, the brightness range should extend to the upscaled maximum brightness.
+
+The brightness can be adjusted using the following methods:
+
+- Application brightness slider
+- Native Apple Keyboard brightness keys (once you set up Accessibility permissions)
+- Custom keyboard shortcuts
+
+More information about brightness control: [[Brightness Control]]
 
 ## How to enable XDR/HDR upscaling?
 
