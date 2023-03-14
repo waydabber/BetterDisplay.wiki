@@ -2,11 +2,11 @@ BetterDisplay gives you both HiDPI resolutions when it is unavailable and flexib
 
 > 💰 This feature requires a [[Pro license|Getting a Pro License]].
 > 
-> ❓ The article reflects app version v1.4.2
+> ❓ The article reflects app version v1.4.6 (screenshots may be older)
 >
 > 🚧 This Guide entry is under construction
 
-Some Macs have issues with custom resolutions. Apple Silicon Macs notoriously don't allow sub-4K resolution displays to have HiDPI ("Retina") resolutions even though some 1440p display would greatly benefit from having a HiDPI "Retina" mode. On other Macs the resolution options for wide displays are too constrained.
+Some Macs have issues with custom resolutions. Apple Silicon Macs notoriously don't allow sub-4K resolution displays to have HiDPI ("Retina") resolutions even though some 1440p display would greatly benefit from having a HiDPI "Retina" mode _(Update: the latest app version v1.4.6 enables some HiDPI resolution by default on these displays on Ventura 13.2 or later without any special configuration)_. On other Macs the resolution options for wide displays are too constrained.
 
 BetterDisplay solves the problem by **unlocking your screens making them fully scalable natively while providing a nice HiDPI resolution slider to freely scale the desktop size**. Also available is the option to create a flexible virtual "dummy" displays that support an unprecedented range of Retina resolutions. You can then utilize this dummy display as a mirror source for your display achieving any HiDPI resolution or for other purposes.
 
@@ -19,7 +19,7 @@ To enable the native smooth scaling feature:
 3. Navigate to the `Displays` section,
 4. Enable the `Edit the default system configuration of this display` feature under the display you want to make scalable, 
 5. Enable the `Set up native smooth resolution scaling` option just below it as it appears.
-6. You can also open `Show advanced settings for native smooth scaling` and enable `Add a near-native HiDPI variant for the native resolution` as well.
+6. You can also open `Show advanced settings for native smooth scaling` and enable `Add a near-native HiDPI variant for the native resolution` as well - _NOTE: this is not required for app versions since 1.4.3 and Ventura 13.2 or later_
 7. If you did this for all the relevant displays, click on the `Apply Changes` button at the bottom of the screen.
 8. Enter your administrator level credentials and then reboot.
 9. After reboot, use the resolution sliders in the app menu to scale the desktop.
