@@ -14,13 +14,17 @@ To start the app in Safe Mode, simply hold the SHIFT key during you launch the a
 
 The app confirms safe mode by showing this dialog:
 
+<div align="center">
 <img width="328" alt="Screenshot 2023-03-14 at 12 55 25" src="https://user-images.githubusercontent.com/37590873/224993441-a6e43e6b-0403-4846-8d3d-e7d36c27f7a8.png">
+</div>
 
 ## Simple app reset
 
 You can simply reset the app settings by opening app `Settings` > `Advanced` > `Reset App Settings`. This should delete all custom settings, remove all dummies and reset the app as if it was freshly installed.
 
-<img width="942" alt="Screenshot 2023-03-14 at 12 53 14" src="https://user-images.githubusercontent.com/37590873/224992992-ada28a2c-62b0-45fb-b810-7ad22a809cf1.png">
+<div align="center">
+<img width="600" alt="Screenshot 2023-03-14 at 12 53 14" src="https://user-images.githubusercontent.com/37590873/224992992-ada28a2c-62b0-45fb-b810-7ad22a809cf1.png">
+</div>
 
 This reset will not remove license files, so you don't have to activate the app again.
 
