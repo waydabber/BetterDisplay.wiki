@@ -59,6 +59,8 @@ You can manually enable/disable the feature (if available) under :gear (`Setting
 
 Note: the setting is worded slightly differently for XDR and third party HDR displays.
 
+<!--
+
 ### Reasons why XDR/HDR upscaling might not be available for a display
 
 _TODO_
@@ -110,3 +112,5 @@ _TODO_
 ## Hardware safety considerations, battery impact
 
 _TODO_
+
+-->
