@@ -16,6 +16,10 @@ The feature is compatible with the following Macs:
 
 In case of third party HDR displays, at least a VESA DisplayHDR 600 or equivalent is recommended for meaningful results (works best on newer display techs - mini-LED etc).
 
+<div align="center">
+<img width="600" alt="screenshot" src="https://user-images.githubusercontent.com/37590873/196447617-eb386296-9937-4762-b6b4-513ad0e06b66.png">
+</div>
+
 ## How to use XDR/HDR upscaling?
 
 You can simply adjust the display brightness as usual - when the feature is available, the brightness range should extend to the upscaled maximum brightness.
@@ -23,8 +27,10 @@ You can simply adjust the display brightness as usual - when the feature is avai
 The brightness can be adjusted using the following methods:
 
 - Application brightness slider
-- Native Apple Keyboard brightness keys (once you set up Accessibility permissions)
+- Native Apple Keyboard brightness keys
 - Custom keyboard shortcuts
+
+Important: to use the native Apple Keyboard brightness screens, you need to set up Accessibility permissions to the app under System Settings.
 
 More information about brightness control: [[Brightness Control]]
 
@@ -32,18 +38,24 @@ More information about brightness control: [[Brightness Control]]
 
 If you are using an XDR or a third party HDR display in HDR mode, the feature is enabled by default. If your third party HDR display is not in HDR mode, you need to enable HDR by clicking the `Enable HDR`:
 
+<div align="center">
 <img width="297" alt="Screenshot 2023-03-13 at 12 14 49" src="https://user-images.githubusercontent.com/37590873/224686446-e3a45529-f74a-479f-a677-a16cb625a6f5.png">
+</div>
 
 If the feature is properly accessible, you can simply use the keyboard brightness controls and the slider as usual - the brightness range is automatically extended. You can confirm this by looking at the brightness percentage shown in the slider which should reach beyond 100%:
 
+<div align="center">
 <img width="297" alt="Screenshot 2023-03-13 at 12 18 14" src="https://user-images.githubusercontent.com/37590873/224687139-5494ee79-5f0e-42b8-a076-57885d9a22c7.png">
+</div>
 
 ### Manually enable/disable the feature
 
 You can manually enable/disable the feature (if available) under :gear (`Settings`) > `Displays`:
 
+<div align="center">
 <img width="400" alt="Screenshot 2023-03-13 at 14 17 46" src="https://user-images.githubusercontent.com/37590873/224713311-2aaedc2d-fd78-480a-a855-e0c9644f2778.png">
 <img width="400" alt="Screenshot 2023-03-13 at 14 17 50" src="https://user-images.githubusercontent.com/37590873/224713322-d0feb744-45fb-463b-b1e7-a3c49e325532.png">
+</div>
 
 Note: the setting is worded slightly differently for XDR and third party HDR displays.
 
