@@ -63,3 +63,9 @@ To help with mouse cursor related macOS bugs when a virtual screen is mirrored, 
 - If you find that your new dummy or dummy mirror is not located where you actually want it to be relative to your other displays, you can easily move around a display using `Settings` > `Move Next to ...` from the app menu.
 - You can configure both mirroring, main status, resolution and everything else in System Settings the old fashioned way as well. If you are not using Pro, you need to use System Settings to set up mirroring.
 </details>
+
+## More about HiDPI, scaling, text clarity
+
+For a detailed explanation on how resolutions and resolution scaling works on macOS and why do some people have issues with text clarity, read this entry:
+
+- [[MacOS scaling, HiDPI, LoDPI explanation]]
