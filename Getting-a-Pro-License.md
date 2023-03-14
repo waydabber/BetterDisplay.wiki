@@ -1,0 +1,26 @@
+You can support development by purchasing a BetterDisplay Pro license directly in the app. Just navigate to `Settings` (gear icon) > `Pro` and click on `Buy BetterDisplay Pro` and follow the checkout instructions.
+
+<img width="942" alt="Screenshot 2023-03-14 at 13 23 07" src="https://user-images.githubusercontent.com/37590873/224999893-21115744-6b04-43aa-a001-723e4e3e8905.png">
+
+Please note that even if you don't buy the app, you can still use many of the features for free (if you are a non-business user).
+_Note: a web-based checkout option will be available soon._
+
+### Price of the Pro license
+
+The **price of a Pro license is $15 / €15** (Sales Tax and VAT may apply).
+
+### Specifying currency, tax amount, VAT number and business details
+
+Currency and tax level vary by location. You can customize your location during the checkout process and the displayed price will update accordingly.
+
+If you are a business user, you can enter your VAT ID (EU businesses) and business details to get a proper invoice and for tax reclamation purposes (price may update to a VAT-deduced amount depending on location).
+
+### License Terms & Conditions, Refund Policy
+
+Please make an informed purchase decision! The app comes with a generous 14 day unlimited trial (starts when the app is first opened) and several truly useful free features (for personal use only - business users are required to purchase a license) even after the trial is over - this gives ample time and opportunity before a purchase to evaluate the app. Because of this, as a general rule, purchases are final, refund is not available.
+
+For more information on licensing, trial, prices and refund, please read the [License Terms & Conditions and Refund Policy](https://github.com/waydabber/BetterDisplay/discussions/739)!
+
+### Privacy Policy
+
+For information about data handled by the app and privacy, please read the app's [Privacy Policy](https://github.com/waydabber/BetterDisplay/discussions/1658)!
