@@ -132,10 +132,6 @@ BetterDisplay allows you to disable EDR mode even when XDR upscaling is enabled.
 
 _TODO_
 
-## Hardware brightness control and upscaling
-
-_TODO_
-
 ### XDR displays: Apple brightness control and upscaling
 
 _TODO_
@@ -173,10 +169,32 @@ When the software based slider is used, you need to set the brightness slider to
 
 By default, on Apple XDR displays the app uses the combined slider for upscaling and HDR displays in HDR mode use a non-combined, software-only slider (as most third party HDR capable displays don't properly support DDC brightness in HDR mode - this can be overwritten however as some do provide proper support).
 
-<!--
-
 ### Making sure display shows unclipped HDR content when using keyboard control
 
-_TODO_
+When using keyboard controls, it might be difficult to discern whether the current brightness settings induce HDR clipping or not. To help with this, BetterDisplay has two features:
 
+- Intermediate keyboard/OSD step at neutral settings
+- Extra OSD icon for dimming and upscaling
+
+These settings can be enabled/disabled under `Settings` > `Advanced`:
+
+<div align="center">
+<img width="600" alt="Screenshot 2023-03-15 at 17 35 57" src="https://user-images.githubusercontent.com/37590873/225379268-27edacca-3151-4fc3-9143-7e61d5126cf1.png">
+</div>
+
+#### Intermediate keyboard/OSD step at neutral settings
+
+When HDR upscaling is enabled while hardware brightness control is disabled, the app uses a continuous brightness scale between zero and the calibrated max upscale value. Due to this the neutral setting (100% brightness, when on-screen HDR content is unclipped) might not fall to an OSD chiclet boundary which makes it attainable via the the shortcut keys. To fix this the an additional mid-chiclet step at 100% brightness is inserted when this option is enabled (this is the default).
+
+#### Extra OSD icon for dimming and upscaling
+
+With this setting enabled (by default it is disabled), the app briefly show an upward (XDR/HDR upscaling) or downward (software dimming) pointing chevron OSD icon when the brightness is adjusted via the keyboard for a display. When the chevron symbol is not shown, the brightness change does not cause HDR clipping (note: other color adjustments might still cause HDR content to clip). The feature is compatible with combined brightness control or colortable dimming with intermediate neutral OSD step enabled.
+
+<div align="center">
+<img width="227" alt="219006703-cb317d20-85b1-476a-a61d-d9801ed111f1" src="https://user-images.githubusercontent.com/37590873/225382267-978aebed-8177-45a7-967b-d97954e0d81f.png">
+</div>
+
+<!--
+### Other factors that clip HDR content at SDR levels
 -->
+
