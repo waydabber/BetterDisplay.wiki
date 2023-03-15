@@ -29,7 +29,7 @@ Please make an informed purchase decision! The app comes with a generous 14 day 
 
 For more information on licensing, trial, prices and refund, please read the [License Terms & Conditions and Refund Policy](https://github.com/waydabber/BetterDisplay/discussions/739)!
 
-### Transferring a license to a new computer
+## Transferring a license to a new computer
 
 When you transfer to a computer, it is best to deactivate the license on the old computer before transfer (especially if Migration Assistant is used) and then activate the license on the new computer after the transfer. You can deactivate the license by clicking on the `Deactivate License` button under Settings/Pro:
 
