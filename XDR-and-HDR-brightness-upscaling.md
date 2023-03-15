@@ -157,6 +157,10 @@ _TODO_
 
 -->
 
-## Hardware safety considerations, battery impact
+## Software/hardware safety considerations
 
-_TODO_
+The XDR/HDR upscaling feature does not use any special hacks or undocumented APIs and does not circumvent any protection (software or hardware) put into place by Apple to protect the display against any kind of damage (head, overvoltage etc). In XDR upscale mode, the app simply presents the screen as a bright HDR image which in compliance with how the display was made to work. Apple's displays have built-in heat sensors and protections and they are designed to withstand even direct exposure to sunlight. You can use the feature with a complete peace of mind.
+
+### Battery impact
+
+The XDR upscaling feature has an impact on battery life - for a small amount of perceived brightness increase more and more extra juice is needed as brightness goes up. This is not an issue when the system is connected to a power source, however when on Battery, please keep in mind that using the feature will draw more power than usual, so use the feature accordingly. This is (most probably) the sole reason why Apple does not allow the XDR screen's brightness to set beyond 500 nits as a standard macOS feature.
