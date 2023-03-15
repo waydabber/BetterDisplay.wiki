@@ -23,7 +23,7 @@ Currency and tax level vary by location. You can customize your location during 
 
 If you are a business user, you can enter your VAT ID (EU businesses) and business details to get a proper invoice and for tax reclamation purposes (price may update to a VAT-deduced amount depending on location).
 
-## License Terms & Conditions, Refund Policy
+### License Terms, Refunds
 
 Please make an informed purchase decision! The app comes with a generous 14 day unlimited trial (starts when the app is first opened) and several truly useful free features (for personal use only - business users are required to purchase a license) even after the trial is over - this gives ample time and opportunity before a purchase to evaluate the app. Because of this, as a general rule, purchases are final, refund is not available.
 
