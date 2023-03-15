@@ -59,6 +59,14 @@ You can manually enable/disable the feature (if available) under :gear (`Setting
 
 Note: the setting is worded slightly differently for XDR and third party HDR displays.
 
+## Software/hardware safety considerations
+
+The XDR/HDR upscaling feature does not use any special hacks or undocumented APIs and does not circumvent any protection (software or hardware) put into place by Apple to protect the display against any kind of damage (head, overvoltage etc). In XDR upscale mode, the app simply presents the screen as a bright HDR image which in compliance with how the display was made to work. Apple's displays have built-in heat sensors and protections and they are designed to withstand even direct exposure to sunlight. You can use the feature with a complete peace of mind.
+
+### Battery impact
+
+The XDR upscaling feature has an impact on battery life - for a small amount of perceived brightness increase more and more extra juice is needed as brightness goes up. This is not an issue when the system is connected to a power source, however when on Battery, please keep in mind that using the feature will draw more power than usual, so use the feature accordingly. This is (most probably) the sole reason why Apple does not allow the XDR screen's brightness to set beyond 500 nits as a standard macOS feature.
+
 ## Troubleshooting
 
 If the feature is not working as expected, there are some things to check.
@@ -82,7 +90,7 @@ The following settings need to be enabled for the feature to work and be easily 
 <img width="600" alt="Screenshot 2023-03-15 at 13 16 55" src="https://user-images.githubusercontent.com/37590873/225306661-2b624b2b-13e3-4827-9951-26ae117335da.png">
 </div>
 
-### HDR upscaling calibration
+## HDR upscaling calibration - advanced reading
 
 For third party display the app tries to automatically calibrate HDR upscaling to match the peak HDR brightness levels reported by the display. However this might not be accurate at all times. If you feel the app is not utilizing all the brightness headroom available with your display, you can manually calibrate the upscaling levels under `Settings` > `Displays` > `Calibrate HDR upscaling`.
 
@@ -98,7 +106,11 @@ During calibration a slider and a control image appears which will help you in t
 
 For added accuracy, you can check your white saturation levels using relevant [display test patterns](http://www.lagom.nl/lcd-test/white.php).
 
-## The ambient light sensor and XDR upscaling
+### Dynamic calibration on Apple XDR displays
+
+On XDR displays manual calibration is not available as the reported brightness levels are always accurate and the app dynamically recalculates the possible upscaling levels based on the available EDR headroom whenever panel brightness is changed (in this regard BetterDisplay is superior to some other upscaling implementations out there).
+
+## The ambient light sensor and XDR upscaling - advanced reading
 
 The app automatically disables the built-in ambient light sensor while XDR upscaling is actively used to prevent brightness to return to non-upscaled levels and re-enables it when the brightness is at or below 100% and the sensor was originally enabled.
 
@@ -115,19 +127,8 @@ BetterDisplay allows you to disable EDR mode even when XDR upscaling is enabled.
 </div>
 
 <!--
-## Customize XDR/HDR upscale calibration (advanced)
 
-The app can read the display's maximum luminance and automatically calibrate XDR/HDR upscaling feature accordingly to achieve maximum brightness. You can also customize the upscaling level on third party HDR displays.
-
-### Dynamic calibration of upscaling levels for Apple XDR displays
-
-_TODO_
-
-### Calibrating upscaling for third party HDR displays automatically and manually
-
-_TODO_
-
-## Upscaling and on-screen HDR content (advanced)
+## Upscaling and on-screen HDR content - advanced reading
 
 _TODO_
 
@@ -135,11 +136,7 @@ _TODO_
 
 _TODO_
 
-### Continuous XDR upscaling readiness
-
-_TODO_
-
-### DDC and upscaling
+## DDC and upscaling - advanced reading
 
 _TODO_
 
@@ -147,7 +144,7 @@ _TODO_
 
 _TODO_
 
-## Effect of various brightness slider settings to upscaling
+## Effect of various brightness slider settings to upscaling - advanced reading
 
 _TODO_
 
@@ -156,11 +153,3 @@ _TODO_
 _TODO_
 
 -->
-
-## Software/hardware safety considerations
-
-The XDR/HDR upscaling feature does not use any special hacks or undocumented APIs and does not circumvent any protection (software or hardware) put into place by Apple to protect the display against any kind of damage (head, overvoltage etc). In XDR upscale mode, the app simply presents the screen as a bright HDR image which in compliance with how the display was made to work. Apple's displays have built-in heat sensors and protections and they are designed to withstand even direct exposure to sunlight. You can use the feature with a complete peace of mind.
-
-### Battery impact
-
-The XDR upscaling feature has an impact on battery life - for a small amount of perceived brightness increase more and more extra juice is needed as brightness goes up. This is not an issue when the system is connected to a power source, however when on Battery, please keep in mind that using the feature will draw more power than usual, so use the feature accordingly. This is (most probably) the sole reason why Apple does not allow the XDR screen's brightness to set beyond 500 nits as a standard macOS feature.
