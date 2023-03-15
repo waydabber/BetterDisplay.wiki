@@ -92,7 +92,9 @@ For third party display the app tries to automatically calibrate HDR upscaling t
 
 During calibration a slider and a control image appears which will help you in the calibration process - the goal of calibration is to maximize brightness while avoiding white saturation crush.
 
-<img width="942" alt="Screenshot 2023-03-15 at 13 26 33" src="https://user-images.githubusercontent.com/37590873/225309271-b958ca5c-d1bd-419e-a769-69855273ab30.png">
+<div align="center">
+<img width="600" alt="Screenshot 2023-03-15 at 13 26 33" src="https://user-images.githubusercontent.com/37590873/225309271-b958ca5c-d1bd-419e-a769-69855273ab30.png">
+</div>
 
 For added accuracy, you can check your white saturation levels using relevant [display test patterns](http://www.lagom.nl/lcd-test/white.php).
 
