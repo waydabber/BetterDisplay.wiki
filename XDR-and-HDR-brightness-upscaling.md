@@ -90,7 +90,7 @@ The following settings need to be enabled for the feature to work and be easily 
 <img width="600" alt="Screenshot 2023-03-15 at 13 16 55" src="https://user-images.githubusercontent.com/37590873/225306661-2b624b2b-13e3-4827-9951-26ae117335da.png">
 </div>
 
-## HDR upscaling calibration - advanced reading
+## HDR upscaling calibration - _advanced reading_
 
 For third party display the app tries to automatically calibrate HDR upscaling to match the peak HDR brightness levels reported by the display. However this might not be accurate at all times. If you feel the app is not utilizing all the brightness headroom available with your display, you can manually calibrate the upscaling levels under `Settings` > `Displays` > `Calibrate HDR upscaling`.
 
@@ -110,7 +110,7 @@ For added accuracy, you can check your white saturation levels using relevant [d
 
 On XDR displays manual calibration is not available as the reported brightness levels are always accurate and the app dynamically recalculates the possible upscaling levels based on the available EDR headroom whenever panel brightness is changed (in this regard BetterDisplay is superior to some other upscaling implementations out there).
 
-## The ambient light sensor and XDR upscaling - advanced reading
+## The ambient light sensor and XDR upscaling - _advanced reading_
 
 The app automatically disables the built-in ambient light sensor while XDR upscaling is actively used to prevent brightness to return to non-upscaled levels and re-enables it when the brightness is at or below 100% and the sensor was originally enabled.
 
@@ -128,27 +128,54 @@ BetterDisplay allows you to disable EDR mode even when XDR upscaling is enabled.
 
 <!--
 
-## Upscaling and on-screen HDR content - advanced reading
+## Upscaling and brightness control methods
 
 _TODO_
 
-### Making sure display shows unclipped HDR content when using keyboard control
+## Hardware brightness control and upscaling
 
 _TODO_
 
-## DDC and upscaling - advanced reading
+### XDR displays: Apple brightness control and upscaling
 
 _TODO_
 
-### Hardware brightness control and upscaling
-
-_TODO_
-
-## Effect of various brightness slider settings to upscaling - advanced reading
+### Third party HDR displays: DDC brightness control and upscaling
 
 _TODO_
 
 ### Show subsliders for combined brightness control
+
+_TODO_
+
+-->
+
+## Upscaling and on-screen HDR content - _advanced reading_
+
+Due to technical reasons XDR/HDR upscaling (or color table based dimming) when active, on-screen HDR content is clipped at max SDR brightness. Because of this, if you are watching HDR content, you should set the display's brightness in a way that upscaling (and dimming) does not take effect.
+
+This is not a serious limitation as watching HDR content makes sense only if the display's brightness is properly set up anyway. For external displays it is generally recommended to have the panel brightness at 100% (most displays do not allow changing brightness in HDR mode) and HDR upscaling off. For Apple XDR displays it is recommended to set the display brightness around 75%-100% (75% might produce better results as gives more dynamic range for HDR content, but 100% is fine, this will make the SDR range of the image appear brighter).
+
+### Making sure display shows unclipped HDR content when using the app brightness slider
+
+The brightness slider clearly indicates when HDR content appears unclipped. If the combined brightness slider is shown, the slider will snap to a "Min HW" and "Max HW" value - these represent the low and high boundaries of the slider that uses solely hardware brightness control - in this range HDR content shows unclipped:
+
+<div align="center">
+<img width="297" alt="Screenshot 2023-03-15 at 17 21 04" src="https://user-images.githubusercontent.com/37590873/225374772-1cb0efb2-c882-4db2-9be4-431216b7ee3c.png">
+<img width="297" alt="Screenshot 2023-03-15 at 17 20 49" src="https://user-images.githubusercontent.com/37590873/225374764-e0b9ece1-3bbd-4e18-9016-77e2346b290f.png">
+</div>
+
+When the software based slider is used, you need to set the brightness slider to the 100% Neutral position to enjoy proper HDR content:
+
+<div align="center">
+<img width="297" alt="Screenshot 2023-03-15 at 17 24 55" src="https://user-images.githubusercontent.com/37590873/225375378-9f7cd3d5-1a5b-4058-8d75-18339b274ef9.png">
+</div>
+
+By default, on Apple XDR displays the app uses the combined slider for upscaling and HDR displays in HDR mode use a non-combined, software-only slider (as most third party HDR capable displays don't properly support DDC brightness in HDR mode - this can be overwritten however as some do provide proper support).
+
+<!--
+
+### Making sure display shows unclipped HDR content when using keyboard control
 
 _TODO_
 
