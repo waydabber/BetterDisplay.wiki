@@ -194,7 +194,12 @@ With this setting enabled (by default it is disabled), the app briefly show an u
 <img width="227" alt="219006703-cb317d20-85b1-476a-a61d-d9801ed111f1" src="https://user-images.githubusercontent.com/37590873/225382267-978aebed-8177-45a7-967b-d97954e0d81f.png">
 </div>
 
-<!--
 ### Other factors that clip HDR content at SDR levels
--->
 
+When the app restores neutral settings so HDR content is not clipped, there might be a very brief flash/flicker on screen especially in multi-monitor mode (it might affect all screens). Because of this, setting neutral can be turned off under `Settings` > `Advanced`. It is best to leave this setting as default, but if HDR accuracy is not a concern, it can be safely changed.
+
+<div align="center">
+<img width="600" alt="Screenshot 2023-03-15 at 18 01 03" src="https://user-images.githubusercontent.com/37590873/225385644-4b807eac-210c-4125-9870-3728e146803f.png">
+</div>
+
+Important note: HDR content is clipped when certain color adjustments are in place (sliders under app menu's `Image Adjustments` submenu) even when XDR/HDR upscaling is not utilized.
