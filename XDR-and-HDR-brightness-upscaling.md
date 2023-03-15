@@ -126,25 +126,37 @@ BetterDisplay allows you to disable EDR mode even when XDR upscaling is enabled.
 <img width="600" alt="Screenshot 2023-03-15 at 13 44 58" src="https://user-images.githubusercontent.com/37590873/225313202-61f4a7f6-da86-4982-be7b-c495e9255d31.png">
 </div>
 
-<!--
-
 ## Upscaling and brightness control methods
 
-_TODO_
+The app offers multiple brightness control methods.
 
-### XDR displays: Apple brightness control and upscaling
+- Software - color table manipulation - this must be enabled for the XDR/HDR upscale feature to work
+- Software - overlay dimming (this is used when color table manipulation is disabled) - this method is incompatible with XDR/HDR upscaling
+- Hardware - Apple control (for Apple displays) - this is not required, but is compatible with XDR upscaling and it is advised to have this turned on
+- Hardware - DDC brightness control (for third-party displays) - most third party HDR displays do not support DDC brightness in HDR mode properly. So while HDR upscaling is compatible with DDC brightness control, by default the app disables DDC brightness in HDR mode.
+- Combined brightness control - when both hardware (Apple or DDC) and software brightness control is enabled, combined brightness control can be enabled as well (this is the default setting). With combined brightness control the app attempts to provide the widest range of brightness/dimming control form zero (full black) to the maximum upscaled brightness via a single slider and via keyboard control.
 
-_TODO_
+If both hardware and software brightness controls are enabled while combined brightness is disabled, the app in certain situations shows multiple brightness sliders (separately for hardware and for software) depending on how the sliders are set up.
+
+_Note: The app signifies the current brightness control setting by varying brightness (sun) icons in the slider._
+
+The brightness range (brightness percentage limits) change depending on the active brightness control method.
+
+### Software (colortable) brightness control only
+
+> 🚧 Under construction
 
 ### Third party HDR displays: DDC brightness control and upscaling
 
-_TODO_
+> 🚧 Under construction
+
+### XDR displays: Apple brightness control and upscaling
+
+> 🚧 Under construction
 
 ### Show subsliders for combined brightness control
 
-_TODO_
-
--->
+> 🚧 Under construction
 
 ## Upscaling and on-screen HDR content - _advanced reading_
 
