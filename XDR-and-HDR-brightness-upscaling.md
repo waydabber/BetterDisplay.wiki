@@ -76,6 +76,7 @@ The following settings need to be enabled for the feature to work and be easily 
 <img width="600" alt="Screenshot 2023-03-15 at 13 16 55" src="https://user-images.githubusercontent.com/37590873/225306661-2b624b2b-13e3-4827-9951-26ae117335da.png">
 </div>
 
+<!--
 ## Customize XDR/HDR upscale calibration (advanced)
 
 The app can read the display's maximum luminance and automatically calibrate XDR/HDR upscaling feature accordingly to achieve maximum brightness. You can also customize the upscaling level on third party HDR displays.
@@ -120,8 +121,8 @@ _TODO_
 
 _TODO_
 
+-->
+
 ## Hardware safety considerations, battery impact
 
 _TODO_
-
--->
