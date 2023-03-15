@@ -28,3 +28,11 @@ If you are a business user, you can enter your VAT ID (EU businesses) and busine
 Please make an informed purchase decision! The app comes with a generous 14 day unlimited trial (starts when the app is first opened) and several truly useful free features (for personal use only - business users are required to purchase a license) even after the trial is over - this gives ample time and opportunity before a purchase to evaluate the app. Because of this, as a general rule, purchases are final, refund is not available.
 
 For more information on licensing, trial, prices and refund, please read the [License Terms & Conditions and Refund Policy](https://github.com/waydabber/BetterDisplay/discussions/739)!
+
+### Transferring a license to a new computer
+
+When you transfer to a computer, it is best to deactivate the license on the old computer before transfer (especially if Migration Assistant is used) and then activate the license on the new computer after the transfer. You can deactivate the license by clicking on the `Deactivate License` button under Settings/Pro:
+
+<div align="center">
+<img width="600" alt="Screenshot 2023-03-15 at 9 42 30" src="https://user-images.githubusercontent.com/37590873/225254868-5a28d2e0-ed2d-4b73-8b28-9a293af5285c.png">
+</div>
