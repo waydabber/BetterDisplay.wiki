@@ -59,12 +59,18 @@ You can manually enable/disable the feature (if available) under :gear (`Setting
 
 Note: the setting is worded slightly differently for XDR and third party HDR displays.
 
+## Troubleshooting
+
+If the feature is not working as expected, there are some things to check.
+
 ### What to check if XDR/HDR upscaling does not work
 
 - XDR/HDR upscaling requires Pro. If Pro is not activated and the trial period is over, upscaling will stop working.
 - The feature is compatible with Apple Silicon Macs only so it won't work on Intel.
 - Not all Apple made displays support upscaling - you need an Apple XDR display (built-in or external). Studio Display is not compatible.
 - Third party HDR displays must be in HDR mode for the feature to work.
+
+### Settings that must be enabled for the feature to be accessible
 
 The following settings need to be enabled for the feature to work and be easily accessible:
 
@@ -74,6 +80,36 @@ The following settings need to be enabled for the feature to work and be easily 
 
 <div align="center">
 <img width="600" alt="Screenshot 2023-03-15 at 13 16 55" src="https://user-images.githubusercontent.com/37590873/225306661-2b624b2b-13e3-4827-9951-26ae117335da.png">
+</div>
+
+### HDR upscaling calibration
+
+For third party display the app tries to automatically calibrate HDR upscaling to match the peak HDR brightness levels reported by the display. However this might not be accurate at all times. If you feel the app is not utilizing all the brightness headroom available with your display, you can manually calibrate the upscaling levels under `Settings` > `Displays` > `Calibrate HDR upscaling`.
+
+<div align="center">
+<img width="600" alt="Screenshot 2023-03-15 at 13 25 36" src="https://user-images.githubusercontent.com/37590873/225308430-19dfa89d-194a-4c8c-9131-113fc5f7ee3f.png">
+</div>
+
+During calibration a slider and a control image appears which will help you in the calibration process - the goal of calibration is to maximize brightness while avoiding white saturation crush.
+
+<img width="942" alt="Screenshot 2023-03-15 at 13 26 33" src="https://user-images.githubusercontent.com/37590873/225309271-b958ca5c-d1bd-419e-a769-69855273ab30.png">
+
+For added accuracy, you can check your white saturation levels using relevant [display test patterns](http://www.lagom.nl/lcd-test/white.php).
+
+## The ambient light sensor and XDR upscaling
+
+The app automatically disables the built-in ambient light sensor while XDR upscaling is actively used to prevent brightness to return to non-upscaled levels and re-enables it when the brightness is at or below 100% and the sensor was originally enabled.
+
+Despite the above, it is best to generally disable the ambient light sensor when XDR upscaling is used for Apple screens to avoid sudden CPU usage bumps on various unrelated applications every time the ambient light sensor changes brightness (it may do so constantly due to changing environmental factors, like moving clouds etc).
+
+Technical details: when XDR upscaling is enabled, the app puts the display into [Enhanced Dynamic Range - EDR - mode](https://developer.apple.com/documentation/metal/hdr_content/determining_support_for_edr_values?language=objc). This is normal and it happens every time a HDR content is rendered on an Apple display. However macOS has a unique feature - in EDR mode the OS sends notifications to all running applications that can potentially present HDR content on screen (Safari, etc) every time the XDR display's brightness level changes. The goal of the notification is to ask every app to update the tone-mapping of all on-screen content (a brightness level change modifies the current maximum SDR luminance, thus changing the amount of extra brightness headroom available for any HDR content to present beyond the maximum SDR brightness - the headroom is the luminance range between the current maximum SDR brightness - determined by the display brightness setting, usually 500 nits max - and the peak brightness of the display - typically 1600 nits max for the Liquid Retina XDR display). This however is a resource-intensive process, so these notifications tend to cause CPU spikes for all affected apps. This is why it is generally best to disable the ambient light sensor (which generates a lot of these notifications by frequently tinkering brightness just a little bit) when consuming HDR content or when XDR upscaling is enabled.
+
+### Continuous XDR upscaling readiness
+
+BetterDisplay allows you to disable EDR mode even when XDR upscaling is enabled. For this you need to uncheck `Enable Continuous XDR upscaling readiness` under `Settings` > `Advanced`. This will however make transition to upscaled brightness somewhat slow and choppy as the display needs to be put to EDR mode all the time and the brightness headroom must ramp-up properly for the upscaling feature to work with its full potential.
+
+<div align="center">
+<img width="600" alt="Screenshot 2023-03-15 at 13 44 58" src="https://user-images.githubusercontent.com/37590873/225313202-61f4a7f6-da86-4982-be7b-c495e9255d31.png">
 </div>
 
 <!--
@@ -94,10 +130,6 @@ _TODO_
 _TODO_
 
 ### Making sure display shows unclipped HDR content when using keyboard control
-
-_TODO_
-
-## Additional settings that influence the availability and reachability of the XDR/HDR upscale feature  (advanced)
 
 _TODO_
 
