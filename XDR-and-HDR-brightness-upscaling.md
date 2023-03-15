@@ -59,11 +59,22 @@ You can manually enable/disable the feature (if available) under :gear (`Setting
 
 Note: the setting is worded slightly differently for XDR and third party HDR displays.
 
-<!--
+### What to check if XDR/HDR upscaling does not work
 
-### Reasons why XDR/HDR upscaling might not be available for a display
+- XDR/HDR upscaling requires Pro. If Pro is not activated and the trial period is over, upscaling will stop working.
+- The feature is compatible with Apple Silicon Macs only so it won't work on Intel.
+- Not all Apple made displays support upscaling - you need an Apple XDR display (built-in or external). Studio Display is not compatible.
+- Third party HDR displays must be in HDR mode for the feature to work.
 
-_TODO_
+The following settings need to be enabled for the feature to work and be easily accessible:
+
+- The feature must be enabled (this is the default setting) for it to work.
+- For the feature to be easily accessible, `Combined brightness` must be enabled under the display in `Settings` > `Displays` (this is the default setting).
+- For the feature to work, `software-based video adjustments` must be enabled, as well as `color table manipulation` (these are all enabled by default).
+
+<div align="center">
+<img width="600" alt="Screenshot 2023-03-15 at 13 16 55" src="https://user-images.githubusercontent.com/37590873/225306661-2b624b2b-13e3-4827-9951-26ae117335da.png">
+</div>
 
 ## Customize XDR/HDR upscale calibration (advanced)
 
