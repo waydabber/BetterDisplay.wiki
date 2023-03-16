@@ -12,10 +12,10 @@ You can use the following payment options:
 
 - Credit/debit card
 - PayPal
-- Apple Pay
-- Google Pay
+- Apple Pay (requires Safari, not available in-app)
+- Google Pay (requires Google Chrome, not available in-app)
 
-_Note: Apple Pay and Google Pay are only available via the web based checkout at <b>[betterdisplay.pro/buy](https://betterdisplay.pro/buy)</b>._
+Update: CNY is now also enabled as currency, Alipay as payment option should be coming up (no ETA yet).
 
 ### Specifying currency, tax amount, VAT number and business details
 
