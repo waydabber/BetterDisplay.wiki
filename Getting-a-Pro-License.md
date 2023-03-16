@@ -4,7 +4,29 @@ You can support development by purchasing a BetterDisplay Pro license directly i
 <img width="600" alt="Screenshot 2023-03-14 at 13 23 07" src="https://user-images.githubusercontent.com/37590873/224999893-21115744-6b04-43aa-a001-723e4e3e8905.png">
 </div>
 
-After purchase, Paddle (the payment and license provider) will send you an email with the license number which you can use to activate the app. Upon successful activation the app gives a clear feedback and unlocks all Pro functionality:
+You can also use the web-based checkout at https://betterdisplay.pro/buy
+
+### Price of the Pro license
+
+The **price of a Pro license is $15 / €15** (Sales Tax and VAT may apply).
+
+### Specifying currency, tax amount, VAT number and business details
+
+Currency and tax level vary by location. You can customize your location during the checkout process and the displayed price will update accordingly.
+
+### Purchasing multiple licenses
+
+If you want to purchase multiple licenses, you can do so by specifying the number of licenses using the web based checkout process at https://betterdisplay.pro/buy
+
+After successfully completing the checkout process, Paddle will send you an email with the license codes specified during checkout.
+
+### Entering Business details and VAT number
+
+If you are a business user, you can enter your VAT ID (EU businesses) and business details during the checkout to get a proper invoice and for tax reclamation purposes (price may update to a VAT-deduced amount depending on location).
+
+## How to activate BetterDisplay Pro?
+
+Thank you for purchasing BetterDisplay Pro! After the purchase, Paddle (the payment and license provider) sends you an email to the address provided during checkout with the license number(s) which you can use to activate the app. Upon successful activation the app gives a clear feedback and unlocks all Pro functionality:
 
 <div align="center">
 <img width="600" alt="Screenshot 2023-03-14 at 13 28 16" src="https://user-images.githubusercontent.com/37590873/225001223-966be1c0-560e-43ee-8001-acbab87a84c0.png">
@@ -13,17 +35,7 @@ After purchase, Paddle (the payment and license provider) will send you an email
 Please note that even if you don't buy the app, you can still use many of the features for free (if you are a non-business user).
 _Note: a web-based checkout option will be available soon._
 
-## Price of the Pro license
-
-The **price of a Pro license is $15 / €15** (Sales Tax and VAT may apply).
-
-### Specifying currency, tax amount, VAT number and business details
-
-Currency and tax level vary by location. You can customize your location during the checkout process and the displayed price will update accordingly.
-
-If you are a business user, you can enter your VAT ID (EU businesses) and business details to get a proper invoice and for tax reclamation purposes (price may update to a VAT-deduced amount depending on location).
-
-### License Terms, Refunds
+## License Terms, Refunds
 
 Please make an informed purchase decision! The app comes with a generous 14 day unlimited trial (starts when the app is first opened) and several truly useful free features (for personal use only - business users are required to purchase a license) even after the trial is over - this gives ample time and opportunity before a purchase to evaluate the app. Because of this, as a general rule, purchases are final, refund is not available.
 
