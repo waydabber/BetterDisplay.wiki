@@ -14,8 +14,10 @@ You can use the following payment options:
 
 - Credit/debit card
 - PayPal
-- Apple Pay (available only via the web based checkout at <b>[betterdisplay.pro/buy](https://betterdisplay.pro/buy)</b>)
-- Google Pay (available only via the web based checkout at <b>[betterdisplay.pro/buy](https://betterdisplay.pro/buy)</b>)
+- Apple Pay
+- Google Pay
+
+_Note: Apple Pay and Google Pay are only available via the web based checkout at <b>[betterdisplay.pro/buy](https://betterdisplay.pro/buy)</b>._
 
 ### Specifying currency, tax amount, VAT number and business details
 
@@ -34,12 +36,12 @@ If you are a business user, you should enter your VAT ID (EU businesses) and bus
 You can enter your VAT ID once you provided your email address and country of origin during the checkout process:
 
 <div align="center">
-<img width="600" alt="vat" src="https://user-images.githubusercontent.com/37590873/225619009-915ac731-6e6d-4a61-b9cd-6f00f27f5d37.png">
+<img width="400" alt="vat" src="https://user-images.githubusercontent.com/37590873/225619009-915ac731-6e6d-4a61-b9cd-6f00f27f5d37.png">
 </div>
 
 ### Entering a coupon code
 
-If you received a coupon code from the developer (as an early backer of the project), you can enter it during checkout. On the web based checkout you can do so by clicking on the `Add discount` 
+If you received a coupon code from the developer (for example as an early backer of the project), you can enter it during checkout. On the web based checkout you can do so by clicking the `Add discount` or via the in-app purchase by clicking on the `Add Coupon` link _before_ selecting the payment method.
 
 ## How to activate BetterDisplay Pro?
 
