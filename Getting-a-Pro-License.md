@@ -6,9 +6,16 @@ You can support development by purchasing a BetterDisplay Pro license directly i
 
 You can also use the web-based checkout at <b>[betterdisplay.pro/buy](https://betterdisplay.pro/buy)</b>.
 
-### Price of the Pro license
+### Price of the Pro license and payment options
 
 The **price of a Pro license is $15 / €15** (Sales Tax and VAT may apply).
+
+You can use the following payment options:
+
+- Credit/debit card
+- PayPal
+- Apple Pay (available only via the web based checkout at <b>[betterdisplay.pro/buy](https://betterdisplay.pro/buy)</b>)
+- Google Pay (available only via the web based checkout at <b>[betterdisplay.pro/buy](https://betterdisplay.pro/buy)</b>)
 
 ### Specifying currency, tax amount, VAT number and business details
 
@@ -22,13 +29,17 @@ After successfully completing the checkout process, Paddle will send you an emai
 
 ### Entering Business details and VAT number
 
-If you are a business user, you should enter your VAT ID (EU businesses) and business details during the checkout to get a proper invoice and for tax reclamation purposes (price may update to a VAT-deduced amount depending on location).
+If you are a business user, you should enter your VAT ID (EU businesses) and business details during the checkout to get a proper invoice and for tax reclamation purposes (price may update to a VAT-deduced amount depending on location). This is possible both during the in-app purchase or the web based checkout process.
 
 You can enter your VAT ID once you provided your email address and country of origin during the checkout process:
 
 <div align="center">
 <img width="600" alt="vat" src="https://user-images.githubusercontent.com/37590873/225619009-915ac731-6e6d-4a61-b9cd-6f00f27f5d37.png">
 </div>
+
+### Entering a coupon code
+
+If you received a coupon code from the developer (as an early backer of the project), you can enter it during checkout. On the web based checkout you can do so by clicking on the `Add discount` 
 
 ## How to activate BetterDisplay Pro?
 
