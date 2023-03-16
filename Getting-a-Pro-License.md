@@ -22,7 +22,13 @@ After successfully completing the checkout process, Paddle will send you an emai
 
 ### Entering Business details and VAT number
 
-If you are a business user, you can enter your VAT ID (EU businesses) and business details during the checkout to get a proper invoice and for tax reclamation purposes (price may update to a VAT-deduced amount depending on location).
+If you are a business user, you should enter your VAT ID (EU businesses) and business details during the checkout to get a proper invoice and for tax reclamation purposes (price may update to a VAT-deduced amount depending on location).
+
+You can enter your VAT ID once you provided your email address and country of origin during the checkout process:
+
+<div align="center">
+<img width="600" alt="vat" src="https://user-images.githubusercontent.com/37590873/225619009-915ac731-6e6d-4a61-b9cd-6f00f27f5d37.png">
+</div>
 
 ## How to activate BetterDisplay Pro?
 
