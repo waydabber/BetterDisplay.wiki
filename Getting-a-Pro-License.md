@@ -45,7 +45,9 @@ If you received a coupon code from the developer (for example as an early backer
 
 ## How to activate BetterDisplay Pro?
 
-Thank you for purchasing BetterDisplay Pro! After the purchase, Paddle (the payment and license provider) sends you an email to the address provided during checkout with the license number(s) which you can use to activate the app. Upon successful activation the app gives a clear feedback and unlocks all Pro functionality:
+**Thank you for purchasing BetterDisplay Pro!** After the purchase, Paddle (the payment and license provider) sends you an email to the address provided during checkout with the license number(s) which you can use to activate the app under `Settings` > `Pro`. 
+
+Upon successful activation the app gives a clear feedback and unlocks all Pro functionality:
 
 <div align="center">
 <img width="600" alt="Screenshot 2023-03-14 at 13 28 16" src="https://user-images.githubusercontent.com/37590873/225001223-966be1c0-560e-43ee-8001-acbab87a84c0.png">
