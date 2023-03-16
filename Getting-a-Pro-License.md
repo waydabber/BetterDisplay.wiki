@@ -4,7 +4,7 @@ You can support development by purchasing a BetterDisplay Pro license directly i
 <img width="600" alt="Screenshot 2023-03-14 at 13 23 07" src="https://user-images.githubusercontent.com/37590873/224999893-21115744-6b04-43aa-a001-723e4e3e8905.png">
 </div>
 
-You can also use the web-based checkout at https://betterdisplay.pro/buy
+You can also use the web-based checkout at <b>[betterdisplay.pro/buy](https://betterdisplay.pro/buy)</b>.
 
 ### Price of the Pro license
 
@@ -16,7 +16,7 @@ Currency and tax level vary by location. You can customize your location during 
 
 ### Purchasing multiple licenses
 
-If you want to purchase multiple licenses, you can do so by specifying the number of licenses using the web based checkout process at https://betterdisplay.pro/buy
+If you want to purchase multiple licenses, you can do so by specifying the number of licenses using the web based checkout process at <b>[betterdisplay.pro/buy](https://betterdisplay.pro/buy)</b>.
 
 After successfully completing the checkout process, Paddle will send you an email with the license codes specified during checkout.
 
