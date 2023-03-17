@@ -14,8 +14,7 @@ You can use the following payment options:
 - PayPal
 - Apple Pay (requires Safari, not available in-app)
 - Google Pay (requires Google Chrome, not available in-app)
-
-Update: CNY is now also enabled as currency, Alipay as payment option should be coming up (no ETA yet).
+- Alipay (requires browser based checkout, country set to China)
 
 ### Specifying currency, tax amount, VAT number and business details
 
