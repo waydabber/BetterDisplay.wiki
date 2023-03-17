@@ -4,7 +4,7 @@ You can support development by purchasing a BetterDisplay Pro license at <b>[bet
 <img width="600" alt="Screenshot 2023-03-14 at 13 23 07" src="https://user-images.githubusercontent.com/37590873/224999893-21115744-6b04-43aa-a001-723e4e3e8905.png">
 </div>
 
-### Price of the Pro license and payment options
+### Price and payment options
 
 The **price of a Pro license is $15 / €15** (Sales Tax and VAT may apply).
 
