@@ -13,7 +13,7 @@ You can use the following payment options with in-app purchase:
 - **Credit/debit card**
 - **PayPal**
 
-The following additional options are available at <b>[betterdisplay.pro/buy](https://betterdisplay.pro/buy)</b>
+The following additional options are available at <b>[betterdisplay.pro/buy](https://betterdisplay.pro/buy)</b>:
 
 - **Apple Pay** (requires Safari, not available in-app)
 - **Google Pay** (requires Google Chrome, not available in-app)
