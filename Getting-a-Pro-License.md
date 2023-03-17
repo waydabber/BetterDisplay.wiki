@@ -8,13 +8,16 @@ You can support development by purchasing a BetterDisplay Pro license at <b>[bet
 
 The **price of a Pro license is $15 / €15** (Sales Tax and VAT may apply).
 
-You can use the following payment options:
+You can use the following payment options with in-app purchase:
 
-- Credit/debit card
-- PayPal
-- Apple Pay (requires Safari, not available in-app)
-- Google Pay (requires Google Chrome, not available in-app)
-- Alipay (requires browser based checkout, country set to China)
+- **Credit/debit card**
+- **PayPal**
+
+The following additional options are available at <b>[betterdisplay.pro/buy](https://betterdisplay.pro/buy)</b>
+
+- **Apple Pay** (requires Safari, not available in-app)
+- **Google Pay** (requires Google Chrome, not available in-app)
+- **Alipay** (requires browser based checkout, country set to China)
 
 ### Specifying currency, tax amount, VAT number and business details
 
