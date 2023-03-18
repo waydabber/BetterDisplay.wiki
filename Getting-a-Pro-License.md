@@ -1,4 +1,10 @@
-You can support development by purchasing a BetterDisplay Pro license at <b>[betterdisplay.pro/buy](https://betterdisplay.pro/buy)</b> or directly in the app - just navigate to `Settings` (gear icon) > `Pro` and click on `Buy BetterDisplay Pro` and follow the checkout instructions.
+You can support development by purchasing a BetterDisplay Pro license at <b>[betterdisplay.pro/buy](https://betterdisplay.pro/buy)</b>
+
+<div align="center">
+<a href="https://betterdisplay.pro/buy"><img width="400" alt="payment" src="https://user-images.githubusercontent.com/37590873/226107830-8570d4dd-fde3-463d-a1b6-738c42226102.png"></a>
+</div>
+
+You can also purchase Pro directly in the app - just navigate to `Settings` (gear icon) > `Pro` and click on `Buy BetterDisplay Pro` and follow the checkout instructions:
 
 <div align="center">
 <img width="600" alt="Screenshot 2023-03-14 at 13 23 07" src="https://user-images.githubusercontent.com/37590873/224999893-21115744-6b04-43aa-a001-723e4e3e8905.png">
