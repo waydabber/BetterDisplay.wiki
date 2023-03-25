@@ -36,6 +36,11 @@ To enable the native smooth scaling feature:
 - The slider 100% will be the `Default resolution` (on normally LoDPI display this tends to be the native resoltuion - which will mean the slider maxes out at 100%, on HiDPI display half of the native resolution - which will make the resolution slider max out at 200%). If you want to rescale the resolution slider, change the `Default resolution` to an accessible different resolution than it is set.
 - The maximum resolution that can be set for low PPI displays corresponds to the `Native panel pixel resolution` which is available only as normal resolution (not HiDPI). Converting the native resolution to HIDPI would not make sense (except for some special use cases like screenshot and accessibility zooming quality improvement) - for this or to achieve a higher-than-native-resolution scaling (for extra screen real estate) you can continue to use dummy mirroring.
 - The **maximum horizontal pixel count is constrained on the entry-level M1 configurations to 6K** (on M1 Pro/Max/Ultra to 8K) which might pose an issue to ultra-wide display users trying to go beyond a certain horizontal resolution.
+- On some displays (like some Intel iMacs) the native resolution is not reported by the OS (a resolution of 0 x 0 shows up). This causes issues with native smooth scaling. In order to make the feature work, you need to manually set the native panel pixel resolution which is 4096x2304 for a 21.5" 4K Intel iMac and 5120x2880 for 27" Intel 5K iMac. This [issue](https://github.com/waydabber/BetterDisplay/issues/1688) will be fixed in an upcoming update.
+
+<div align="center">
+<img width="600" alt="Screenshot 2023-03-25 at 8 41 42" src="https://user-images.githubusercontent.com/37590873/227704353-3d75bd7f-233b-419d-bb7d-f2c72d12ffe1.png">
+</div>
 
 ## Scaled HiDPI resolutions with dummy mirroring
 
