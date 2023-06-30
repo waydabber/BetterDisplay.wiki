@@ -39,6 +39,14 @@ To enable the native smooth scaling feature:
 - On some displays (like some Intel iMacs) the native resolution is not reported by the OS (a resolution of 0 x 0 shows up). This causes issues with native smooth scaling. In order to make the feature work, you need to manually set the native panel pixel resolution which is 4096x2304 for a 21.5" 4K Intel iMac and 5120x2880 for 27" Intel 5K iMac. This [issue](https://github.com/waydabber/BetterDisplay/issues/1688) will be fixed in an upcoming update.
 
 <div align="center">
+
+<img width="858" alt="Screenshot 2023-06-30 at 17 23 47" src="https://github.com/waydabber/BetterDisplay/assets/37590873/9d19a1b1-8706-45c3-9003-b494c4e63b37">
+
+</div>
+
+Or in one of the older v1.x versions:
+
+<div align="center">
 <img width="600" alt="Screenshot 2023-03-25 at 8 41 42" src="https://user-images.githubusercontent.com/37590873/227704353-3d75bd7f-233b-419d-bb7d-f2c72d12ffe1.png">
 </div>
 
