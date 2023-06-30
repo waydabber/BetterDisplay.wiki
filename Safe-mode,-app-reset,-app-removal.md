@@ -1,6 +1,6 @@
 Sometimes you might run into problems. There are times when you just want to start things over...
 
-> ❓ The article reflects app version v1.4.6
+> ❓ The article reflects app version v2.0.2
 
 If you encounter any issues, you can try the following (in this order):
 
