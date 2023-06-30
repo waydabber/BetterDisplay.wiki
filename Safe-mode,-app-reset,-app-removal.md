@@ -33,7 +33,7 @@ This reset will not remove license files, so you don't have to activate the app 
 You can reset BetterDisplay and all associated settings and system changes and remove all traces of the app in the following manner:
 
 1. Close the app
-2. Open Terminal and run the following command: `defaults delete me.waydabber.BetterDummy` - this will remove app settings.
+2. Open Terminal and run the following command: `defaults delete me.waydabber.BetterDummy` for v1.x or `defaults delete pro.betterdisplay.BetterDisplay` for v2.x - this will remove app settings.
 3. Navigate to your computer's `/Library/Preferences` folder in Finder and remove the file `com.apple.windowserver.displays.plist`
 4. Navigate to your user's `~/Library/Preferences/ByHost` folder in Finder and remove every file that starts with `com.apple.windowserver` - steps 3 and 4 will reset the display layout configuration.
 5. Navigate to your computer's `/Library/ColorSync/Profiles/Displays` folder and remove all files - this will reset ColorSync data for all previous dummies (you might want to preserve profiles of real displays files if they are not an auto-generated one - usually they are so it is easier to just delete everything there).
