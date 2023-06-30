@@ -16,16 +16,21 @@ To enable the native smooth scaling feature:
 
 1. Start the app and open the app menu (locate the BetterDisplay icon in the menu bar).
 2. Open `Settings` (the gear icon at the bottom of the menu).
-3. Navigate to the `Displays` section,
-4. Enable the `Edit the default system configuration of this display` feature under the display you want to make scalable, 
-5. Enable the `Set up native smooth resolution scaling` option just below it as it appears.
-6. You can also open `Show advanced settings for native smooth scaling` and enable `Add a near-native HiDPI variant for the native resolution` as well - _NOTE: this is not required for app versions since 1.4.3 and Ventura 13.2 or later_
-7. If you did this for all the relevant displays, click on the `Apply Changes` button at the bottom of the screen.
-8. Enter your administrator level credentials and then reboot.
-9. After reboot, use the resolution sliders in the app menu to scale the desktop.
+3. Navigate to the `Displays` section and select the desired display,
+4. Enable the `Edit the default system configuration of this display model` feature under the display you want to make scalable, 
+5. Enable the `Enable smooth scaling` option just below it as it appears.
+6. If you did this for all the relevant displays, click on the `Apply` button in the red area that appears when the changes are made.
+7. Enter your administrator level credentials and then reboot.
+8. After reboot, use the resolution sliders in the app menu to scale the desktop.
 
 <div align="center">
-<img width="600" alt="config" src="https://user-images.githubusercontent.com/37590873/196440045-cf721f83-3f8b-461b-a123-e50d0ae589fa.png">
+<img width="700" alt="Screenshot 2023-06-30 at 17 23 47" src="https://github.com/waydabber/BetterDisplay/assets/37590873/ce44a1ee-2e2c-4efc-9f48-84e9112eccfd">
+</div>
+
+The interface looks differently in older (v1.x) app versions:
+
+<div align="center">
+<img width="700" alt="config" src="https://user-images.githubusercontent.com/37590873/196440045-cf721f83-3f8b-461b-a123-e50d0ae589fa.png">
 </div>
 
 ### Notes and troubleshooting...
@@ -39,9 +44,7 @@ To enable the native smooth scaling feature:
 - On some displays (like some Intel iMacs) the native resolution is not reported by the OS (a resolution of 0 x 0 shows up). This causes issues with native smooth scaling. In order to make the feature work, you need to manually set the native panel pixel resolution which is 4096x2304 for a 21.5" 4K Intel iMac and 5120x2880 for 27" Intel 5K iMac. This [issue](https://github.com/waydabber/BetterDisplay/issues/1688) will be fixed in an upcoming update.
 
 <div align="center">
-
-<img width="858" alt="Screenshot 2023-06-30 at 17 23 47" src="https://github.com/waydabber/BetterDisplay/assets/37590873/9d19a1b1-8706-45c3-9003-b494c4e63b37">
-
+<img width="600" alt="Screenshot 2023-06-30 at 17 23 47" src="https://github.com/waydabber/BetterDisplay/assets/37590873/9d19a1b1-8706-45c3-9003-b494c4e63b37">
 </div>
 
 Or in one of the older v1.x versions:
