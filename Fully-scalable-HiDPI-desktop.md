@@ -44,13 +44,13 @@ The interface looks differently in older (v1.x) app versions:
 - On some displays the native resolution is not reported properly by the OS. This causes issues with native smooth scaling. In order to make the feature work, you need to manually set the native panel pixel resolution.
 
 <div align="center">
-<img width="858" alt="Screenshot 2023-06-30 at 17 29 34" src="https://github.com/waydabber/BetterDisplay/assets/37590873/84a00afa-c41a-49ad-99eb-a0820dbf07c7">
+<img width="700" alt="Screenshot 2023-06-30 at 17 29 34" src="https://github.com/waydabber/BetterDisplay/assets/37590873/84a00afa-c41a-49ad-99eb-a0820dbf07c7">
 </div>
 
 The interface looks differently in older (v1.x) app versions:
 
 <div align="center">
-<img width="600" alt="Screenshot 2023-03-25 at 8 41 42" src="https://user-images.githubusercontent.com/37590873/227704353-3d75bd7f-233b-419d-bb7d-f2c72d12ffe1.png">
+<img width="700" alt="Screenshot 2023-03-25 at 8 41 42" src="https://user-images.githubusercontent.com/37590873/227704353-3d75bd7f-233b-419d-bb7d-f2c72d12ffe1.png">
 </div>
 
 ## Scaled HiDPI resolutions with virtual screen (dummy) mirroring
