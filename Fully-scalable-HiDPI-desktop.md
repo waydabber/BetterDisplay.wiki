@@ -27,10 +27,19 @@ To enable the native smooth scaling feature:
 <img width="700" alt="Screenshot 2023-06-30 at 17 23 47" src="https://github.com/waydabber/BetterDisplay/assets/37590873/ce44a1ee-2e2c-4efc-9f48-84e9112eccfd">
 </div>
 
-The interface looks differently in older (v1.x) app versions:
-
+<details>
+<summary>The interface looks differently in older (v1.x) app versions</summary>
 <div align="center">
 <img width="700" alt="config" src="https://user-images.githubusercontent.com/37590873/196440045-cf721f83-3f8b-461b-a123-e50d0ae589fa.png">
+</div>
+</details>
+
+After setting the feature up, you should be able to flexibely scale the resolution like this:
+
+<div align="center">
+
+https://github.com/waydabber/BetterDisplay/assets/37590873/a55ad33c-0638-4858-a7ed-22878d1b4a67
+
 </div>
 
 ### Notes and troubleshooting...
@@ -47,11 +56,12 @@ The interface looks differently in older (v1.x) app versions:
 <img width="700" alt="Screenshot 2023-06-30 at 17 29 34" src="https://github.com/waydabber/BetterDisplay/assets/37590873/84a00afa-c41a-49ad-99eb-a0820dbf07c7">
 </div>
 
-The interface looks differently in older (v1.x) app versions:
-
+<details>
+<summary>The interface looks differently in older (v1.x) app versions</summary>
 <div align="center">
 <img width="700" alt="Screenshot 2023-03-25 at 8 41 42" src="https://user-images.githubusercontent.com/37590873/227704353-3d75bd7f-233b-419d-bb7d-f2c72d12ffe1.png">
 </div>
+</details>
 
 ## Scaled HiDPI resolutions with virtual screen (dummy) mirroring
 
