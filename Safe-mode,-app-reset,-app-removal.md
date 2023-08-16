@@ -39,7 +39,7 @@ This reset will not remove license files, so you don't have to activate the app 
 You can reset BetterDisplay and all associated settings and system changes and remove all traces of the app in the following manner:
 
 1. Close the app
-2. Open Terminal and run the following command: `defaults delete me.waydabber.BetterDummy` for v1.x or `defaults delete pro.betterdisplay.BetterDisplay` for v2.x - this will remove app settings.
+2. Open Terminal and run the following command: `defaults delete pro.betterdisplay.BetterDisplay` for app version v2.x (or: defaults delete me.waydabber.BetterDummy` for v1.x or) - this will remove app settings.
 3. Navigate to your computer's `/Library/Preferences` folder in Finder and remove the file `com.apple.windowserver.displays.plist`
 4. Navigate to your user's `~/Library/Preferences/ByHost` folder in Finder and remove every file that starts with `com.apple.windowserver` - steps 3 and 4 will reset the display layout configuration.
 5. Navigate to your computer's `/Library/ColorSync/Profiles/Displays` folder and remove all files - this will reset ColorSync data for all previous dummies (you might want to preserve profiles of real displays files if they are not an auto-generated one - usually they are so it is easier to just delete everything there).
@@ -47,3 +47,5 @@ You can reset BetterDisplay and all associated settings and system changes and r
 7. Navigate to your user's  `~/Library/Application Support` folder and remove the folder `BetterDummy` - this will delete all licensing data (if you simply want to reset the app or purchased Pro and want to reinstall the app in the future, skip this step). Make sure you have the license key stored somewhere safe as after this step you'll need to enter this again and activate the app.
 8. Move the BetterDisplay app to the Trash and then empty the Trash (if you simply wanted to reset the app, skip this step).
 9. Restart your Mac
+
+If any of the folders or files mentioned in one of the steps don't exist on your system, you can skip that step and move on to the next.
