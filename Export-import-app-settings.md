@@ -8,11 +8,11 @@ You can use the following Terminal command to export app settings:
 
 `defaults export pro.betterdisplay.BetterDisplay ~/Desktop/BetterDisplay.plist`
 
-This command creates a file named `BetterDisplay.plist` on the desktop.
+This command creates a file named `BetterDisplay.plist` on the desktop which contains the exported app settings.
 
 ## Importing settings
 
-The following command can be used to import app settings from an existing configuration file (provided that a `BetterDisplay.plist` file is located on the Desktop):
+The following command can be used to import app settings from an existing configuration file (provided that a `BetterDisplay.plist` file is located on the Desktop containing exported app settings):
 
 `defaults import pro.betterdisplay.BetterDisplay ~/Desktop/BetterDisplay.plist`
 
