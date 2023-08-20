@@ -56,7 +56,7 @@ If you received a coupon code from the developer (for example as an early backer
 Upon successful activation the app gives a clear feedback and unlocks all Pro functionality:
 
 <div align="center">
-<img width="600" alt="Screenshot 2023-03-14 at 13 28 16" src="https://user-images.githubusercontent.com/37590873/225001223-966be1c0-560e-43ee-8001-acbab87a84c0.png">
+<img width="600" alt="Screenshot 2023-08-20 at 16 05 10" src="https://github.com/waydabber/BetterDisplay/assets/37590873/6f13395c-29d0-450b-b7f1-6e4955b2ca4d">
 </div>
 
 Please note that even if you don't buy the app, you can still use many of the features for free (if you are a non-business user).
@@ -72,4 +72,6 @@ For more information on licensing, trial, prices and refund, please read the [Li
 
 When you transfer to a computer, it is best to deactivate the license on the old computer before transfer (especially if Migration Assistant is used) and then activate the license on the new computer after the transfer. You can deactivate the license by clicking on the `Deactivate License` button under Settings/Pro:
 
-<img width="810" alt="Screenshot 2023-08-20 at 16 03 03" src="https://github.com/waydabber/BetterDisplay/assets/37590873/8f362675-416e-49f3-9df0-7f7cd5176911">
+<div align="center">
+<img width="600" alt="Screenshot 2023-08-20 at 16 05 10" src="https://github.com/waydabber/BetterDisplay/assets/37590873/1c71cd48-27d9-4622-8cac-9b981192da4a">
+</div>
