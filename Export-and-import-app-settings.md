@@ -28,3 +28,7 @@ The commands are somewhat similar:
 
 `defaults export me.waydabber.BetterDummy ~/Desktop/BetterDisplay.plist`
 `defaults import me.waydabber.BetterDummy ~/Desktop/BetterDisplay.plist`
+
+### Settings version compatibility
+
+Settings file format of major app versions are incompatible (you can't import v1.x app settings to v2.x version or in reverse). It is not recommended to import the exported settings of a newer app version for an older app version even when the main version is the same.
