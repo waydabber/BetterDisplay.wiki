@@ -42,7 +42,7 @@ If you are a business user, you should enter your VAT ID (EU businesses) and bus
 You can enter your VAT ID once you provided your email address and country of origin during the checkout process:
 
 <div align="center">
-<img width="400" alt="vat" src="https://user-images.githubusercontent.com/37590873/225619009-915ac731-6e6d-4a61-b9cd-6f00f27f5d37.png">
+<img width="550" alt="Screenshot 2023-08-20 at 16 08 31" src="https://github.com/waydabber/BetterDisplay/assets/37590873/5665b3e0-d9f4-4fcf-89fe-3b50635aa892">
 </div>
 
 ### Entering a coupon code
