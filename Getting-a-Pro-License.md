@@ -12,7 +12,7 @@ You can also purchase Pro directly in the app - just navigate to `Settings` (gea
 
 ### Price and payment options
 
-The **price of a Pro license is $15 / €15** (Sales Tax and VAT may apply).
+The **price of a Pro license is $18 / €18** (Sales Tax and VAT may apply).
 
 You can use the following payment options with in-app purchase:
 
