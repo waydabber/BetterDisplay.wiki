@@ -72,6 +72,4 @@ For more information on licensing, trial, prices and refund, please read the [Li
 
 When you transfer to a computer, it is best to deactivate the license on the old computer before transfer (especially if Migration Assistant is used) and then activate the license on the new computer after the transfer. You can deactivate the license by clicking on the `Deactivate License` button under Settings/Pro:
 
-<div align="center">
-<img width="600" alt="Screenshot 2023-03-15 at 9 42 30" src="https://user-images.githubusercontent.com/37590873/225254868-5a28d2e0-ed2d-4b73-8b28-9a293af5285c.png">
-</div>
+<img width="810" alt="Screenshot 2023-08-20 at 16 03 03" src="https://github.com/waydabber/BetterDisplay/assets/37590873/8f362675-416e-49f3-9df0-7f7cd5176911">
