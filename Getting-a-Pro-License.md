@@ -75,3 +75,7 @@ When you transfer to a computer, it is best to deactivate the license on the old
 <div align="center">
 <img width="600" alt="Screenshot 2023-08-20 at 16 05 10" src="https://github.com/waydabber/BetterDisplay/assets/37590873/1c71cd48-27d9-4622-8cac-9b981192da4a">
 </div>
+
+### Licenses and BetterDisplay app versions
+
+The same license code works for both the v1.x and v2.x app versions. If you purchase a license for one version, you automatically have access and can activate the other. This way you can upgrade to the v2.x version for free if you already purchased pro for the v1.x version - or you can downgrade to the v1.x version if you want to run the app on an older Mac that does not support the newer version.
