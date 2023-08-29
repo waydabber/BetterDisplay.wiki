@@ -82,6 +82,14 @@ Please note that the virtual screen mirroring method is a workaround and have so
 
 To help with mouse cursor related macOS bugs when a virtual screen is mirrored, you can go to `System Settings` > `Accessibility` > `Display` > `Pointer size` and slightly increase the pointer size above normal.
 
+### Getting 8K+ horizontal resolution on an ultra-wide display
+
+For some ultra-wide displays to get an ideal GUI size you need a horizontal resolution that goes beyond the maximum allowed width of 3860px HiDPI (8K framebuffer width) for the virtual screen when using mirroring or streaming. To achieve this, you need to enable the following setting:
+
+<img width="877" alt="Screenshot 2023-08-29 at 22 50 05" src="https://github.com/waydabber/BetterDisplay/assets/37590873/0bba3ff1-a6bc-4207-8751-701fd2982fcc">
+
+Please note that some apps (mostly those that use Apple's Mac Catalyst technology, including some first party apps) might crash or not rendered properly when the framebuffer resolution exceeds 8K!
+
 ### Notes and troubleshooting for the virtual screen mirroring method
   
 - Due to the finnicky nature of macOS display and mirror management, sometimes setting up the mirror fails or the mirror reverts to work 'the other way around' (namely instead of the virtual screen being mirrored to the display, the display is being mirrored to the virtual screen). In this case you should stop the mirroring (select `Mirror Target` > `Stop Mirroring`) and reconfigure the mirror under the virtual screen (dummy) in the display list `Mirror Target` > `Display Name`.
