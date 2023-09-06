@@ -8,7 +8,10 @@ With BetterDisplay you can use a streamed virtual screen to rotate your iPad Sid
 
 ## Setting up a virtual screen stream for Sidecar
 
-1. Connect your iPad as secondary Sidecar Display to your Mac (more info: https://support.apple.com/en-us/HT210380). Note: make sure you are not mirroring a display to your iPad but Sidecar is configured with the "Use As Separate Display" option in Control Center.
+1. Connect your iPad as secondary Sidecar Display to your Mac (more info: https://support.apple.com/en-us/HT210380). Please make sure of the following:
+- You are not mirroring a display to your iPad but Sidecar is configured with the "Use As Separate Display" option in Control Center.
+- Both Sideabar and Touchbar are set to "Hide"
+- Your iPad is not locked in portrait orientation (to prevent the Sidecar app rotation bug kicking in - the Sidecar app which meant to work only in landscape mode sometimes turns portrait cropping the screen).
 2. Under BetterDisplay's `Settings` > `Displays` > `Overview` click `Create New Virtual Screen…`
 
 <div align="center">
