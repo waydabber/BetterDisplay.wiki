@@ -4,7 +4,7 @@ BetterDisplay gives you both HiDPI resolutions when it is unavailable and flexib
 > 
 > 🆓 Some of the features described in this entry are free for personal use.
 > 
-> ❓ The article reflects app version v2.0.2 (some screenshots are from older versions)
+> ❓ The article reflects app version v2.0.9 (some screenshots are from older versions)
 
 Some Macs have issues with custom resolutions. Apple Silicon Macs notoriously don't allow sub-4K resolution displays to have HiDPI ("Retina") resolutions even though some 1440p display would greatly benefit from having a HiDPI "Retina" mode _(Update: the latest app version v1.4.6 enables some HiDPI resolution by default on these displays on Ventura 13.2 or later without any special configuration)_. On other Macs the resolution options for wide displays are too constrained.
 
