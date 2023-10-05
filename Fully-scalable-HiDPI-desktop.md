@@ -79,7 +79,9 @@ Follow these steps to do this:
 </div>
 
 <details>
-<summary>In older (v1.x) app versions the procedure is different:</summary>
+<summary>In older (v1.x) app versions the procedure is different</summary>
+
+For v1.x follow these steps:
 
 1. Start the app and locate the app menu (you'll see a BetterDisplay icon in the menu bar).
 2. In the app menu's Tools section locate the `Create New Dummy` in older app versions).
