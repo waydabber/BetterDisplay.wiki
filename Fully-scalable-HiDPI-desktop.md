@@ -65,22 +65,31 @@ https://github.com/waydabber/BetterDisplay/assets/37590873/a55ad33c-0638-4858-a7
 
 ## Scaled HiDPI resolutions with virtual screen (dummy) mirroring
 
-An alternative (for some scenarios the only valid) approach is to create a mirrored virtual screen (dummy) in order to use custom resolutions. This works for Sidecar and other non-native devices (like DisplayLink) and also enables scaling beyond the native resolution of the display panel on Apple Silicon (for added screen real estate).
+An alternative (for some scenarios the only valid) approach is to create a virtual screen and mirror or stream it to your real display in order to get custom resolutions. This works for Sidecar and other non-native devices (like DisplayLink) and also enables scaling beyond the native resolution of the display panel on Apple Silicon (for added screen real estate).
 
-You should only this method only if native smooth scaling does not work with your configuration as virtual screen (dummy) mirroring has some drawbacks (see details later).
+You should only this method only if native smooth scaling does not work with your configuration as both virtual screen mirroring and streaming has some drawbacks.
 
 Follow these steps to do this:
 
+1. Under `Settings` > `Displays` > `Overview` choose `Create New Virtual Screen...`
+2. Select the `Match aspect ratio of and associate to a display` option and choose either `Configure full screen stream to this display` or `Configure virtual screen mirroring` depending on whether you want to stream the contents of the virtual screen or mirror it to your real display.
+
+<div align="center">
+<img width="700" alt="Screenshot 2023-10-05 at 14 41 00" src="https://github.com/waydabber/BetterDisplay/assets/37590873/0de1c2f7-f455-45fb-b1e6-a2576e4815e4">
+</div>
+
+<details>
+<summary>In older (v1.x) app versions the procedure is different:</summary>
+
 1. Start the app and locate the app menu (you'll see a BetterDisplay icon in the menu bar).
-2. In the app menu's Tools section locate the `Create New Virtual Screen` option (or `Create New Dummy` in older app versions).
+2. In the app menu's Tools section locate the `Create New Dummy` in older app versions).
 3. Click on the `Create and Associate to...` option at the bottom that matches your display.
 4. Connect the created virtual screen and mirror it to the display.
+</details>
 
-It's that simple. Afterwards you should see your dummy mirrored to your display where you can use the slider to change the resolution quickly.
+Afterwards you should see your virtual screen streamed or mirrored to your display where you can use the slider to change the resolution quickly.
 
 Please note that the virtual screen mirroring method is a workaround and have some drawbacks compared to native smooth scaling - there might be sleep issues, color issues (flickering on some setups), mouse cursor related problems on Monterey 12.5 and beyond. Whenever possible, it is advised to use the native smooth scaling method.
-
-To help with mouse cursor related macOS bugs when a virtual screen is mirrored, you can go to `System Settings` > `Accessibility` > `Display` > `Pointer size` and slightly increase the pointer size above normal.
 
 ### Getting 8K+ horizontal resolution on an ultra-wide display
 
