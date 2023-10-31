@@ -95,7 +95,7 @@ Please note that the virtual screen mirroring method is a workaround and have so
 
 ### Getting 8K+ horizontal resolution on an ultra-wide display
 
-For some ultra-wide displays to get an ideal GUI size you need a horizontal resolution that goes beyond the maximum allowed width of 3860px HiDPI (8K framebuffer width) for the virtual screen when using mirroring or streaming. To achieve this, you need to enable the following setting:
+For some ultra-wide displays to get an ideal GUI size you need a horizontal resolution that goes beyond the maximum allowed width of 3840px HiDPI (8K framebuffer width) for the virtual screen when using mirroring or streaming (note: the maximum width limit is 3072px HiDPI for entry level Apple Silicon Macs - for Intel Macs it is model/GPU dependent). To achieve this, you need to enable the following setting:
 
 <div align="center">
 <img width="700" alt="Screenshot 2023-08-29 at 22 50 05" src="https://github.com/waydabber/BetterDisplay/assets/37590873/0bba3ff1-a6bc-4207-8751-701fd2982fcc">
