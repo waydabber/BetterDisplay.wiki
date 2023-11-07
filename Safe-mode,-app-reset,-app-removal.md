@@ -20,11 +20,9 @@ The app confirms safe mode by showing this dialog:
 
 ## Simple app reset
 
-You can simply reset the app settings by opening app `Settings` > `Advanced` > `Reset App Settings`. This should delete all custom settings, remove all dummies and reset the app as if it was freshly installed.
+You can simply reset the app settings by opening app `Application` > `Advanced settings & privacy` > `Reset App Settings...`. This should delete all custom settings, remove all dummies and reset the app as if it was freshly installed.
 
-<div align="center">
-<img width="600" alt="Screenshot 2023-06-30 at 14 40 21" src="https://github.com/waydabber/BetterDisplay/assets/37590873/f0d88520-bf21-4ef0-946e-29762add5f55">
-</div>
+<img width="934" alt="Screenshot 2023-11-07 at 12 03 58" src="https://github.com/waydabber/BetterDisplay/assets/37590873/4e4b9e8a-a5f8-404a-8bab-21f23d3ba53f">
 
 Or for version 1.x:
 
