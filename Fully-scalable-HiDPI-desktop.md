@@ -24,7 +24,7 @@ To enable the native smooth scaling feature:
 8. After reboot, use the resolution sliders in the app menu to scale the desktop.
 
 <div align="center">
-<img width="700" alt="Screenshot 2023-06-30 at 17 23 47" src="https://github.com/waydabber/BetterDisplay/assets/37590873/ce44a1ee-2e2c-4efc-9f48-84e9112eccfd">
+<img width="700" alt="1" src="https://github.com/waydabber/BetterDisplay/assets/37590873/eb9858cb-4a89-4fc2-84df-47df0fe08c71">
 </div>
 
 <details>
@@ -53,7 +53,7 @@ https://github.com/waydabber/BetterDisplay/assets/37590873/a55ad33c-0638-4858-a7
 - On some displays the native resolution is not reported properly by the OS. This causes issues with native smooth scaling. In order to make the feature work, you need to manually set the native panel pixel resolution.
 
 <div align="center">
-<img width="700" alt="Screenshot 2023-06-30 at 17 29 34" src="https://github.com/waydabber/BetterDisplay/assets/37590873/84a00afa-c41a-49ad-99eb-a0820dbf07c7">
+<img width="700" alt="2" src="https://github.com/waydabber/BetterDisplay/assets/37590873/2ac644c8-6fce-4fa2-bb09-940f3b5106e8">
 </div>
 
 <details>
@@ -75,7 +75,7 @@ Follow these steps to do this:
 2. Select the `Match aspect ratio of and associate to a display` option and choose either `Configure full screen stream to this display` or `Configure virtual screen mirroring` depending on whether you want to stream the contents of the virtual screen or mirror it to your real display.
 
 <div align="center">
-<img width="700" alt="Screenshot 2023-10-05 at 14 41 00" src="https://github.com/waydabber/BetterDisplay/assets/37590873/0de1c2f7-f455-45fb-b1e6-a2576e4815e4">
+<img width="700" alt="3" src="https://github.com/waydabber/BetterDisplay/assets/37590873/d1878df6-ecac-4a2f-8b5c-68f2ed21c561">
 </div>
 
 <details>
@@ -98,7 +98,7 @@ Please note that the virtual screen mirroring method is a workaround and have so
 For some ultra-wide displays to get an ideal GUI size you need a horizontal resolution that goes beyond the maximum allowed width of 3840px HiDPI (8K framebuffer width) for the virtual screen when using mirroring or streaming (note: the maximum width limit is 3072px HiDPI for entry level Apple Silicon Macs - for Intel Macs it is model/GPU dependent). To achieve this, you need to enable the following setting:
 
 <div align="center">
-<img width="700" alt="Screenshot 2023-08-29 at 22 50 05" src="https://github.com/waydabber/BetterDisplay/assets/37590873/0bba3ff1-a6bc-4207-8751-701fd2982fcc">
+<img width="700" alt="4" src="https://github.com/waydabber/BetterDisplay/assets/37590873/0990f114-6210-4d16-8441-30a49575892d">
 </div>
 
 Please note that some apps (mostly those that use Apple's Mac Catalyst technology, including some first party apps) might crash or not rendered properly when the framebuffer resolution exceeds 8K!
