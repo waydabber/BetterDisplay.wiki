@@ -1,3 +1,5 @@
+> ❗**Due to an ongoing GitHub issue, Wiki images might not appear properly. Thank you for your patience!**
+
 You can support development by purchasing a BetterDisplay Pro license at <b>[betterdisplay.pro/buy](https://betterdisplay.pro/buy)</b>
 
 <div align="center">
