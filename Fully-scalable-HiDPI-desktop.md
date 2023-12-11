@@ -1,3 +1,5 @@
+> ❗**Due to an ongoing GitHub issue, Wiki images might not appear properly. Thank you for your patience!**
+
 BetterDisplay gives you both HiDPI resolutions when it is unavailable and flexible scaling for your displays (so you are not constrained to the 3-6 default resolution option macOS typically offers by default).
 
 > 💰 Some of the features described in this entry require a [[Pro license|Getting a Pro License]].
