@@ -1,3 +1,5 @@
+> ❗**Due to an ongoing GitHub issue, Wiki images might not appear properly. Thank you for your patience!**
+
 The XDR/HDR upscaling feature lets you to increase your display's brightness beyond the standard 100% limit (which corresponds to the maximum SDR - Standard Dynamic Range - brightness of your display).
 
 > 💰 This feature requires a [[Pro license|Getting a Pro License]].
