@@ -1,3 +1,5 @@
+> ❗**Due to an ongoing GitHub issue, Wiki images might not appear properly. Thank you for your patience!**
+
 Sometimes you might run into problems. There are times when you just want to start things over...
 
 > ❓ The article reflects app version v2.0.2
