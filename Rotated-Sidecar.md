@@ -33,7 +33,7 @@ With BetterDisplay you can use a streamed virtual screen to rotate your iPad Sid
 
 After the operation a streamed image of a newly created virtual screen called `Virtual - Sidecar Display` should appear on your Sidecar display.
 
-### Configuring resolution, rotation after creating the `Virtual - Sidecar Display` display
+## Configuring resolution, rotation after creating the `Virtual - Sidecar Display` display
 
 - If you want to change the resolution of the streamed image on the Sidecar display, you can do so by using the resolution slider under `Virtual - Sidecar Display` in the app menu. Make sure you are not using the `Sidecar Display`'s resolution slider (changing that does not make sense as `Sidecar Display` is receiving the screen of the display named `Virtual - Sidecar Display`).
 - You can also change the orientation of `Virtual - Sidecar Display` by clicking on the `Rotated Orientation` option (this switches between Portrait and Landscape).
@@ -52,7 +52,7 @@ You can discard the streamed virtual screen configuration any time by selecting 
 <img width="419" alt="Screenshot 2023-08-31 at 09 28 07" src="https://github.com/waydabber/BetterDisplay/assets/37590873/0aa94b4c-d411-41b9-90e0-bec815664edd">
 </div>
 
-### Troubleshooting
+## Troubleshooting
 
 - If you encounter performance issues, make sure you are using a wired connection (highly recommended) or appropriately fast Wi-Fi connection for virtual screen streaming.
 - You might find that the mouse is not rotated or cannot interact with the content on the Sidecar display. The reason for this is when you stream the contents of a virtual screen to the Sidecar, both displays remain in the display layout. This means you can move the mouse to the Sidecar (stream target) screen as well as the virtual screen. If you move it to the Sidecar (stream target) screen, the mouse will not be rotated and will hover over the streamed content only, not interacting with it. You need to move the mouse to the virtual screen (stream source) in order to interact with the content on the virtual screen. The simplest solution is to rearrange the displays in the display layout in a way that the virtual screen will be located next to the primary screen while the Sidecar display should be put farthest or located to a corner in the layout so the mouse does not wander over easily.
