@@ -44,7 +44,7 @@ After the operation a streamed image of a newly created virtual screen called `V
 <img width="300" alt="Screenshot 2023-08-31 at 09 26 07" src="https://github.com/waydabber/BetterDisplay/assets/37590873/b517dfbd-715b-4a45-8824-462ff4aab638">
 </div>
 
-### Discarding the `Virtual - Sidecar Display` display and removing the sidecar rotated setup
+## Discarding the `Virtual - Sidecar Display` display and removing the sidecar rotated setup
 
 You can discard the streamed virtual screen configuration any time by selecting `Discard Virtual Screen` under the app menu's `Virtual - Sidecar Display` > `Manage Virtual Screen` (or under `Settings` > `Displays` > `Virtual - Sidecar Display` > `Discard…`)
 
