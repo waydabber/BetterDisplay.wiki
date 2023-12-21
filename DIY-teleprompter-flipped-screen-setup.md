@@ -31,7 +31,7 @@ With BetterDisplay you can use a streamed virtual screen to flip your display. T
 6. Click `Create Virtual Screen`. After the operation a streamed image of a newly created virtual screen called `Virtual - Sidecar Display` should appear on your Sidecar display.
 7. In the app menu, under the created virtual screen's `Stream Virtual Screen` menu, use the `Flip` controls to flip the display's content so the content is displayed appropriately on your teleprompter setup.
 
-### Troubleshooting
+## Troubleshooting
 
 - If you encounter performance issues with your iPad teleprompter, make sure you are using a wired connection (highly recommended) or appropriately fast Wi-Fi connection for virtual screen streaming.
 - You might find that the mouse is not flipped or cannot interact with the content on the Sidecar display. The reason for this is when you stream the contents of a virtual screen to an other display, both displays remain in the display layout. This means you can move the mouse to the real (stream target) display as well as the virtual screen. If you move it to the real (stream target) display, the mouse will not be flipped and will hover over the streamed content only, not interacting with it. You need to move the mouse to the virtual screen (stream source) in order to interact with the content on the virtual screen. The simplest solution is to rearrange the displays in the display layout in a way that the virtual screen will be located next to the primary screen while the real display should be put farthest or located to a corner in the layout so the mouse does not wander over easily.
