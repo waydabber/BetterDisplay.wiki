@@ -8,4 +8,4 @@ As of version v2.2.0 BetterDisplay provides various app integration options.
 
 ---
 
-> 🚧 This entry is a placeholder and is under construction.
+> 🚧 This entry is a placeholder and is under construction. For upcoming integration features in v2.2.0 (currently under development) see this list: https://github.com/waydabber/BetterDisplay/issues?q=is%3Aissue+sort%3Aupdated-desc+label%3Aintegration
