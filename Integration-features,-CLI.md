@@ -146,7 +146,17 @@ Features can be addressed using the parameter `feature`. Multiple features can b
 
 ---
 
-## OSD notification integration
+## DistributedNotificationCenter based integration with third party apps
+
+BetterDisplay can be integrated to third party apps using macOS notification dispatch system.
+
+### Information for developers
+
+> 🚧 Although the feature is available and working, this section of the wiki is still under construction. Also, a reference implementation will be available sometime in the future. If you are interested as a developer and would like to integrate your app with BetterDisplay in some way, please go to the app's Discord channel and contact @waydabber for more information!
+
+---
+
+## OSD notification dispatch integration
 
 BetterDisplay can send notifications to third party applications that can then use this information to present an alternate OSD GUI for the app. Such a feature is implemented in [MediaMate](https://wouter01.github.io/MediaMate/) from version 3.0 and newer.
 
