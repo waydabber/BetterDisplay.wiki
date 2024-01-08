@@ -8,6 +8,139 @@ As of version v2.2.0 BetterDisplay provides various app integration options.
 
 ---
 
-> 🚧 This entry is a placeholder and is under construction. 
-
 For upcoming integration features in v2.2.0 (currently under development) see this list: https://github.com/waydabber/BetterDisplay/issues?q=is%3Aissue+sort%3Aupdated-desc+label%3Aintegration
+
+---
+
+## General overview and syntax
+
+The app supports the following integration methods:
+
+- Command line integration
+- Custom URL schema based integration
+- HTTP integration
+- Notification based integration - for more details on this, see: https://betterdisplay.pro/integration
+
+The various integration methods can be separately enabled and disabled under Settings in the application UI.
+
+An integration command might receive one or more operations and zero or more parameters. A parameter might or might not have a value associated with it.
+
+### Syntax for command line integration:
+
+`./BetterDisplay operation [operation] [-parameter[=value]] [-parameter[=value]]`
+
+The app binary `BetterDisplay` is available in the installed macOS app bundle (the full path when installed under `Applications` is `/Applications/BetterDisplay.app/Contents/MacOS/BetterDisplay`).
+
+Example (sets the brightness of a display with the name `MyDisplay` to 80%):
+
+`./BetterDisplay set name=MyDisplay feature=brightness value=0.8`
+
+### Syntax for custom URL schema integration:
+
+`BetterDisplay://operation/[operation/ (...)][?parameter[=value]][&parameter[=value]]`
+
+Example (raw URL and scripted access using `open` command with proper scaping):
+
+`BetterDisplay://set?name=MyDisplay&feature=brightness&value=0.8`
+`open BetterDisplay://set\?name=MyDisplay\&feature=brightness\&value=0.8`
+
+To safeguard access, a special token can optionally be defined in Settings which must then be present in the URL via a `token=` parameter. The custom URL schema integration supports x-callback-url to report back success or error and results. More information: https://x-callback-url.com/specification/
+
+### Syntax for HTTP based integration:
+
+`http://<hostname>:55777/command/[command/][?parameter[=value]][&parameter[=value]]`
+
+Example (raw URL and scripted access using `curl` command with proper scaping):
+
+`http://localhost:55777/set?name=MyDisplay&feature=brightness&value=0.8`
+`curl http://localhost:55777/set\?name=MyDisplay\&feature=brightness\&value=0.8`
+
+The listening port can be customized under Settings. Example uses local access via `localhost` - use the appropriate hostname with remote calls. To safeguard access, a special token can optionally be defined in Settings which must then be present in the URL via a `token=` parameter.
+
+## Operations
+
+Operations define how a command will be interpreted. Some operations can be combined (for example `set` or `toggle` with `get` to both set and get a value.
+
+- `perform` - Perform a command. Used for features that do not expect any value.
+- `set` - Sets a value. Can be used for features that excpect a value to set.
+- `get` - Gets a value. Useful for features that can report some kind of value (and optionally minimum and maximum values for features where a range makes sense).
+- `toggle` - Toggle a bool value. Can be used for on/off (togglable) features.
+- `help` - Provides help about general usage or a specified operation, feature or parameter.
+
+## Parameters
+
+Parameters affect how an operation is carried out. Some parameters can be mixed with each other.
+
+- `feature` - Specifies the feature that is being accessed by the command. Addressing a feature.
+- `tagID` - Identify a device via the display's tagID which is a BetterDisplay provided unique numeric ID specific to this app installation. Display identification.
+- `UUID` - Identify a device via the display's UUID assigned by this macOS installation. Display identification.
+- `displayID` - Identify a device using the displayID issued by macOS. This ID might change from time-to-time. Display identification.
+- `name` - Identify a device using its displayed name in BetterDisplay. Display identification.
+- `nameLike` - Identify a device using a part of its displayed name in BetterDisplay (case insensitive). Display identification.
+- `originalName` - Identify a device using its name in BetterDisplay. Display identification.
+- `originalNameLike` - Identify a device using a part of its name in BetterDisplay (case insensitive). Display identification.
+- `productName` - Identify a device using its product name (as recorded in the display EDID). Display identification.
+- `productNameLike` - Identify a device using a part of its name (as recorded in the display EDID, case insensitive). Display identification.
+- `vendor` - Identify a device using its vendor code (numeric value). Display identification.
+- `model` - Identify a device using its model number. Display identification.
+- `serial` - Identify a device using its serial number. Display identification.
+- `alphanumericSerial` - Identify a device using its alphanumerical serial identifier. Display identification.
+- `yearOfManufacture` - Identify a device using the year of manufacture. Display identification.
+- `weekOfManufacture` - Identify a device using the week of manufacture. Display identification.
+- `registryLocation` - Identify a device using its I/O registry location string. Display identification.
+- `displayWithMouse` - Identify the display with mouse. Display identification.
+- `displayWithFocus` - Identify the display with the focused window. Display identification.
+- `value` - Provides value when required for a feature or operation. Depending on the feature, the value may be an integer number, real number, percentage, `on` or `off` (for togglable features) or string (text). Providing or getting a value.
+- `offset` - Provides an offset value (positive or negative) for features where it makes sense (these usually expect some real number or percentage as value). For example, providing `-10%` will decrease the value of a feature (let's say `brightness`) by 10%. Providing or getting a value.
+- `min` - If added, the `get` operation will return the minimum value if it makes sense for the accessed feature. Providing or getting a value.
+- `max` - If added, the `get` operation will return the maximum value if it makes sense for the accessed feature. Providing or getting a value.
+- `nope` - Help is not available for this operation.
+
+## Features
+
+Features can be addressed using the parameter `feature`. Multiple features can be addressed (by separating them via a comma). In this case the relevant operations will apply to them all.
+
+- `brightness` - Brightness. Selects the most appropriate brightness control method if more than one is available. A contiguous range of values are accepted. Device (display) specific feature.
+- `combinedBrightness` - Combined brightness (hardware + software). Should only be used if auto-selection using `brightness` is not adequate. A contiguous range of values are accepted. Device (display) specific feature.
+- `hardwareBrightness` - Hardware brightness (DDC or Apple). Should only be used if auto-selection using `brightness` is not adequate. A contiguous range of values are accepted. Device (display) specific feature.
+- `softwareBrightness` - Software brightness/dimming. Should only be used if auto-selection using `brightness` is not adequate. A contiguous range of values are accepted. Device (display) specific feature.
+- `volume` - Volume. Affects only devices with hardware volume control (DDC volume). A contiguous range of values are accepted. Device (display) specific feature.
+- `hardwareContrast` - Hardware contrast. Works on displays with DDC contrast control. A contiguous range of values are accepted. Device (display) specific feature.
+- `redHardwareBlackLevel` - Hardware black level for RGB red component. Works on displays with proper DDC control. A contiguous range of values are accepted. Device (display) specific feature.
+- `greenHardwareBlackLevel` - Hardware black level for RGB green component. Works on displays with proper DDC control. A contiguous range of values are accepted. Device (display) specific feature.
+- `blueHardwareBlackLevel` - Hardware black level for RGB blue component. Works on displays with proper DDC control. A contiguous range of values are accepted. Device (display) specific feature.
+- `redHardwareGain` - Hardware video gain for RGB red component. Works on displays with proper DDC control. A contiguous range of values are accepted. Device (display) specific feature.
+- `greenHardwareGain` - Hardware video gain for RGB green component. Works on displays with proper DDC control. A contiguous range of values are accepted. Device (display) specific feature.
+- `blueHardwareGain` - Hardware video gain for RGB blue component. Works on displays with proper DDC control. A contiguous range of values are accepted. Device (display) specific feature.
+- `gain` - Software video gain. Works on displays with color table manipulation support. Pro feature. A contiguous range of values are accepted. Device (display) specific feature.
+- `gamma` - Software gamma. Works on displays with color table manipulation support. Pro feature. A contiguous range of values are accepted. Device (display) specific feature.
+- `rGamma` - Software gamma for RGB red component. Works on displays with color table manipulation support. Pro feature. A contiguous range of values are accepted. Device (display) specific feature.
+- `gGamma` - Software gamma for RGB green component. Works on displays with color table manipulation support. Pro feature. A contiguous range of values are accepted. Device (display) specific feature.
+- `bGamma` - Software gamma for RGB blue component. Works on displays with color table manipulation support. Pro feature. A contiguous range of values are accepted. Device (display) specific feature.
+- `temperature` - Software color temperature. Works on displays with color table manipulation support. Pro feature. A contiguous range of values are accepted. Device (display) specific feature.
+- `contrast` - Software contrast. Works on displays with color table manipulation support. A contiguous range of values are accepted. Device (display) specific feature.
+- `underscan` - Underscan. Works on displays with backling framebuffers that have underscan control support. A contiguous range of values are accepted. Device (display) specific feature.
+- `rotation` - Display rotation. Valid values are `0`, `90`, `180`, `270`. Works on display framebuffers with rotation support. Pro feature. Specific values must be provided. Device (display) specific feature.
+- `favoriteMode` - Set display mode to the one recorded in the specified favorite slot. Valid values are `1` to `5`. Pro feature. Specific values must be provided. Device (display) specific feature.
+- `saveFavoriteMode` - Records current display mode to a specified favorite slot. Valid values are `1` to `5`. Pro feature. Specific values must be provided. Device (display) specific feature.
+- `mute` - Display mute. Works on devices with volume control (DDC volume and optionally DDC mute). Bool value (`on` or `off`) must be specified. Device (display) specific feature.
+- `hardwareBacklight` - Turns Hardware backlight on or off. Works on displays with backlight technology and proper DDC support. Bool value (`on` or `off`) must be specified. Device (display) specific feature.
+- `hiDPI` - Turns HiDPI rendering on or off. Works with resolutions that have both LoDPI and HiDPI alternatives. Bool value (`on` or `off`) must be specified. Device (display) specific feature.
+- `hdr` - Turns HDR mode on or off. Requires third party HDR capable display. Pro feature. Bool value (`on` or `off`) must be specified. Device (display) specific feature.
+- `connected` - Soft-connects or disconnects a display. Requires a display with connection management capable connection. Pro feature. Bool value (`on` or `off`) must be specified. Device (display) specific feature.
+- `autoBrightness` - Turns auto brightness on or off. Requires an Apple display. Bool value (`on` or `off`) must be specified. Device (display) specific feature.
+- `notch` - Turns the Apple Liquid Retina Display "ears" and "notch" area on or off. Requires a compatible display and works with certain resolutions only that have notched and notchless alternatives. Pro feature. Bool value (`on` or `off`) must be specified. Device (display) specific feature.
+- `main` - Sets a display as a main display (unsetting is only possible by designating an other display as main) or get its main status. Bool value (`on` or `off`) must be specified. Device (display) specific feature.
+- `hardwarePowerOff` - Turns a display off. Requires a DDC compatible external display that supports this feature. Command, no value must be specified. Device (display) specific feature.
+- `hardwareFactoryReset` - Reset factory settings for a display. Requires a DDC compatible external display that supports this feature. Command, no value must be specified. Device (display) specific feature.
+- `resetColorAdjustments` - Reset software color adjustments. Requires a display with color table manipulation support. Command, no value must be specified. Device (display) specific feature.
+- `reinitialize` - Reinitialize display connection and reload custom configuration. Works with natively connected displays with EDID. Command, no value must be specified. Device (display) specific feature.
+- `nightShiftValue` - Specifies Night Shift value. Pro feature. A contiguous range of values are accepted. Not a device (display) specific feature.
+- `nightShift` - Turns Night Shift on or off. Pro feature. Bool value (`on` or `off`) must be specified. Not a device (display) specific feature.
+- `trueTone` - Turns True Tone on or off. Pro feature. Bool value (`on` or `off`) must be specified. Not a device (display) specific feature.
+- `darkMode` - Turns Dark Mode on or off. Pro feature. Bool value (`on` or `off`) must be specified. Not a device (display) specific feature.
+- `disableNightShiftInHDR` - Toggles the feature on or off that toggles Night Shift when an external display is put to HDR or SDR mode using the app. Pro feature. Bool value (`on` or `off`) must be specified. Not a device (display) specific feature.
+- `reconfigure` - Redetect/reconfigure displays. Command, no value must be specified. Not a device (display) specific feature.
+- `disconnectAllButMain` - Disconnects all displays except the current main display. Pro feature. Command, no value must be specified. Not a device (display) specific feature.
+- `restartApp` - Restart BetterDisplay. Command, no value must be specified. Not a device (display) specific feature.
+
