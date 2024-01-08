@@ -144,3 +144,88 @@ Features can be addressed using the parameter `feature`. Multiple features can b
 - `disconnectAllButMain` - Disconnects all displays except the current main display. Pro feature. Command, no value must be specified. Not a device (display) specific feature.
 - `restartApp` - Restart BetterDisplay. Command, no value must be specified. Not a device (display) specific feature.
 
+---
+
+## OSD notification integration
+
+BetterDisplay can send notifications to third party applications that can then use this information to present an alternate OSD GUI for the app. Such a feature is implemented in [MediaMate](https://wouter01.github.io/MediaMate/) from version 3.0 and newer.
+
+The feature must be enabled under Settings/Application/Integration to work:
+
+<div align="center">
+<img width="700" alt="Screenshot 2024-01-08 at 17 12 23" src="https://github.com/waydabber/BetterDisplay/assets/37590873/8c71a57b-932b-4b44-b8da-514e03b62687">
+</div>
+
+### Information for developers
+
+The notification contains a json text data which can be decoded to this:
+
+```swift
+  struct OsdNotification: Codable {
+    var displayID: Int? = nil // Which display should show the OSD
+    var systemIconID: Int? = nil // 1 - brightness, 3 - volume, 4 - mute, 0 - no icon
+    var customSymbol: String? = nil // SF Symbol name if a custom icon is used
+    var text: String? = nil // Text if additional text is displayed in the OSD HUD by the app
+    var lock: Bool? = nil // Shows lock icon as well
+    var controlTarget: String? = nil // Further description of the type of control the OSD is displayed for
+    var value: Double? = nil // OSD value (scale: 0-max value)
+    var maxValue: Double? = nil // max value
+    var symbolFadeAfter: Int? = nil // If the symbol is a secondary symbol, it should be faded after this time elapsed - in milliseconds
+    var symbolSizeMultiplier: Double? = nil // Symbol size adjustment (compared to normal size)
+    var textFadeAfter: Int? = nil // Text should be faded after this time elapsed - in milliseconds
+  }
+```
+
+All values are optional. If both system Icon and customSymbol are added, then the custom Symbol is a secondary symbol.
+
+If the receiving app does not handle all aspects of the data (FadeAfter, text value etc), that's still fine.
+
+ControlTarget can have the following values as of now. This info helps the presentation app to further customize the appearance of the OSD on the screen.
+
+```swift
+    case combinedBrightness
+    case hardwareBrightness
+    case softwareBrightness
+
+    case volume
+    case mute
+
+    case hardwareContrast
+    case redHardwareBlackLevel
+    case greenHardwareBlackLevel
+    case blueHardwareBlackLevel
+    case redHardwareGain
+    case greenHardwareGain
+    case blueHardwareGain
+
+    case gain
+    case gamma
+    case rGamma
+    case gGamma
+    case bGamma
+    case temperature
+    case contrast
+
+    case blueLight
+    case underscan
+```
+
+Getting the notification is simple. Just add somewhere an observer:
+
+```swift
+  DistributedNotificationCenter.default.addObserver(self, selector: #selector(osdNotificationBetterDisplay), name: .init("com.betterdisplay.BetterDisplay.osd"), object: nil)
+
+  @objc func integrationOsdNotification(notification: NSNotification) {
+    guard let notificationString = notification.object as? String else {
+      return
+    }
+    do {
+      let osdNotification = try JSONDecoder().decode(OsdNotification.self, from: Data(notificationString.utf8))
+      // Do something with the osdNotification
+    } catch {}
+  }
+```
+
+
+
+
