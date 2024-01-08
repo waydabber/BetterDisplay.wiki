@@ -12,6 +12,16 @@ For upcoming integration features in v2.2.0 (currently under development) see th
 
 ---
 
+## Enabling integration features
+
+Various integration features must be activated under Settings > Application > Integration (CLI and notification based integration are enabled by default).
+
+<div align="center">
+<img width="700" alt="Screenshot 2024-01-08 at 17 35 13" src="https://github.com/waydabber/BetterDisplay/assets/37590873/2d5dd1cc-6c47-4b58-a288-f02afc364fc2">
+</div>
+
+---
+
 ## General overview and syntax
 
 The app supports the following integration methods:
@@ -160,7 +170,7 @@ BetterDisplay can be integrated to third party apps using macOS notification dis
 
 BetterDisplay can send notifications to third party applications that can then use this information to present an alternate OSD GUI for the app. Such a feature is implemented in [MediaMate](https://wouter01.github.io/MediaMate/) from version 3.0 and newer.
 
-The feature must be enabled under Settings/Application/Integration to work:
+The feature must be enabled under Settings > Application > Integration to work:
 
 <div align="center">
 <img width="700" alt="Screenshot 2024-01-08 at 17 12 23" src="https://github.com/waydabber/BetterDisplay/assets/37590873/8c71a57b-932b-4b44-b8da-514e03b62687">
