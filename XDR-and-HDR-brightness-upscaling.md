@@ -1,12 +1,11 @@
-> ❗**Due to an ongoing GitHub issue, Wiki images might not appear properly. Thank you for your patience!**
-
 The XDR/HDR upscaling feature lets you to increase your display's brightness beyond the standard 100% limit (which corresponds to the maximum SDR - Standard Dynamic Range - brightness of your display).
 
-> 💰 This feature requires a [[Pro license|Getting a Pro License]].
-> 
-> ❓ The article reflects app version v1.4.6
->
-> 🚧 This Guide entry is under construction
+> [!NOTE] 
+> The article reflects app version v2.0.9 (some screenshots are from older versions)
+
+> [!WARNING] 
+> Some of the features described in this entry require a [[Pro license|Getting a Pro License]].
+> This Guide entry is under construction
 
 ## Compatibility
 
