@@ -79,3 +79,35 @@ When you transfer to a computer, it is best to deactivate the license on the old
 ### Licenses and BetterDisplay app versions
 
 The same license code works for both the v1.x and v2.x app versions. If you purchase a license for one version, you automatically have access and can activate for the other. This way you can upgrade to the v2.x version for free if you already purchased Pro for the v1.x version - or you can downgrade to the v1.x version if you want to run the app on an older Mac that does not support the newer app version.
+
+## License management via command line
+
+Activating and deactivating licenses via command line comes handy in a corporate environment using automated license management solutions.
+
+> [!NOTE]
+> The app binary is located _inside_ the application bundle (`BetterDisplay.app` under `/Applications` if installed properly) under `Contents/MacOS`
+
+Print current activation status
+
+`./BetterDisplay manageLicense -status`
+
+Activate the app:
+
+`./BetterDisplay manageLicense -activate -email=<email address> -key=<license-key>`
+
+Deactivate the app:
+
+`./BetterDisplay manageLicense -deactivate`
+
+List existing activations - when the app is already activated, the license key can be omitted (the output will be a JSON structure, containing the activation date, activation ID and the primary network adapter MAC address of the Mac associated with the license):
+
+`./BetterDisplay manageLicense -activations`
+
+`./BetterDisplay manageLicense -activations -key=<license-key>`
+
+Hide or show the Pro activation/decativation controls and license key from the App GUI (useful in a corporate environment to avoid accidental deactivation or easy copying of the product key):
+
+`./BetterDisplay manageLicense -hideui`
+
+`./BetterDisplay manageLicense -showui`
+
