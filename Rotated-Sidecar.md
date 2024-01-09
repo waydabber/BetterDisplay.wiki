@@ -1,7 +1,6 @@
 With BetterDisplay you can use a streamed virtual screen to rotate your iPad Sidecar display to achieve portrait Sidecar and scale Sidecar display resolutions beyond the natively available ones.
 
 > [!NOTE] 
-> Some of the features described in this entry are free for personal use.
 > The article reflects app version v2.0.9
 
 > [!WARNING] 
