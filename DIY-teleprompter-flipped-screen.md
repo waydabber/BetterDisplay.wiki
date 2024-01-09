@@ -1,12 +1,11 @@
-> ❗**Due to an ongoing GitHub issue, Wiki images might not appear properly. Thank you for your patience!**
-
 With BetterDisplay you can use a streamed virtual screen to flip your display. This is especially useful for DIY teleprompter setups. You can use an iPad (Sidecar) as a teleprompter with this as well.
 
-> 💰 Some of the features described in this entry require a [[Pro license|Getting a Pro License]].
-> 
-> 🆓 Some of the features described in this entry are free for personal use.
-> 
-> ❓ The article reflects app version v2.0.9
+> [!NOTE] 
+> Some of the features described in this entry are free for personal use.
+> The article reflects app version v2.0.9
+
+> [!WARNING] 
+> Some of the features described in this entry require a [[Pro license|Getting a Pro License]].
 
 ## Setting up a virtual screen stream for Sidecar teleprompter
 
