@@ -5,6 +5,29 @@ The (seemingly distant) goal of this Wiki is to serve as a User's Guide (once it
 
 You can browse the available Wiki entries in the `Pages` section of this page.
 
+### Contents
+
+#### HiDPI, scaling
+
+- [Fully scalable HiDPI desktop](https://github.com/waydabber/BetterDisplay/wiki/Fully-scalable-HiDPI-desktop)
+- [MacOS scaling, HiDPI, LoDPI explanation](https://github.com/waydabber/BetterDisplay/wiki/MacOS-scaling,-HiDPI,-LoDPI-explanation)
+
+### Brightness control
+
+- [XDR and HDR brightness upscaling](https://github.com/waydabber/BetterDisplay/wiki/XDR-and-HDR-brightness-upscaling)
+
+#### Streaming/Sidecar
+
+- [DIY teleprompter flipped screen](https://github.com/waydabber/BetterDisplay/wiki/DIY-teleprompter-flipped-screen)
+- [Rotated Sidecar](https://github.com/waydabber/BetterDisplay/wiki/Rotated-Sidecar)
+
+#### App usage
+
+- [Getting a Pro License](https://github.com/waydabber/BetterDisplay/wiki/Getting-a-Pro-License)
+- [Safe mode, app reset, app removal](https://github.com/waydabber/BetterDisplay/wiki/Safe-mode,-app-reset,-app-removal)
+- [Export and import app settings](https://github.com/waydabber/BetterDisplay/wiki/Export-and-import-app-settings)
+- [Integration features, CLI](https://github.com/waydabber/BetterDisplay/wiki/Integration-features,-CLI)
+
 ### More resources
 
 - Besides looking at the Wiki entries, you can search for answers under [Discussions](https://github.com/waydabber/BetterDisplay/discussions)
