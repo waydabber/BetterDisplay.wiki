@@ -1,12 +1,12 @@
 As of version v2.2.0 BetterDisplay provides various app integration options.
 
 > [!NOTE] 
-> The article reflects app version v2.2.0
+> The article reflects app version v2.2.x (stable version not released yet)
 
 > [!WARNING] 
 > Some of the features described in this entry require a [[Pro license|Getting a Pro License]].
 >
-> This guide is under construction.
+> This entry is under construction, features mentioned are under development, details might change.
 
 ---
 
