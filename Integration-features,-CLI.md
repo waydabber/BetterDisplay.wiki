@@ -29,7 +29,7 @@ Various integration features must be activated under Settings > Application > In
 The app supports the following integration methods:
 
 - Command line integration
-- Custom URL schema based integration
+- Custom URL scheme based integration
 - HTTP integration
 - Notification based integration - for more details on this, see: https://betterdisplay.pro/integration
 
@@ -47,7 +47,7 @@ Example (sets the brightness of a display with the name `MyDisplay` to 80%):
 
 `./BetterDisplay set name=MyDisplay feature=brightness value=0.8`
 
-### Syntax for custom URL schema integration:
+### Syntax for custom URL scheme integration:
 
 `BetterDisplay://operation/[operation/ (...)][?parameter[=value]][&parameter[=value]]`
 
@@ -56,7 +56,7 @@ Example (raw URL and scripted access using `open` command with proper scaping):
 `BetterDisplay://set?name=MyDisplay&feature=brightness&value=0.8`
 `open BetterDisplay://set\?name=MyDisplay\&feature=brightness\&value=0.8`
 
-To safeguard access, a special token can optionally be defined in Settings which must then be present in the URL via a `token=` parameter. The custom URL schema integration supports x-callback-url to report back success or error and results. More information: https://x-callback-url.com/specification/
+To safeguard access, a special token can optionally be defined in Settings which must then be present in the URL via a `token=` parameter. The custom URL scheme integration supports x-callback-url to report back success or error and results. More information: https://x-callback-url.com/specification/
 
 ### Syntax for HTTP based integration:
 
