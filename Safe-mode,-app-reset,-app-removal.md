@@ -1,8 +1,7 @@
-> ❗**Due to an ongoing GitHub issue, Wiki images might not appear properly. Thank you for your patience!**
-
 Sometimes you might run into problems. There are times when you just want to start things over...
 
-> ❓ The article reflects app version v2.0.2
+> [!NOTE] 
+> The article reflects app version v2.0.2
 
 If you encounter any issues, you can try the following (in this order):
 
