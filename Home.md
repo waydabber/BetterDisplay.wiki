@@ -3,8 +3,6 @@ The (seemingly distant) goal of this Wiki is to serve as a User's Guide (once it
 > [!WARNING] 
 > This Wiki is under construction, new contents are added from time to time.
 
-You can browse the available Wiki entries in the `Pages` section of this page.
-
 ### Contents
 
 #### HiDPI, scaling
@@ -27,6 +25,8 @@ You can browse the available Wiki entries in the `Pages` section of this page.
 - [Safe mode, app reset, app removal](https://github.com/waydabber/BetterDisplay/wiki/Safe-mode,-app-reset,-app-removal)
 - [Export and import app settings](https://github.com/waydabber/BetterDisplay/wiki/Export-and-import-app-settings)
 - [Integration features, CLI](https://github.com/waydabber/BetterDisplay/wiki/Integration-features,-CLI)
+
+You can browse the available Wiki entries in the `Pages` section as well.
 
 ### More resources
 
