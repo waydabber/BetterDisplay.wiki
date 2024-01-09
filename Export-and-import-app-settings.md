@@ -1,6 +1,7 @@
 If you want to keep your app settings safe or clone the installation to an other Mac, you can easily export and import BetterDisplay settings.
 
-> ❓ The article reflects app version v2.0.8
+> [!NOTE] 
+> The article reflects app version v2.0.9
 
 ## Exporting app settings
 
