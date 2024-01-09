@@ -5,7 +5,6 @@ The XDR/HDR upscaling feature lets you to increase your display's brightness bey
 
 > [!WARNING] 
 > Some of the features described in this entry require a [[Pro license|Getting a Pro License]].
-> This Guide entry is under construction
 
 ## Compatibility
 
