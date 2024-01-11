@@ -166,7 +166,7 @@ Features can be addressed using the parameter `feature`. Multiple features can b
 
 ---
 
-## Direct DDC access via CLI (and comparison to m1ddc)
+## Direct DDC access via CLI (and comparison with m1ddc)
 
 This can serve as an alternative for [m1ddc](https://github.com/waydabber/m1ddc) (with support for all connections, even ones that are not supported by m1ddc). Unlike m1ddc, DDC CLI access requires a running BetterDisplay process. Various examples:
 
