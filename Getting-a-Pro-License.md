@@ -85,7 +85,7 @@ The same license code works for both the v1.x and v2.x app versions. If you purc
 Activating and deactivating licenses via command line comes handy in a corporate environment using automated license management solutions.
 
 > [!WARNING]
-> This feature requires app version v2.2.0 or newer
+> This feature requires app version v2.2.0 or newer!
 
 > [!NOTE]
 > The app binary is located _inside_ the application bundle (`BetterDisplay.app` under `/Applications` if installed properly) under `Contents/MacOS`
