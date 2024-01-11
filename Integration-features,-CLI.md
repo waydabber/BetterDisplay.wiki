@@ -25,8 +25,10 @@ Various integration features must be activated under Settings > Application > In
 ---
 
 
-<!-- *** START OF BETTERDISPLAY CLI HELP DUMP -->
+<!-- *** ------------------------- START OF BETTERDISPLAY CLI HELP TEXT -->
 
+
+BetterDisplay Version 2.2.0 Pre-Release Build 25677 - Integration Help
 
 ## General overview and syntax
 
@@ -88,6 +90,7 @@ Operations define how a command will be interpreted. Some operations can be comb
 Parameters affect how an operation is carried out. Some parameters can be mixed with each other.
 
 - `feature` - Specifies the feature that is being accessed by the command. Addressing a feature.
+- `vcp` - Specifies the DDC coontrol code (VCP - Virtual Control Panel) that is being accessed when sending a DDC command. Use VCP name, decimal or a hexadecimal number (supplied with `0x` prefix). Addressing a feature.
 - `tagID` - Identify a device via the display's tagID which is a BetterDisplay provided unique numeric ID specific to this app installation. Display identification.
 - `UUID` - Identify a device via the display's UUID assigned by this macOS installation. Display identification.
 - `displayID` - Identify a device using the displayID issued by macOS. This ID might change from time-to-time. Display identification.
@@ -111,6 +114,10 @@ Parameters affect how an operation is carried out. Some parameters can be mixed 
 - `min` - If added, the `get` operation will return the minimum value if it makes sense for the accessed feature. Providing or getting a value.
 - `max` - If added, the `get` operation will return the maximum value if it makes sense for the accessed feature. Providing or getting a value.
 - `nope` - Help is not available for this operation.
+
+## List of control codes accepted by the `vcp` parameter:
+
+`horizontalFrequency`, `verticalFrequency`, `sourceColorCoding`, `displayUsageTime`, `displayControllerId`, `displayFirmwareLevel`, `osdLanguage`, `powerMode`, `imageMode`, `vcpVersion`, `horizontalPosition`, `horizontalSize`, `horizontalPincushion`, `horizontalPincushionBalance`, `horizontalConvergenceRB`, `horizontalConvergenceMG`, `horizontalLinearity`, `horizontalLinearityBalance`, `verticalPosition`, `verticalSize`, `verticalPincushion`, `verticalPincushionBalance`, `verticalConvergenceRB`, `verticalConvergenceMG`, `verticalLinearity`, `verticalLinearityBalance`, `horizontalParallelogram`, `verticalParallelogram`, `horizontalKeystone`, `verticalKeystone`, `rotation`, `topCornerFlare`, `topCornerHook`, `bottomCornerFlare`, `bottomCornerHook`, `horizontalMirror`, `verticalMirror`, `displayScaling`, `windowPositionTopLeftX`, `windowPositionTopLeftY`, `windowPositionBottomRightX`, `windowPositionBottomRightY`, `scanMode`, `degauss`, `newControlValue`, `softControls`, `activeControl`, `performancePreservation`, `inputSelect`, `inputSelectAlt`, `ambientLightSensor`, `remoteProcedureCall`, `displayIdentificationOnDataOperation`, `tvChannelUpDown`, `flatPanelSubPixelLayout`, `displayTechnologyType`, `displayDescriptorLength`, `transmitDisplayDescriptor`, `enableDisplayOfDisplayDescriptor`, `applicationEnableKey`, `displayEnableKey`, `statusIndicator`, `auxiliaryDisplaySize`, `auxiliaryDisplayData`, `outputSelect`, `assetTag`, `auxiliaryPowerOutput`, `scratchPad`, `audioSpeakerVolume`, `speakerSelect`, `audioMicrophoneVolume`, `audioJackConnectionStatus`, `audioMuteScreenBlank`, `audioTreble`, `audioBass`, `audioBalanceLR`, `audioProcessorMode`, `osd`, `sixAxisHueControlBlue`, `sixAxisHueControlCyan`, `sixAxisHueControlGreen`, `sixAxisHueControlMagenta`, `sixAxisHueControlRed`, `sixAxisHueControlYellow`, `sixAxisSaturationControlBlue`, `sixAxisSaturationControlCyan`, `sixAxisSaturationControlGreen`, `sixAxisSaturationControlMagenta`, `sixAxisSaturationControlRed`, `sixAxisSaturationControlYellow`, `adjustZoom`, `autoColorSetup`, `autoSetup`, `autoSetupOnOff`, `backlightControlLegacy`, `backlightLevelWhite`, `backlightLevelRed`, `backlightLevelGreen`, `backlightLevelBlue`, `blockLutOperation`, `clock`, `clockPhase`, `colorSaturation`, `colorTemperatureIncrement`, `colorTemperatureRequest`, `contrast`, `displayApplication`, `fleshToneEnhancement`, `focus`, `gamma`, `grayScaleExpansion`, `horizontalMoire`, `hue`, `luminance`, `lutSize`, `screenOrientation`, `selectColorPreset`, `sharpness`, `singlePointLutOperation`, `stereoVideoMode`, `tvBlackLevel`, `tvContrast`, `tvSharpness`, `userColorVisionCompensation`, `velocityScanModulation`, `verticalMoire`, `videoBlackLevelBlue`, `videoBlackLevelGreen`, `videoBlackLevelRed`, `videoGainBlue`, `videoGainGreen`, `videoGainRed`, `windowBackground`, `windowControlOnOff`, `windowSelect`, `windowSize`, `windowTransparency`, `restoreFactoryDefaults`, `restoreFactoryLuminanceContrastDefaults`, `restoreFactoryGeometryDefaults`, `restoreFactoryColorDefaults`, `restoreFactoryTvDefaults`, `settings`, `blackStabilizer`, `colorPresetC`, `powerControl`, `topLeftScreenPurity`, `topRightScreenPurity`, `bottomLeftScreenPurity`, `bottomRightScreenPurity`
 
 ## Features
 
@@ -136,6 +143,8 @@ Features can be addressed using the parameter `feature`. Multiple features can b
 - `temperature` - Software color temperature. Works on displays with color table manipulation support. Pro feature. A contiguous range of values are accepted. Device (display) specific feature.
 - `contrast` - Software contrast. Works on displays with color table manipulation support. A contiguous range of values are accepted. Device (display) specific feature.
 - `underscan` - Underscan. Works on displays with backling framebuffers that have underscan control support. A contiguous range of values are accepted. Device (display) specific feature.
+- `ddc` - Sends a direct DDC command to the display. Requires a natively connected display with DDC enabled. Specify `set` and `get` for DDC write and read. Use the `vcp` parameter to specify the DDC control code. Use `value` to provide value for a `set` operation. A contiguous range of values are accepted. Device (display) specific feature.
+- `ddcAlt` - Sends a direct DDC command to the display using an alternate addressing (mostly used by some LG displays to control input source). Requires a natively connected display with DDC enabled. Use the `vcp` parameter to specify the DDC control code. Use `value` to provide value for a `set` operation. A contiguous range of values are accepted. Device (display) specific feature.
 - `rotation` - Display rotation. Valid values are `0`, `90`, `180`, `270`. Works on display framebuffers with rotation support. Pro feature. Specific values must be provided. Device (display) specific feature.
 - `favoriteMode` - Set display mode to the one recorded in the specified favorite slot. Valid values are `1` to `5`. Pro feature. Specific values must be provided. Device (display) specific feature.
 - `saveFavoriteMode` - Records current display mode to a specified favorite slot. Valid values are `1` to `5`. Pro feature. Specific values must be provided. Device (display) specific feature.
@@ -161,7 +170,9 @@ Features can be addressed using the parameter `feature`. Multiple features can b
 - `restartApp` - Restart BetterDisplay. Command, no value must be specified. Not a device (display) specific feature.
 
 
-<!-- *** END OF BETTERDISPLAY CLI HELP DUMP -->
+
+
+<!-- *** ------------------------- END OF BETTERDISPLAY CLI HELP TEXT -->
 
 
 ---
