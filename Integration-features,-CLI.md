@@ -166,25 +166,25 @@ Features can be addressed using the parameter `feature`. Multiple features can b
 
 ---
 
-## Direct DDC access via CLI
+## Direct DDC access via CLI (and comparison to m1ddc)
 
-This can serve as an alternative for [m1ddc](https://github.com/waydabber/m1ddc) (with support for all connections, even ones that are not supported by m1ddc). Various examples:
+This can serve as an alternative for [m1ddc](https://github.com/waydabber/m1ddc) (with support for all connections, even ones that are not supported by m1ddc). Unlike m1ddc, DDC CLI access requires a running BetterDisplay process. Various examples:
 
 Setting brightness directly:
 
-curl ht*tp://localhost:55777/set\?namelike=gp27\&feature=ddc\&vcp=luminance\&value=50
+`curl ht*tp://localhost:55777/set\?namelike=gp27\&feature=ddc\&vcp=luminance\&value=50`
 
 The same with different style (using CLI style and hexadecimal numbers for VCP code and value)
 
-./BetterDisplay set -namelike=gp27 -feature=ddc -vcp=0x10 -value=0x32
+`./BetterDisplay set -namelike=gp27 -feature=ddc -vcp=0x10 -value=0x32`
 
 Set a brightness value and then get the current, min (always 0) and max values:
 
-curl ht*tp://localhost:55777/set/get\?namelike=16p-l\&feature=ddc\&vcp=luminance\&value=30\&min\&max
+`curl ht*tp://localhost:55777/set/get\?namelike=16p-l\&feature=ddc\&vcp=luminance\&value=30\&min\&max`
 
 Get the current value and max values for brightness:
 
-./BetterDisplay get -namelike=gp27 -feature=ddc -vcp=luminance -value -max
+`./BetterDisplay get -namelike=gp27 -feature=ddc -vcp=luminance -value -max`
 
 ## DistributedNotificationCenter based integration with third party apps
 
