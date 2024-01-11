@@ -24,6 +24,10 @@ Various integration features must be activated under Settings > Application > In
 
 ---
 
+
+<!-- *** START OF BETTERDISPLAY CLI HELP DUMP -->
+
+
 ## General overview and syntax
 
 The app supports the following integration methods:
@@ -156,7 +160,31 @@ Features can be addressed using the parameter `feature`. Multiple features can b
 - `disconnectAllButMain` - Disconnects all displays except the current main display. Pro feature. Command, no value must be specified. Not a device (display) specific feature.
 - `restartApp` - Restart BetterDisplay. Command, no value must be specified. Not a device (display) specific feature.
 
+
+<!-- *** END OF BETTERDISPLAY CLI HELP DUMP -->
+
+
 ---
+
+## Direct DDC access via CLI
+
+This can serve as an alternative for [m1ddc](https://github.com/waydabber/m1ddc) (with support for all connections, even ones that are not supported by m1ddc). Various examples:
+
+Setting brightness directly:
+
+curl ht*tp://localhost:55777/set\?namelike=gp27\&feature=ddc\&vcp=luminance\&value=50
+
+The same with different style (using CLI style and hexadecimal numbers for VCP code and value)
+
+./BetterDisplay set -namelike=gp27 -feature=ddc -vcp=0x10 -value=0x32
+
+Set a brightness value and then get the current, min (always 0) and max values:
+
+curl ht*tp://localhost:55777/set/get\?namelike=16p-l\&feature=ddc\&vcp=luminance\&value=30\&min\&max
+
+Get the current value and max values for brightness:
+
+./BetterDisplay get -namelike=gp27 -feature=ddc -vcp=luminance -value -max
 
 ## DistributedNotificationCenter based integration with third party apps
 
@@ -247,7 +275,5 @@ Getting the notification is simple. Just add somewhere an observer:
     } catch {}
   }
 ```
-
-
 
 
