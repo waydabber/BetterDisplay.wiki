@@ -1,4 +1,4 @@
-The following table lists some of the more prominent features of the app and provides a comparison to MonitorControl (an other popular app co-developed by @waydabber).
+The following table lists some of the more prominent features of the app and provides a comparison to [MonitorControl](https://github.com/MonitorControl/MonitorControl) (an other popular open-source app also co-developed by [@waydabber](https://github.com/waydabber)).
 
 Please note that this comparison is only meant to give you a big picture, does not contain all secondary and derived functionalities (free or paid).
 
