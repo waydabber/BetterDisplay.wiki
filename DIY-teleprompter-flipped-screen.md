@@ -29,6 +29,12 @@ With BetterDisplay you can use a streamed virtual screen to flip your display. T
 6. Click `Create Virtual Screen`. After the operation a streamed image of a newly created virtual screen called `Virtual - Sidecar Display` should appear on your Sidecar display.
 7. In the app menu, under the created virtual screen's `Stream Virtual Screen` menu, use the `Flip` controls to flip the display's content so the content is displayed appropriately on your teleprompter setup.
 
+## Video tutorial
+
+Check out this great YouTube video by [Self-Employment Sidekick](https://www.youtube.com/@SelfEmploymentSidekick):
+
+**[Use Your iPad as a Teleprompter with BetterDisplay 2.0](https://www.youtube.com/watch?v=Ib4CZzU7OEw)**
+
 ## Troubleshooting
 
 - If you encounter performance issues with your iPad teleprompter, make sure you are using a wired connection (highly recommended) or appropriately fast Wi-Fi connection for virtual screen streaming.
