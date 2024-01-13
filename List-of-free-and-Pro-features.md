@@ -25,7 +25,7 @@ Please note that this comparison is only meant to give you a big picture, does n
 | Teleprompter mode (stream flipping) | :moneybag: | | |
 | Mirror configuration | :moneybag: | | |
 | DDC support for most Macs | :free: | :free: | :free: |
-| DDC via the M1 built-in HDMI | :free: | | |
+| DDC via the M1/M2 built-in HDMI | :free: | | |
 | DDC for Intel 2018 mini built-in HDMI | :free: | | |
 | DDC brightness control | :free: | :free: | :free: |
 | DDC volume control | :free: | :free: | :free: |
