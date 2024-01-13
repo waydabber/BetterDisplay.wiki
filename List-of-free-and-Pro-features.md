@@ -4,7 +4,7 @@ Please note that this comparison is only meant to give you a big picture, does n
 
 ## Feature Comparison
 
-| | BetterDisplay | [MonitorControl](https://github.com/MonitorControl/MonitorControl) | [m1ddc](https://github.com/waydabber/m1ddc) |
+| | [BetterDisplay](https://betterdisplay.pro) | [MonitorControl](https://github.com/MonitorControl/MonitorControl) | [m1ddc](https://github.com/waydabber/m1ddc) |
 | --- | :-: | :-: | :-: |
 | Easy to use GUI | :free: | :free: | |
 | Custom scaled resolution editing | :free: | | |
