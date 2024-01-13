@@ -61,7 +61,7 @@ Please note that this comparison is only meant to give you a big picture, does n
 | App specific settings | :hourglass::moneybag: | | |
 | Command Line Integration | :free: | | :free: |
 | HTTP, custom URL scheme | :free: | | |
-| MediaMate integration | :moneybag: | | |
+| [MediaMate](https://wouter01.github.io/MediaMate/) integration | :moneybag: | | |
 | Open source | | :free: | :free: |
 | | | | | | | | |
 | License cost | $18/€18+tax | \$0 | $0 |
