@@ -69,6 +69,6 @@ Please note that this comparison is only meant to give you a big picture, does n
 
 :hourglass: - Feature is planned
 
-### How to try the app without Pro during the Trial?
+## How to try the app without Pro during the Trial?
 
 During the 14 day long trial all Pro features are available for testing. To try how the app would behave in free mode (without purchasing Pro) after the trial, disable `Licensing & Pro Features` under `Settings (gear icon)` > `Application` > `Advanced settings & privacy`!
