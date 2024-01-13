@@ -6,6 +6,7 @@ Please note that this comparison is only meant to give you a big picture, does n
 
 | | BetterDisplay | MonitorControl | m1ddc |
 | --- | :-: | :-: | :-: |
+| Easy to use GUI | :free: | :free: | |
 | Custom scaled resolution editing | :free: | | |
 | Native smooth scaling | :moneybag: | | |
 | Disconnect/connect displays | :moneybag: | | |
@@ -53,13 +54,14 @@ Please note that this comparison is only meant to give you a big picture, does n
 | Custom timings on Intel | | | | :moneybag: | | |
 | Color profile selector | :free: | | | :moneybag: | | |
 | SDR/HDR color profile auto-switch | :moneybag: | | |
-| Command Line Integration | :free: | | :free: |
-| Easy to use GUI | :free: | | |
 | Basic brightness syncing | :hourglass::free: | :free: | |
 | Advanced Brightness syncing | :hourglass::moneybag: | | |
 | Presets | :hourglass::moneybag: | | |
 | Schedule based settings | :hourglass::moneybag: | | |
 | App specific settings | :hourglass::moneybag: | | |
+| Command Line Integration | :free: | | :free: |
+| HTTP, custom URL scheme | :free: | | |
+| MediaMate integration | :moneybag: | | |
 | Open source | | :free: | :free: |
 | | | | | | | | |
 | License cost | $18/€18+tax | \$0 | $0 |
