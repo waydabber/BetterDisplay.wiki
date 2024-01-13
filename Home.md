@@ -25,6 +25,7 @@ The (seemingly distant) goal of this Wiki is to serve as a User's Guide (once it
 - [Safe mode, app reset, app removal](https://github.com/waydabber/BetterDisplay/wiki/Safe-mode,-app-reset,-app-removal)
 - [Export and import app settings](https://github.com/waydabber/BetterDisplay/wiki/Export-and-import-app-settings)
 - [Integration features, CLI](https://github.com/waydabber/BetterDisplay/wiki/Integration-features,-CLI)
+- [List of free and Pro features](https://github.com/waydabber/BetterDisplay/wiki/List-of-free-and-Pro-features)
 
 You can browse the available Wiki entries in the `Pages` section as well.
 
