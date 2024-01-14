@@ -1,18 +1,12 @@
 As of version v2.2.0 BetterDisplay provides various app integration options.
 
 > [!NOTE] 
-> The article reflects app version v2.2.x (stable version not released yet)
+> CLI features require app version v2.2.0 or newer.
 
 > [!WARNING] 
 > Some of the features described in this entry require a [[Pro license|Getting a Pro License]].
 >
 > This entry is under construction, features mentioned are currently under active development, **details and syntax may change**.
-
----
-
-For integration features in v2.2.x (currently under development) see this list: https://github.com/waydabber/BetterDisplay/issues?q=is%3Aissue+sort%3Aupdated-desc+label%3Aintegration
-
----
 
 ## Enabling integration features
 
@@ -175,8 +169,6 @@ Features can be addressed using the parameter `feature`. Multiple features can b
 <!-- *** ------------------------- END OF BETTERDISPLAY CLI HELP TEXT -->
 
 
----
-
 ## Direct DDC access via CLI (and comparison with m1ddc)
 
 This can serve as an alternative for [m1ddc](https://github.com/waydabber/m1ddc) (with support for all connections, even ones that are not supported by m1ddc). Unlike m1ddc, DDC CLI access requires a running BetterDisplay process. Various examples:
@@ -196,6 +188,41 @@ Set a brightness value and then get the current, min (always 0) and max values:
 Get the current value and max values for brightness:
 
 `./BetterDisplay get -namelike=gp27 -feature=ddc -vcp=luminance -value -max`
+
+## License management via command line
+
+Activating and deactivating licenses via command line comes handy in a corporate environment using automated license management solutions.
+
+Print current activation status:
+
+`./BetterDisplay manageLicense -status`
+
+Activate the app:
+
+`./BetterDisplay manageLicense -activate -email=<email address> -key=<license key>`
+
+Deactivate the app:
+
+`./BetterDisplay manageLicense -deactivate`
+
+List existing activations - when the app is already activated, the license key can be omitted (the output will be a JSON structure, containing the activation date, activation ID and the primary network adapter MAC address of the Mac associated with the license):
+
+`./BetterDisplay manageLicense -activations`
+
+`./BetterDisplay manageLicense -activations -key=<license key>`
+
+Deactivate an other activation - when the app is already activated, the license key can be omitted. 
+
+> [!WARNING]
+> This command requires app version v2.2.1 or newer!
+
+`./BetterDisplay manageLicense -deactivate -activationid=<activation ID> -key=<license key>`
+
+Hide or show the Pro activation/decativation controls and license key from the App GUI (useful in a corporate environment to avoid accidental deactivation or easy copying of the product key):
+
+`./BetterDisplay manageLicense -hideui`
+
+`./BetterDisplay manageLicense -showui`
 
 ## DistributedNotificationCenter based integration with third party apps
 
