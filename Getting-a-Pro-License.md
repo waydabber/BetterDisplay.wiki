@@ -82,39 +82,7 @@ The same license code works for both the v1.x and v2.x app versions. If you purc
 
 ## License management via command line
 
-Activating and deactivating licenses via command line comes handy in a corporate environment using automated license management solutions.
+Activating and deactivating licenses via command line comes handy in a corporate environment using automated license management solutions. See the following wiki entry for available commands:
 
-> [!WARNING]
-> This feature requires app version v2.2.0 or newer!
-
-> [!NOTE]
-> The app binary is located _inside_ the application bundle (`BetterDisplay.app` under `/Applications` if installed properly) under `Contents/MacOS`
-
-Print current activation status
-
-`./BetterDisplay manageLicense -status`
-
-Activate the app:
-
-`./BetterDisplay manageLicense -activate -email=<email address> -key=<license key>`
-
-Deactivate the app:
-
-`./BetterDisplay manageLicense -deactivate`
-
-List existing activations - when the app is already activated, the license key can be omitted (the output will be a JSON structure, containing the activation date, activation ID and the primary network adapter MAC address of the Mac associated with the license):
-
-`./BetterDisplay manageLicense -activations`
-
-`./BetterDisplay manageLicense -activations -key=<license key>`
-
-Deactivate an other activation - when the app is already activated, the license key can be omitted. This command requires app version v2.2.1 or newer:
-
-`./BetterDisplay manageLicense -deactivate -activationid=<activation ID> -key=<license key>`
-
-Hide or show the Pro activation/decativation controls and license key from the App GUI (useful in a corporate environment to avoid accidental deactivation or easy copying of the product key):
-
-`./BetterDisplay manageLicense -hideui`
-
-`./BetterDisplay manageLicense -showui`
+https://github.com/waydabber/BetterDisplay/wiki/Integration-features,-CLI#license-management-via-command-line
 
