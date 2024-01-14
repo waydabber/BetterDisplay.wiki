@@ -84,5 +84,5 @@ The same license code works for both the v1.x and v2.x app versions. If you purc
 
 Activating and deactivating licenses via command line comes handy in a corporate environment using automated license management solutions. See the following wiki entry for available commands:
 
-https://github.com/waydabber/BetterDisplay/wiki/Integration-features,-CLI#license-management-via-command-line
+[License management via command line](https://github.com/waydabber/BetterDisplay/wiki/Integration-features,-CLI#license-management-via-command-line)
 
