@@ -236,7 +236,8 @@ BetterDisplay can be integrated to third party apps using macOS notification dis
 
 ### Information for developers
 
-> 🚧 Although the feature is available and working, this section of the wiki is still under construction. Also, a reference implementation will be available sometime in the future. If you are interested as a developer and would like to integrate your app with BetterDisplay in some way, please go to the app's Discord channel and contact @waydabber for more information!
+> [!WARNING]
+> Although the feature is available and working, this section of the wiki is still under construction. Also, a reference implementation will be available sometime in the future. If you are interested as a developer and would like to integrate your app with BetterDisplay in some way, please go to the app's Discord channel and contact @waydabber for more information!
 
 ---
 
