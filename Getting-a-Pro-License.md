@@ -96,7 +96,7 @@ Print current activation status
 
 Activate the app:
 
-`./BetterDisplay manageLicense -activate -email=<email address> -key=<license-key>`
+`./BetterDisplay manageLicense -activate -email=<email address> -key=<license key>`
 
 Deactivate the app:
 
@@ -106,7 +106,11 @@ List existing activations - when the app is already activated, the license key c
 
 `./BetterDisplay manageLicense -activations`
 
-`./BetterDisplay manageLicense -activations -key=<license-key>`
+`./BetterDisplay manageLicense -activations -key=<license key>`
+
+Deactivate an other activation - when the app is already activated, the license key can be omitted. This command requires app version v2.2.1 or newer:
+
+./BetterDisplay manageLicense -deactivate -activationid=<activation ID> -key=<license key>
 
 Hide or show the Pro activation/decativation controls and license key from the App GUI (useful in a corporate environment to avoid accidental deactivation or easy copying of the product key):
 
