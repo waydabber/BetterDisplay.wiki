@@ -77,7 +77,6 @@ Operations define how a command will be interpreted. Some operations can be comb
 - `set` - Sets a value. Can be used for features that excpect a value to set.
 - `get` - Gets a value. Useful for features that can report some kind of value (and optionally minimum and maximum values for features where a range makes sense).
 - `toggle` - Toggle a bool value. Can be used for on/off (togglable) features.
-- `help` - Provides help about general usage or a specified operation, feature or parameter.
 
 ## Parameters
 
