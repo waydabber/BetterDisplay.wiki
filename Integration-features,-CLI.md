@@ -16,10 +16,11 @@ Various integration features must be activated under Settings > Application > In
 <img width="700" alt="Screenshot 2024-01-08 at 17 35 13" src="https://github.com/waydabber/BetterDisplay/assets/37590873/2d5dd1cc-6c47-4b58-a288-f02afc364fc2">
 </div>
 
----
 
 
-<!-- *** ------------------------- START OF BETTERDISPLAY CLI HELP TEXT -->
+<!-- *** ------------------------- START OF GENERATED BETTERDISPLAY CLI HELP TEXT -->
+
+
 
 ## General overview and syntax
 
@@ -162,7 +163,7 @@ Features can be addressed using the parameter `feature`. Multiple features can b
 
 
 
-<!-- *** ------------------------- END OF BETTERDISPLAY CLI HELP TEXT -->
+<!-- *** ------------------------- END OF GENERATED BETTERDISPLAY CLI HELP TEXT -->
 
 
 ## Direct DDC access via CLI (and comparison with m1ddc)
