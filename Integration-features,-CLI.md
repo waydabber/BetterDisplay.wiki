@@ -21,9 +21,6 @@ Various integration features must be activated under Settings > Application > In
 
 <!-- *** ------------------------- START OF BETTERDISPLAY CLI HELP TEXT -->
 
-
-BetterDisplay Version 2.2.0 Pre-Release Build 25677 - Integration Help
-
 ## General overview and syntax
 
 The app supports the following integration methods:
