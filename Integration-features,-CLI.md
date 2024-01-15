@@ -104,7 +104,7 @@ Parameters affect how an operation is carried out. Some parameters can be mixed 
 - `displayWithMouse` - Identify the display with mouse. Display identification.
 - `displayWithFocus` - Identify the display with the focused window. Display identification.
 - `value` - Provides value when required for a feature or operation. Depending on the feature, the value may be an integer number, real number, percentage, `on` or `off` (for togglable features) or string (text). Providing or getting a value.
-- `offset` - Provides an offset value (positive or negative) for features where it makes sense (these usually expect some real number or percentage as value). For example, providing `-10%` will decrease the value of a feature (let's say `brightness`) by 10%. Providing or getting a value.
+- `offset` - Signifies an offset value (positive or negative) for features where it makes sense (these usually expect some real number or percentage as value). For example, providing `-10%` as `value` will decrease the value of a feature (let's say `brightness`) by 10%. Providing or getting a value.
 - `min` - If added, the `get` operation will return the minimum value if it makes sense for the accessed feature. Providing or getting a value.
 - `max` - If added, the `get` operation will return the maximum value if it makes sense for the accessed feature. Providing or getting a value.
 - `nope` - Help is not available for this operation.
