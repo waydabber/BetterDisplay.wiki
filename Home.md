@@ -21,10 +21,10 @@ The (seemingly distant) goal of this Wiki is to serve as a User's Guide (once it
 
 ### App usage
 
-- [Enable console logging](https://github.com/waydabber/BetterDisplay/wiki/Enable-console-logging)
+- [Integration features, CLI](https://github.com/waydabber/BetterDisplay/wiki/Integration-features,-CLI)
 - [Safe mode, app reset, app removal](https://github.com/waydabber/BetterDisplay/wiki/Safe-mode,-app-reset,-app-removal)
 - [Export and import app settings](https://github.com/waydabber/BetterDisplay/wiki/Export-and-import-app-settings)
-- [Integration features, CLI](https://github.com/waydabber/BetterDisplay/wiki/Integration-features,-CLI)
+- [Enable console logging](https://github.com/waydabber/BetterDisplay/wiki/Enable-console-logging)
 
 #### Licenses, features
 
