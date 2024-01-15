@@ -19,12 +19,16 @@ The (seemingly distant) goal of this Wiki is to serve as a User's Guide (once it
 - [DIY teleprompter flipped screen](https://github.com/waydabber/BetterDisplay/wiki/DIY-teleprompter-flipped-screen)
 - [Rotated Sidecar](https://github.com/waydabber/BetterDisplay/wiki/Rotated-Sidecar)
 
-#### App usage
+### App usage
 
-- [Getting a Pro License](https://github.com/waydabber/BetterDisplay/wiki/Getting-a-Pro-License)
+- [Enable console logging](https://github.com/waydabber/BetterDisplay/wiki/Enable-console-logging)
 - [Safe mode, app reset, app removal](https://github.com/waydabber/BetterDisplay/wiki/Safe-mode,-app-reset,-app-removal)
 - [Export and import app settings](https://github.com/waydabber/BetterDisplay/wiki/Export-and-import-app-settings)
 - [Integration features, CLI](https://github.com/waydabber/BetterDisplay/wiki/Integration-features,-CLI)
+
+#### Licenses, features
+
+- [Getting a Pro License](https://github.com/waydabber/BetterDisplay/wiki/Getting-a-Pro-License)
 - [List of free and Pro features](https://github.com/waydabber/BetterDisplay/wiki/List-of-free-and-Pro-features)
 
 You can browse the available Wiki entries in the `Pages` section as well.
