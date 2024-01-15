@@ -45,7 +45,7 @@ The app binary `BetterDisplay` is available in the installed macOS app bundle (t
 
 Example (sets the brightness of a display with the name `MyDisplay` to 80%):
 
-`./BetterDisplay set name=MyDisplay feature=brightness value=0.8`
+`./BetterDisplay set -name=MyDisplay -feature=brightness -value=0.8`
 
 ### Syntax for custom URL scheme integration:
 
