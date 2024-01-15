@@ -51,7 +51,7 @@ Example (sets the brightness of a display with the name `MyDisplay` to 80%):
 
 `BetterDisplay://operation/[operation/ (...)][?parameter[=value]][&parameter[=value]]`
 
-Example (raw URL and scripted access using `open` command with proper scaping):
+Example (raw URL and scripted access using `open` command with proper escaping):
 
 `BetterDisplay://set?name=MyDisplay&feature=brightness&value=0.8`
 `open BetterDisplay://set\?name=MyDisplay\&feature=brightness\&value=0.8`
