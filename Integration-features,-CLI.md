@@ -16,7 +16,8 @@ Various integration features must be activated under Settings > Application > In
 <img width="700" alt="Screenshot 2024-01-08 at 17 35 13" src="https://github.com/waydabber/BetterDisplay/assets/37590873/2d5dd1cc-6c47-4b58-a288-f02afc364fc2">
 </div>
 
-
+> [!NOTE]
+> Please note that the following guide was updated to reflect app version v2.2.1. App version v2.2.0 had a slightly different syntax (for example instead of the now simplified parameter+value combo `-brightness=80%` it required `-feature=brightness -value=0.8`).
 
 <!-- *** ------------------------- START OF GENERATED BETTERDISPLAY CLI HELP TEXT -->
 
@@ -43,7 +44,7 @@ The app binary `BetterDisplay` is available in the installed macOS app bundle (t
 
 Example (sets the brightness of a display with the name `MyDisplay` to 80%):
 
-`./BetterDisplay set -name=MyDisplay -feature=brightness -value=0.8`
+`./BetterDisplay set -name=MyDisplay -brightness=0.8`
 
 ### Syntax for custom URL scheme integration:
 
@@ -51,8 +52,8 @@ Example (sets the brightness of a display with the name `MyDisplay` to 80%):
 
 Example (raw URL and scripted access using `open` command with proper escaping):
 
-`BetterDisplay://set?name=MyDisplay&feature=brightness&value=0.8`
-`open BetterDisplay://set\?name=MyDisplay\&feature=brightness\&value=0.8`
+`BetterDisplay://set?name=MyDisplay&brightness=0.8`
+`open BetterDisplay://set\?name=MyDisplay\&brightness=0.8`
 
 To safeguard access, a special token can optionally be defined in Settings which must then be present in the URL via a `token=` parameter. The custom URL scheme integration supports x-callback-url to report back success or error and results. More information: https://x-callback-url.com/specification/
 
@@ -60,10 +61,10 @@ To safeguard access, a special token can optionally be defined in Settings which
 
 `http://<hostname>:55777/command/[command/][?parameter[=value]][&parameter[=value]]`
 
-Example (raw URL and scripted access using `curl` command with proper scaping):
+Example (raw URL and scripted access using `curl` command with proper escaping):
 
-`http://localhost:55777/set?name=MyDisplay&feature=brightness&value=0.8`
-`curl http://localhost:55777/set\?name=MyDisplay\&feature=brightness\&value=0.8`
+`http://localhost:55777/set?name=MyDisplay&brightness=0.8`
+`curl http://localhost:55777/set\?name=MyDisplay\&brightness=0.8`
 
 The listening port can be customized under Settings. Example uses local access via `localhost` - use the appropriate hostname with remote calls. To safeguard access, a special token can optionally be defined in Settings which must then be present in the URL via a `token=` parameter.
 
@@ -75,44 +76,41 @@ Operations define how a command will be interpreted. Some operations can be comb
 - `set` - Sets a value. Can be used for features that excpect a value to set.
 - `get` - Gets a value. Useful for features that can report some kind of value (and optionally minimum and maximum values for features where a range makes sense).
 - `toggle` - Toggle a bool value. Can be used for on/off (togglable) features.
+- `help` - Provides help about general usage or a specified operation, feature or parameter.
 
 ## Parameters
 
-Parameters affect how an operation is carried out. Some parameters can be mixed with each other.
+Parameters affect how an operation is carried out. Some parameters can be mixed with each other. Parameters may or may not have values. Some parameters require additional parameters to function.
 
-- `feature` - Specifies the feature that is being accessed by the command. Addressing a feature.
-- `vcp` - Specifies the DDC coontrol code (VCP - Virtual Control Panel) that is being accessed when sending a DDC command. Use VCP name, decimal or a hexadecimal number (supplied with `0x` prefix). Addressing a feature.
-- `tagID` - Identify a device via the display's tagID which is a BetterDisplay provided unique numeric ID specific to this app installation. Display identification.
-- `UUID` - Identify a device via the display's UUID assigned by this macOS installation. Display identification.
-- `displayID` - Identify a device using the displayID issued by macOS. This ID might change from time-to-time. Display identification.
-- `name` - Identify a device using its displayed name in BetterDisplay. Display identification.
-- `nameLike` - Identify a device using a part of its displayed name in BetterDisplay (case insensitive). Display identification.
-- `originalName` - Identify a device using its name in BetterDisplay. Display identification.
-- `originalNameLike` - Identify a device using a part of its name in BetterDisplay (case insensitive). Display identification.
-- `productName` - Identify a device using its product name (as recorded in the display EDID). Display identification.
-- `productNameLike` - Identify a device using a part of its name (as recorded in the display EDID, case insensitive). Display identification.
-- `vendor` - Identify a device using its vendor code (numeric value). Display identification.
-- `model` - Identify a device using its model number. Display identification.
-- `serial` - Identify a device using its serial number. Display identification.
-- `alphanumericSerial` - Identify a device using its alphanumerical serial identifier. Display identification.
-- `yearOfManufacture` - Identify a device using the year of manufacture. Display identification.
-- `weekOfManufacture` - Identify a device using the week of manufacture. Display identification.
-- `registryLocation` - Identify a device using its I/O registry location string. Display identification.
-- `displayWithMouse` - Identify the display with mouse. Display identification.
-- `displayWithFocus` - Identify the display with the focused window. Display identification.
-- `value` - Provides value when required for a feature or operation. Depending on the feature, the value may be an integer number, real number, percentage, `on` or `off` (for togglable features) or string (text). Providing or getting a value.
-- `offset` - Signifies an offset value (positive or negative) for features where it makes sense (these usually expect some real number or percentage as value). For example, providing `-10%` as `value` will decrease the value of a feature (let's say `brightness`) by 10%. Providing or getting a value.
-- `min` - If added, the `get` operation will return the minimum value if it makes sense for the accessed feature. Providing or getting a value.
-- `max` - If added, the `get` operation will return the maximum value if it makes sense for the accessed feature. Providing or getting a value.
-- `nope` - Help is not available for this operation.
+### Device identification parameters
 
-### List of control codes accepted by the `vcp` parameter:
+- `tagID` - Identify a device via the display's tagID which is a BetterDisplay provided unique numeric ID specific to this app installation.
+- `UUID` - Identify a device via the display's UUID assigned by this macOS installation.
+- `displayID` - Identify a device using the displayID issued by macOS. This ID might change from time-to-time.
+- `name` - Identify a device using its displayed name in BetterDisplay.
+- `nameLike` - Identify a device using a part of its displayed name in BetterDisplay (case insensitive).
+- `originalName` - Identify a device using its name in BetterDisplay.
+- `originalNameLike` - Identify a device using a part of its name in BetterDisplay (case insensitive).
+- `productName` - Identify a device using its product name (as recorded in the display EDID).
+- `productNameLike` - Identify a device using a part of its name (as recorded in the display EDID, case insensitive).
+- `vendor` - Identify a device using its vendor code (numeric value).
+- `model` - Identify a device using its model number.
+- `serial` - Identify a device using its serial number.
+- `alphanumericSerial` - Identify a device using its alphanumerical serial identifier.
+- `yearOfManufacture` - Identify a device using the year of manufacture.
+- `weekOfManufacture` - Identify a device using the week of manufacture.
+- `registryLocation` - Identify a device using its I/O registry location string.
+- `displayWithMouse` - Identify the display with mouse.
+- `displayWithFocus` - Identify the display with the focused window.
 
-`horizontalFrequency`, `verticalFrequency`, `sourceColorCoding`, `displayUsageTime`, `displayControllerId`, `displayFirmwareLevel`, `osdLanguage`, `powerMode`, `imageMode`, `vcpVersion`, `horizontalPosition`, `horizontalSize`, `horizontalPincushion`, `horizontalPincushionBalance`, `horizontalConvergenceRB`, `horizontalConvergenceMG`, `horizontalLinearity`, `horizontalLinearityBalance`, `verticalPosition`, `verticalSize`, `verticalPincushion`, `verticalPincushionBalance`, `verticalConvergenceRB`, `verticalConvergenceMG`, `verticalLinearity`, `verticalLinearityBalance`, `horizontalParallelogram`, `verticalParallelogram`, `horizontalKeystone`, `verticalKeystone`, `rotation`, `topCornerFlare`, `topCornerHook`, `bottomCornerFlare`, `bottomCornerHook`, `horizontalMirror`, `verticalMirror`, `displayScaling`, `windowPositionTopLeftX`, `windowPositionTopLeftY`, `windowPositionBottomRightX`, `windowPositionBottomRightY`, `scanMode`, `degauss`, `newControlValue`, `softControls`, `activeControl`, `performancePreservation`, `inputSelect`, `inputSelectAlt`, `ambientLightSensor`, `remoteProcedureCall`, `displayIdentificationOnDataOperation`, `tvChannelUpDown`, `flatPanelSubPixelLayout`, `displayTechnologyType`, `displayDescriptorLength`, `transmitDisplayDescriptor`, `enableDisplayOfDisplayDescriptor`, `applicationEnableKey`, `displayEnableKey`, `statusIndicator`, `auxiliaryDisplaySize`, `auxiliaryDisplayData`, `outputSelect`, `assetTag`, `auxiliaryPowerOutput`, `scratchPad`, `audioSpeakerVolume`, `speakerSelect`, `audioMicrophoneVolume`, `audioJackConnectionStatus`, `audioMuteScreenBlank`, `audioTreble`, `audioBass`, `audioBalanceLR`, `audioProcessorMode`, `osd`, `sixAxisHueControlBlue`, `sixAxisHueControlCyan`, `sixAxisHueControlGreen`, `sixAxisHueControlMagenta`, `sixAxisHueControlRed`, `sixAxisHueControlYellow`, `sixAxisSaturationControlBlue`, `sixAxisSaturationControlCyan`, `sixAxisSaturationControlGreen`, `sixAxisSaturationControlMagenta`, `sixAxisSaturationControlRed`, `sixAxisSaturationControlYellow`, `adjustZoom`, `autoColorSetup`, `autoSetup`, `autoSetupOnOff`, `backlightControlLegacy`, `backlightLevelWhite`, `backlightLevelRed`, `backlightLevelGreen`, `backlightLevelBlue`, `blockLutOperation`, `clock`, `clockPhase`, `colorSaturation`, `colorTemperatureIncrement`, `colorTemperatureRequest`, `contrast`, `displayApplication`, `fleshToneEnhancement`, `focus`, `gamma`, `grayScaleExpansion`, `horizontalMoire`, `hue`, `luminance`, `lutSize`, `screenOrientation`, `selectColorPreset`, `sharpness`, `singlePointLutOperation`, `stereoVideoMode`, `tvBlackLevel`, `tvContrast`, `tvSharpness`, `userColorVisionCompensation`, `velocityScanModulation`, `verticalMoire`, `videoBlackLevelBlue`, `videoBlackLevelGreen`, `videoBlackLevelRed`, `videoGainBlue`, `videoGainGreen`, `videoGainRed`, `windowBackground`, `windowControlOnOff`, `windowSelect`, `windowSize`, `windowTransparency`, `restoreFactoryDefaults`, `restoreFactoryLuminanceContrastDefaults`, `restoreFactoryGeometryDefaults`, `restoreFactoryColorDefaults`, `restoreFactoryTvDefaults`, `settings`, `blackStabilizer`, `colorPresetC`, `powerControl`, `topLeftScreenPurity`, `topRightScreenPurity`, `bottomLeftScreenPurity`, `bottomRightScreenPurity`
+### Setting or getting values
 
-## Features
+- `value` - Provides value when required for a feature or operation. Depending on the feature, the value may be an integer number, real number, percentage, `on` or `off` (for togglable features) or string. For most parameters you can use a more direct `-<feature_name>=[value]` syntax instead). When used with the `get` operation, provide this if you explicitly want the current value returned alongside minimum `min` or maximum `max` values.
+- `offset` - Signifies that any of the specified values are offset values (positive or negative) for features where it makes sense (these usually expect some real number or percentage as value). For example, providing `-10%` as value for a parameter will decrease the value of a feature (let's say `brightness`) by 10%.
+- `min` - If added, the `get` operation will return the minimum value if it makes sense for the accessed feature.
+- `max` - If added, the `get` operation will return the maximum value if it makes sense for the accessed feature.
 
-Features can be addressed using the parameter `feature`. Multiple features can be addressed (by separating them via a comma). In this case the relevant operations will apply to them all.
+### Parameters invoking an app feature
 
 - `brightness` - Brightness. Selects the most appropriate brightness control method if more than one is available. A contiguous range of values are accepted. Device (display) specific feature.
 - `combinedBrightness` - Combined brightness (hardware + software). Should only be used if auto-selection using `brightness` is not adequate. A contiguous range of values are accepted. Device (display) specific feature.
@@ -143,7 +141,7 @@ Features can be addressed using the parameter `feature`. Multiple features can b
 - `hardwareBacklight` - Turns Hardware backlight on or off. Works on displays with backlight technology and proper DDC support. Bool value (`on` or `off`) must be specified. Device (display) specific feature.
 - `hiDPI` - Turns HiDPI rendering on or off. Works with resolutions that have both LoDPI and HiDPI alternatives. Bool value (`on` or `off`) must be specified. Device (display) specific feature.
 - `hdr` - Turns HDR mode on or off. Requires third party HDR capable display. Pro feature. Bool value (`on` or `off`) must be specified. Device (display) specific feature.
-- `connected` - Soft-connects or disconnects a display. Requires a display with connection management capable connection. Pro feature. Bool value (`on` or `off`) must be specified. Device (display) specific feature.
+- `connected` - Connects or disconnects a display or virtual screen. For displays, connection management capable connection is required. Pro feature. Bool value (`on` or `off`) must be specified. Device (display) specific feature.
 - `autoBrightness` - Turns auto brightness on or off. Requires an Apple display. Bool value (`on` or `off`) must be specified. Device (display) specific feature.
 - `notch` - Turns the Apple Liquid Retina Display "ears" and "notch" area on or off. Requires a compatible display and works with certain resolutions only that have notched and notchless alternatives. Pro feature. Bool value (`on` or `off`) must be specified. Device (display) specific feature.
 - `main` - Sets a display as a main display (unsetting is only possible by designating an other display as main) or get its main status. Bool value (`on` or `off`) must be specified. Device (display) specific feature.
@@ -159,6 +157,16 @@ Features can be addressed using the parameter `feature`. Multiple features can b
 - `reconfigure` - Redetect/reconfigure displays. Command, no value must be specified. Not a device (display) specific feature.
 - `disconnectAllButMain` - Disconnects all displays except the current main display. Pro feature. Command, no value must be specified. Not a device (display) specific feature.
 - `restartApp` - Restart BetterDisplay. Command, no value must be specified. Not a device (display) specific feature.
+
+### Parameters specific for various features
+
+- `vcp` - Specifies the DDC coontrol code (VCP - Virtual Control Panel) that is being accessed when sending a DDC command. Use VCP name, decimal or a hexadecimal number (supplied with `0x` prefix). Used by the following: `ddc`, `ddcAlt`.
+
+### List of control codes accepted by the `vcp` parameter:
+
+`horizontalFrequency`, `verticalFrequency`, `sourceColorCoding`, `displayUsageTime`, `displayControllerId`, `displayFirmwareLevel`, `osdLanguage`, `powerMode`, `imageMode`, `vcpVersion`, `horizontalPosition`, `horizontalSize`, `horizontalPincushion`, `horizontalPincushionBalance`, `horizontalConvergenceRB`, `horizontalConvergenceMG`, `horizontalLinearity`, `horizontalLinearityBalance`, `verticalPosition`, `verticalSize`, `verticalPincushion`, `verticalPincushionBalance`, `verticalConvergenceRB`, `verticalConvergenceMG`, `verticalLinearity`, `verticalLinearityBalance`, `horizontalParallelogram`, `verticalParallelogram`, `horizontalKeystone`, `verticalKeystone`, `rotation`, `topCornerFlare`, `topCornerHook`, `bottomCornerFlare`, `bottomCornerHook`, `horizontalMirror`, `verticalMirror`, `displayScaling`, `windowPositionTopLeftX`, `windowPositionTopLeftY`, `windowPositionBottomRightX`, `windowPositionBottomRightY`, `scanMode`, `degauss`, `newControlValue`, `softControls`, `activeControl`, `performancePreservation`, `inputSelect`, `inputSelectAlt`, `ambientLightSensor`, `remoteProcedureCall`, `displayIdentificationOnDataOperation`, `tvChannelUpDown`, `flatPanelSubPixelLayout`, `displayTechnologyType`, `displayDescriptorLength`, `transmitDisplayDescriptor`, `enableDisplayOfDisplayDescriptor`, `applicationEnableKey`, `displayEnableKey`, `statusIndicator`, `auxiliaryDisplaySize`, `auxiliaryDisplayData`, `outputSelect`, `assetTag`, `auxiliaryPowerOutput`, `scratchPad`, `audioSpeakerVolume`, `speakerSelect`, `audioMicrophoneVolume`, `audioJackConnectionStatus`, `audioMuteScreenBlank`, `audioTreble`, `audioBass`, `audioBalanceLR`, `audioProcessorMode`, `osd`, `sixAxisHueControlBlue`, `sixAxisHueControlCyan`, `sixAxisHueControlGreen`, `sixAxisHueControlMagenta`, `sixAxisHueControlRed`, `sixAxisHueControlYellow`, `sixAxisSaturationControlBlue`, `sixAxisSaturationControlCyan`, `sixAxisSaturationControlGreen`, `sixAxisSaturationControlMagenta`, `sixAxisSaturationControlRed`, `sixAxisSaturationControlYellow`, `adjustZoom`, `autoColorSetup`, `autoSetup`, `autoSetupOnOff`, `backlightControlLegacy`, `backlightLevelWhite`, `backlightLevelRed`, `backlightLevelGreen`, `backlightLevelBlue`, `blockLutOperation`, `clock`, `clockPhase`, `colorSaturation`, `colorTemperatureIncrement`, `colorTemperatureRequest`, `contrast`, `displayApplication`, `fleshToneEnhancement`, `focus`, `gamma`, `grayScaleExpansion`, `horizontalMoire`, `hue`, `luminance`, `lutSize`, `screenOrientation`, `selectColorPreset`, `sharpness`, `singlePointLutOperation`, `stereoVideoMode`, `tvBlackLevel`, `tvContrast`, `tvSharpness`, `userColorVisionCompensation`, `velocityScanModulation`, `verticalMoire`, `videoBlackLevelBlue`, `videoBlackLevelGreen`, `videoBlackLevelRed`, `videoGainBlue`, `videoGainGreen`, `videoGainRed`, `windowBackground`, `windowControlOnOff`, `windowSelect`, `windowSize`, `windowTransparency`, `restoreFactoryDefaults`, `restoreFactoryLuminanceContrastDefaults`, `restoreFactoryGeometryDefaults`, `restoreFactoryColorDefaults`, `restoreFactoryTvDefaults`, `settings`, `blackStabilizer`, `colorPresetC`, `powerControl`, `topLeftScreenPurity`, `topRightScreenPurity`, `bottomLeftScreenPurity`, `bottomRightScreenPurity`
+
+
 
 
 
