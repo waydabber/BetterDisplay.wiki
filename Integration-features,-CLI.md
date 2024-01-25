@@ -1,7 +1,7 @@
 As of version v2.2.0 BetterDisplay provides various app integration options.
 
 > [!NOTE] 
-> CLI features require app version v2.2.0 or newer.
+> The article reflects app version v2.2.1
 
 > [!WARNING] 
 > Some of the features described in this entry require a [[Pro license|Getting a Pro License]].
