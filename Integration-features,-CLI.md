@@ -175,13 +175,6 @@ Parameters affect how an operation is carried out. Some parameters can be mixed 
 
 <!-- *** ------------------------- END OF GENERATED BETTERDISPLAY CLI HELP TEXT -->
 
-### CLI examples
-
-Here are some discussions and comments that contain examples on how to use various CLI commands:
-
-- https://github.com/waydabber/BetterDisplay/issues/2420#issuecomment-1905697289
-- https://github.com/waydabber/BetterDisplay/discussions/2570?converting=1#discussioncomment-8256300
-
 ## Direct DDC access via CLI (and comparison with m1ddc)
 
 This can serve as an alternative for [m1ddc](https://github.com/waydabber/m1ddc) (with support for all connections, even ones that are not supported by m1ddc). Unlike m1ddc, DDC CLI access requires a running BetterDisplay process. Various examples:
@@ -201,6 +194,13 @@ Set a brightness value and then get the current, min (always 0) and max values:
 Get the current value and max values for brightness:
 
 `./BetterDisplay get -namelike=gp27 -feature=ddc -vcp=luminance -value -max`
+
+## CLI examples
+
+Here are some discussions and comments that contain examples on how to use various CLI commands:
+
+- https://github.com/waydabber/BetterDisplay/issues/2420#issuecomment-1905697289
+- https://github.com/waydabber/BetterDisplay/discussions/2570?converting=1#discussioncomment-8256300
 
 ## License management via command line
 
