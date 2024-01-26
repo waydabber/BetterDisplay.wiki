@@ -175,6 +175,12 @@ Parameters affect how an operation is carried out. Some parameters can be mixed 
 
 <!-- *** ------------------------- END OF GENERATED BETTERDISPLAY CLI HELP TEXT -->
 
+### CLI examples
+
+Here are some discussions and comments that contain examples on how to use various CLI commands:
+
+- https://github.com/waydabber/BetterDisplay/issues/2420#issuecomment-1905697289
+- https://github.com/waydabber/BetterDisplay/discussions/2570?converting=1#discussioncomment-8256300
 
 ## Direct DDC access via CLI (and comparison with m1ddc)
 
@@ -327,5 +333,3 @@ Getting the notification is simple. Just add somewhere an observer:
     } catch {}
   }
 ```
-
-
