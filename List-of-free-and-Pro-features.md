@@ -7,32 +7,10 @@ Please note that this comparison is only meant to give you a big picture, does n
 | | [BetterDisplay](https://betterdisplay.pro) | [MonitorControl](https://github.com/MonitorControl/MonitorControl) | [m1ddc](https://github.com/waydabber/m1ddc) |
 | --- | :-: | :-: | :-: |
 | Easy to use GUI | :free: | :free: | |
-| Custom scaled resolution editing | :free: | | |
-| Native smooth scaling | :moneybag: | | |
-| Disconnect/connect displays | :moneybag: | | |
-| Night Shift for TVs | :free: | | |
-| Display name override | :free: | | |
-| Native, default resolution editing | :free: | |
-| Virtual screen (dummy) creation | :free: | | |
-| Virtual screen association | :free: | | |
-| Display mode selector menu | :free: | | |
-| Resolution slider | :free: | | |
-| Picture in Picture | :moneybag: | | |
-| Custom virtual screens (dummies) | :moneybag: | | |
-| Full screen streaming | :moneybag: | | |
-| Stream/PIP, stretching, off-centering | :moneybag: | | |
-| Stream/PIP rotation, portrait Sidecar | :moneybag: | | |
-| Stream/PIP crop feature | :moneybag: | | |
-| Teleprompter mode (stream flipping) | :moneybag: | | |
-| Mirror configuration | :moneybag: | | |
-| DDC support for most Macs | :free: | :free: | :free: |
-| DDC via the M1/M2 built-in HDMI | :free: | | |
-| DDC for Intel 2018 mini built-in HDMI | :free: | | |
-| DDC brightness control | :free: | :free: | :free: |
-| DDC volume control | :free: | :free: | :free: |
-| DDC input switching | :free: | | :free: |
-| DDC input customization | :free: | | |
-| DDC power control | :free: | | :free: | | :free: |
+| Multi-method brightness control | :free: | :free: | |
+| Native XDR brightness upscaling (Apple Silicon, Intel) | :moneybag: | | |
+| Color table XDR/HDR brightness upscaling (Apple Silicon) | :moneybag: | | |
+| Metal XDR/HDR brightness upscaling (Apple Silicon, Intel) | :moneybag: | | |
 | Native brightness and volume keys | :free: | :free: | |
 | Basic custom keyboard shortcuts | :free: | :free: | |
 | Advanced custom keyboard shortcuts | :moneybag: | | |
@@ -42,11 +20,36 @@ Please note that this comparison is only meant to give you a big picture, does n
 | Software dimming (overlay) | :free: | :free: | |
 | Combined dimming | :free: | :free: | |
 | Dimming to black | :free: | :free: | |
+| DDC support for most Macs | :free: | :free: | :free: |
+| DDC via the M1/M2 built-in HDMI | :free: | | |
+| DDC for Intel 2018 mini built-in HDMI | :free: | | |
+| DDC brightness control | :free: | :free: | :free: |
+| DDC volume control | :free: | :free: | :free: |
+| DDC input switching | :free: | | :free: |
+| DDC input customization | :free: | | |
+| DDC power control | :free: | | :free: | | :free: |
+| Custom scaled resolution editing | :free: | | |
+| Native smooth scaling | :moneybag: | | |
+| Disconnect/connect displays | :moneybag: | | |
+| Night Shift for TVs | :free: | | |
+| Display name override | :free: | | |
+| Native, default resolution editing | :free: | |
+| Virtual screen creation | :free: | | |
+| Virtual screen association | :free: | | |
+| Display mode selector menu | :free: | | |
+| Resolution slider | :free: | | |
+| Picture in Picture | :moneybag: | | |
+| Custom virtual screens | :moneybag: | | |
+| Full screen streaming | :moneybag: | | |
+| Stream/PIP, stretching, off-centering | :moneybag: | | |
+| Stream/PIP rotation, portrait Sidecar | :moneybag: | | |
+| Stream/PIP crop feature | :moneybag: | | |
+| Teleprompter mode (stream flipping) | :moneybag: | | |
+| Mirror configuration | :moneybag: | | |
 | Color adjustments | :moneybag: | | |
 | Color temperature control | :moneybag: | | |
-| XDR extra brightness | :moneybag: | | |
-| Third party HDR extra brightness | :moneybag: | | |
 | HDR extra brightness calibration | :moneybag: | | |
+| Third party HDR extra brightness | :moneybag: | | |
 | Display config protection | :moneybag: | | |
 | EDID retrieval | :free: | | |
 | EDID override (Apple Silicon) | :moneybag: | | |
@@ -54,7 +57,7 @@ Please note that this comparison is only meant to give you a big picture, does n
 | Custom timings on Intel | | | | :moneybag: | | |
 | Color profile selector | :free: | | | :moneybag: | | |
 | SDR/HDR color profile auto-switch | :moneybag: | | |
-| Basic brightness syncing | :hourglass::free: | :free: | |
+| Basic brightness syncing | | :free: | |
 | Advanced Brightness syncing | :hourglass::moneybag: | | |
 | Presets | :hourglass::moneybag: | | |
 | Schedule based settings | :hourglass::moneybag: | | |
