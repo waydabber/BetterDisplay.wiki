@@ -18,6 +18,7 @@ The (seemingly distant) goal of this Wiki is to serve as a User's Guide (once it
 
 - [DIY teleprompter flipped screen](https://github.com/waydabber/BetterDisplay/wiki/DIY-teleprompter-flipped-screen)
 - [Rotated Sidecar](https://github.com/waydabber/BetterDisplay/wiki/Rotated-Sidecar)
+- [Salvage parts of a damaged screen by using virtual screen streaming](https://github.com/waydabber/BetterDisplay/wiki/Salvage-parts-of-a-damaged-screen-by-using-virtual-screen-streaming)
 
 ### App usage
 
