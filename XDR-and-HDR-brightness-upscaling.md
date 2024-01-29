@@ -1,7 +1,7 @@
 The XDR/HDR upscaling feature lets you to increase your display's brightness beyond the standard 100% limit (which corresponds to the maximum SDR - Standard Dynamic Range - brightness of your display).
 
 > [!NOTE] 
-> The article reflects app version v2.0.9 (some screenshots are from older versions)
+> The article reflects app version v2.2.1 (some screenshots are from older versions)
 
 > [!WARNING] 
 > Some of the features described in this entry require a [[Pro license|Getting a Pro License]].
@@ -10,7 +10,7 @@ The XDR/HDR upscaling feature lets you to increase your display's brightness bey
 
 The feature is compatible with the following Macs:
 
-- Requires an Apple Silicon Macs (Intel is currently not supported)
+- Works on Apple Silcion and Intel Macs, depending on the upscaling method used.
 - Any internal or external Apple XDR display (Pro Display XDR, built-in Retina XDR Display of new generation MacBook Pros)
 - Any HDR capable third party display in HDR mode
 
