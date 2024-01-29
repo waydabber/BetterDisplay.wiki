@@ -76,7 +76,12 @@ Note: the setting is worded slightly differently for XDR and third party HDR dis
 
 ## Software/hardware safety considerations
 
-The XDR/HDR upscaling feature does not use any special hacks or undocumented APIs and does not circumvent any protection (software or hardware) put into place by Apple to protect the display against any kind of damage (head, overvoltage etc). In XDR upscale mode, the app simply presents the screen as a bright HDR image which in compliance with how the display was made to work. Apple's displays have built-in heat sensors and protections and they are designed to withstand even direct exposure to sunlight. You can use the feature with a complete peace of mind.
+Software assisted XDR/HDR upscaling methods (color table, Metal) do not use any special hacks or undocumented APIs and does not circumvent protections (software or hardware) put into place by Apple to protect the display against any kind of damage (head, over-voltage etc). In XDR upscale mode, the app simply presents the screen as a bright HDR image which in compliance with how the display is supposed to operate while presenting a HDR content.
+
+> [!WARNING]
+> Unlike software XDR upscaling methods, the native XDR upscaling uses special hacks and undocumented APIs to achieve the upscaling effect - but still does not circumvent hardware protections put in place by Apple.
+
+Apple's displays are built with proper protections/tolerances and they are designed to withstand even direct exposure to sunlight. At the same time it's a fact that LEDs have finite lifespans (normally measured in many years) and the brighter they shine, the shorter they last. Using brightness upscaling can therefore theoretically shorten the lifespan of the display and the elevated sustained heat outputs from the LED array might cause additional wear the LCD layer as well. There are no definitive experience on how all this affects XDR displays on the long run but the current thought is that no issues should emerge in the typical lifespan of the device (until it can be considered obsolete). Use the feature with all this in mind.
 
 ### Battery impact
 
@@ -89,7 +94,7 @@ If the feature is not working as expected, there are some things to check.
 ### What to check if XDR/HDR upscaling does not work
 
 - XDR/HDR upscaling requires Pro. If Pro is not activated and the trial period is over, upscaling will stop working.
-- The feature is compatible with Apple Silicon Macs only so it won't work on Intel.
+- The feature is compatible with Apple Silicon Macs only when the color table method is being used. If you are using an Intel Mac, please choose a different method!
 - Not all Apple made displays support upscaling - you need an Apple XDR display (built-in or external). Studio Display is not compatible.
 - Third party HDR displays must be in HDR mode for the feature to work.
 
@@ -98,11 +103,11 @@ If the feature is not working as expected, there are some things to check.
 The following settings need to be enabled for the feature to work and be easily accessible:
 
 - The feature must be enabled (this is the default setting) for it to work.
-- For the feature to be easily accessible, `Combined brightness` must be enabled under the display in `Settings` > `Displays` (this is the default setting).
-- For the feature to work, `software-based video adjustments` must be enabled, as well as `color table manipulation` (these are all enabled by default).
+- For software upscaling to be easily accessible when any form of hardware brightness control is available (DDC or Apple), `Combined brightness` should be enabled under the display in `Settings` > `Displays` (this is the default setting). Without this you need to use the brightness slider under `Image Adjustment` to adjust upscaling.
+- For the software upscaling methods to work, `software-based video adjustments` must be enabled (these are all enabled by default).
 
 <div align="center">
-<img width="600" alt="Screenshot 2023-03-15 at 13 16 55" src="https://user-images.githubusercontent.com/37590873/225306661-2b624b2b-13e3-4827-9951-26ae117335da.png">
+<img width="600" src="https://github.com/waydabber/BetterDisplay/assets/37590873/141c050f-e2ef-4b70-9170-e7e390daf1a9">
 </div>
 
 ## HDR upscaling calibration - _advanced reading_
