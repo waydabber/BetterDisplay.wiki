@@ -39,5 +39,8 @@ Follow these steps to set up partial streaming for a virtual screen:
 
 5. If you want to set this configuration permanently, you can configure `Resume Stream on Connect` to auto-start the stream or you can set up display association and auto-streaming under the virtual screen's settings so the virtual screen auto connect/disconnect depending on the availability of the damaged screen.
 
+### More resources
+
+- [discord.com/channels/903276571773771796/1197289059454820392](https://discord.com/channels/903276571773771796/1197289059454820392)
 
 
