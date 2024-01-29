@@ -259,7 +259,7 @@ The following Swift struct defines the JSON data structure that a notification s
   }
 ```
 
-Fields:
+#### Fields
 
 - `uuid` - a string (recommended: `UUID().uuidString` but can be anything or empty) - serves to match the returning response notification to the request notification.
 - `commands` - list of commands (see CLI help for available commands)
@@ -295,7 +295,7 @@ The following Swift struct defines the JSON data structure that BetterDisplay wi
   }
 ```
 
-Fields:
+#### Fields
 
 - `uuid` - request identifier.
 - `result` - true or false depending on whether the operation was successful or not.
