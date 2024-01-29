@@ -247,10 +247,65 @@ Hiding activation/deactivation UI and the license key from the app GUI is useful
 
 BetterDisplay can be integrated to third party apps using macOS notification dispatch system.
 
-### Information for developers
+### Sending requests to BetterDisplay
 
-> [!WARNING]
-> Although the feature is available and working, this section of the wiki is still under construction. Also, a reference implementation will be available sometime in the future. If you are interested as a developer and would like to integrate your app with BetterDisplay in some way, please go to the app's Discord channel and contact @waydabber for more information!
+The following Swift struct defines the JSON data structure that a notification sent to BetterDisplay must conform:
+
+```swift
+  struct IntegrationNotificationRequestData: Codable {
+    var uuid: String?
+    var commands: [String] = []
+    var parameters: [String: String?] = [:]
+  }
+```
+
+Fields:
+
+- `uuid` - a string (recommended: `UUID().uuidString` but can be anything or empty) - serves to match the returning response notification to the request notification.
+- `commands` - list of commands (see CLI help for available commands)
+- `parameters` - list of parameters and their (optional) values (see CLI help for available parameters)
+
+The notification about the request must be sent with the following notification name:
+
+`com.betterdisplay.BetterDisplay.request`
+
+#### Example code
+
+The following example code demonstrates how to ask BetterDisplay to set the brightness of all connected displays to 80% (0.8):
+
+```swift
+let integrationNotificationRequestData = IntegrationNotificationRequestData(uuid: UUID().uuidString, commands: ["set"], parameters: ["brightness": "0.8"])
+do {
+ let encodedIntegrationNotificationRequestData = try JSONEncoder().encode(integrationNotificationRequestData)
+ if let encodedIntegrationNotificationRequestDataString = String(data: encodedIntegrationNotificationRequestData, encoding: .utf8) {
+  DistributedNotificationCenter.default().postNotificationName("com.betterdisplay.BetterDisplay.request", object: encodedIntegrationNotificationRequestDataString, userInfo: nil, deliverImmediately: true)
+ }
+} catch {}
+```
+
+### Receiving responses from BetterDisplay
+
+The following Swift struct defines the JSON data structure that BetterDisplay will return as a response:
+
+```swift
+  struct IntegrationNotificationResponseData: Codable {
+    var uuid: String?
+    var result: Bool?
+    var payload: String?
+  }
+```
+
+Fields:
+
+- `uuid` - request identifier.
+- `result` - true or false depending on whether the operation was successful or not.
+- `payload` - returned results (if makes sense for the operation and in a format that makes sense for the operation).
+
+All fields are optional.
+
+BetterDisplay sends the response with the following notification name:
+
+`com.betterdisplay.BetterDisplay.response`
 
 ---
 
