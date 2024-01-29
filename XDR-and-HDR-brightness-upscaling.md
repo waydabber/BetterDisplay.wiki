@@ -42,23 +42,24 @@ The app supports the following hardware and software assisted upscaling methods 
 
 ## How to enable software XDR/HDR upscaling?
 
-If you are using an XDR or a third party HDR display in HDR mode, the feature is enabled by default on Apple Silicon Macs (using the color table method). If your third party HDR display is not in HDR mode, you need to enable HDR by clicking the `Enable HDR`:
+If you are using an XDR or a third party HDR display in HDR mode, brightness upscaling is enabled by default on Apple Silicon Macs (via the color table method). 
 
-<div align="center">
-<img width="297" alt="Screenshot 2023-03-13 at 12 14 49" src="https://user-images.githubusercontent.com/37590873/224686446-e3a45529-f74a-479f-a677-a16cb625a6f5.png">
-</div>
+> [!NOTE]
+> If you are using an Intel Mac, you'll need to make some configuration changes to enable Metal upscaling. If you are using an XDR display, you might want to activate native XDR upscaling instead of the default upscaling. Read the details later on how to configure these!
+
+If your third party (non-Apple) HDR display is not in HDR mode, you need to enable HDR by clicking the `Enable HDR`:
 
 If the feature is properly accessible, you can simply use the keyboard brightness controls and the slider as usual - the brightness range is automatically extended. You can confirm this by looking at the brightness percentage shown in the slider which should reach beyond 100%:
 
 <div align="center">
-<img width="297" alt="Screenshot 2023-03-13 at 12 18 14" src="https://user-images.githubusercontent.com/37590873/224687139-5494ee79-5f0e-42b8-a076-57885d9a22c7.png">
+<img width="346" alt="Screenshot 2024-01-29 at 12 53 25 copy" src="https://github.com/waydabber/BetterDisplay/assets/37590873/4feefc8b-0868-4506-ba96-52cc4cc834c9">
 </div>
 
-### Enabling/disabling hardware native XDR upscaling
+### Enabling/disabling hardware native XDR upscaling (Apple Silicon, Intel, requires Apple XDR display)
 
 > 🚧 Under construction
 
-### Enabling/disabling software upscaling
+### Enabling/disabling software color table upscaling (Apple Silicon only)
 
 You can manually enable/disable the feature (if available) under :gear (`Settings`) > `Displays`:
 
@@ -68,6 +69,10 @@ You can manually enable/disable the feature (if available) under :gear (`Setting
 </div>
 
 Note: the setting is worded slightly differently for XDR and third party HDR displays.
+
+### Enabling/disabling software Metal upscaling (Apple Silicon, Intel)
+
+> 🚧 Under construction
 
 ## Software/hardware safety considerations
 
