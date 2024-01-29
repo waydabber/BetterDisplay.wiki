@@ -1,7 +1,7 @@
 The XDR/HDR upscaling feature lets you to increase your display's brightness beyond the standard 100% limit (which corresponds to the maximum SDR - Standard Dynamic Range - brightness of your display).
 
 > [!NOTE] 
-> The article contains **outdated information** which reflects older app versions and does not take into account UI changes and newer upscaling methods added - **Metal upscaling** (works for Intel Macs too) and **native XDR upscaling** (best approach for XDR displays, both on Apple Silicon and Intel Macs).
+> The article is partially updated (work in progress) and might contain **outdated information** which reflects older app versions and does not take into account UI changes and newer upscaling methods added.
 
 > [!WARNING] 
 > Some of the features described in this entry require a [[Pro license|Getting a Pro License]].
@@ -30,13 +30,19 @@ The brightness can be adjusted using the following methods:
 - Native Apple Keyboard brightness keys
 - Custom keyboard shortcuts
 
-Important: to use the native Apple Keyboard brightness screens, you need to set up Accessibility permissions to the app under System Settings.
+Important: to use the native Apple Keyboard brightness screens, you need to set up Accessibility permissions to the app under System Settings (this is not required when solely native XDR upscaling is configured and used).
 
-More information about brightness control: [[Brightness Control]]
+## What upscaling methods are available?
 
-## How to enable XDR/HDR upscaling?
+The app supports the following hardware and software assisted upscaling methods (in the order of superiority):
 
-If you are using an XDR or a third party HDR display in HDR mode, the feature is enabled by default. If your third party HDR display is not in HDR mode, you need to enable HDR by clicking the `Enable HDR`:
+- **Hardware - native XDR brightness upscaling** - works with Apple XDR displays only (built-in or external), third party HDR displays are not supported. Unlocks the entire brightness range with no strings attached - no clipped or overblown HDR videos, full native sliders compatibility, no extra CPU/GPU usage. Works both on **Apple Silicon** and **Intel** Macs (the latter with an external Pro XDR Display). To activate the feature, select `BetterDisplay XDR` under the `XDR Preset` menu under the display's app menu block. Set up auto-activation for a particular display under `Settings` > `Displays`.
+- **Software - color table XDR/HDR brightness upscaling** - This method manipulates the display's color table (gamma table and EOTF - this affects how color component intensity levels are converted to optical information) in a way that normal desktop SDR content luminance values are extended beyond the SDR range, reaching into the HDR luminance range. Due to technical constraints this method causes clipped HDR content - HDR videos extending beyond SDR brightness levels will be capped at max SDR brightness. Works only on Apple Silicon Macs. Requires HDR to be enabled (on third party displays) and `Color table adjustments` option to be _enabled_ under the display's settings to work.
+- **Software - metal XDR/HDR brightness upscaling** - activated when native XDR or (the default) software upscaling methods are unavailable. Works on Intel Macs too with external HDR or XDR displays. Might cause overblown HDR content (depending on the GPU used and desktop composition details). Requires HDR to be enabled (on third party displays) and `Color table adjustments` option to be _disabled_ under the display's settings to work.
+
+## How to enable software XDR/HDR upscaling?
+
+If you are using an XDR or a third party HDR display in HDR mode, the feature is enabled by default on Apple Silicon Macs (using the color table method). If your third party HDR display is not in HDR mode, you need to enable HDR by clicking the `Enable HDR`:
 
 <div align="center">
 <img width="297" alt="Screenshot 2023-03-13 at 12 14 49" src="https://user-images.githubusercontent.com/37590873/224686446-e3a45529-f74a-479f-a677-a16cb625a6f5.png">
@@ -48,7 +54,11 @@ If the feature is properly accessible, you can simply use the keyboard brightnes
 <img width="297" alt="Screenshot 2023-03-13 at 12 18 14" src="https://user-images.githubusercontent.com/37590873/224687139-5494ee79-5f0e-42b8-a076-57885d9a22c7.png">
 </div>
 
-### Manually enable/disable the feature
+### Enabling/disabling hardware native XDR upscaling
+
+> 🚧 Under construction
+
+### Enabling/disabling software upscaling
 
 You can manually enable/disable the feature (if available) under :gear (`Settings`) > `Displays`:
 
