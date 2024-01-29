@@ -4,7 +4,7 @@ The XDR/HDR upscaling feature lets you to increase your display's brightness bey
 > The article is partially updated (rework in progress) and might contain some outdated information which reflects older app versions and does not take into account UI changes and newer upscaling methods added.
 
 > [!WARNING] 
-> Some of the features described in this entry require a [[Pro license|Getting a Pro License]].
+> Features described in this entry require a [[Pro license|Getting a Pro License]].
 
 ## Compatibility
 
