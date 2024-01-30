@@ -85,7 +85,7 @@ Apple's displays are built with proper protections/tolerances and they are desig
 
 ### Battery impact
 
-The XDR upscaling feature has an impact on battery life - for a small amount of perceived brightness increase more and more extra juice is needed as brightness goes up. This is not an issue when the system is connected to a power source, however when on Battery, please keep in mind that using the feature will draw more power than usual, so use the feature accordingly. This is (most probably) the sole reason why Apple does not allow the XDR screen's brightness to set beyond 500 nits as a standard macOS feature.
+The XDR upscaling feature has an impact on battery life - for a small amount of perceived brightness increase more and more extra juice is needed as brightness goes up. This is not an issue when the system is connected to a power source, however when on Battery, please keep in mind that using the feature will draw more power than usual, so use the feature accordingly. This is (probably) the main reason why Apple does not allow the XDR screen's brightness to set beyond 500 (or 600, depending on model) nits as a standard macOS feature.
 
 ## Troubleshooting
 
