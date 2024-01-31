@@ -16,10 +16,6 @@ The feature is compatible with the following Macs:
 
 In case of third party HDR displays, at least a VESA DisplayHDR 600 or equivalent is recommended for meaningful results (works best on newer display techs - mini-LED etc).
 
-<div align="center">
-<img width="600" alt="screenshot" src="https://user-images.githubusercontent.com/37590873/196447617-eb386296-9937-4762-b6b4-513ad0e06b66.png">
-</div>
-
 ## What upscaling methods are available?
 
 The app supports the following hardware and software assisted upscaling methods (in the order of superiority):
