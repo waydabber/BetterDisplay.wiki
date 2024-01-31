@@ -53,6 +53,21 @@ If the feature is properly accessible, you can simply use the keyboard brightnes
 
 ### Enabling/disabling hardware native XDR upscaling (Apple Silicon, Intel, requires Apple XDR display)
 
+If the feature is generally available and enabled, you can activate native XDR upscaling from under the XDR display's XDR Presets menu by selecting the `BetterDisplay XDR` profile. This will reconfigure the display so native upscaling is enabled. You can then use the keyboard controls or the brightness slider to reach full peak brightness.
+
+<div align="center">
+<img width="327" alt="Screenshot 2024-01-31 at 12 44 29" src="https://github.com/waydabber/BetterDisplay/assets/37590873/8ba2d3b9-5ea1-4ce5-acef-6dff0c8b66e6">
+</div>
+
+You can generally enable/disable the feature under the XDR display's tab under `Settings` > `Displays` and configure auto-activation upon app startup and when the display is connected - so you don't have to manually select the `BetterDisplay XDR` profile.
+
+<img width="950" alt="Screenshot 2024-01-31 at 12 44 56" src="https://github.com/waydabber/BetterDisplay/assets/37590873/40bd0fff-3c86-4f1a-a772-520e9a4e8542">
+
+Under `Native XDR brightness upscaling settings` you can also adjust some more details - among these:
+
+* **XDR brightness scale minimum** - how dark the slider scale can make the screen. The default `1` already provides more dimming (almost to full black) than what's normally available but you can set it to `0` to allow full dimming.
+* **XDR brightness scale maximum** - maximum brightness. This is by default 1600 nits for XDR displays. You can set it to 1000 nits for a more conservative approach (this is the sustained full-white brightness level of XDR displays) or around 1300-1400 if you don't want the display to compensate and lower the brightness at the upper end of the scale when bright content is displayed.
+
 > 🚧 Under construction
 
 ### Enabling/disabling software color table upscaling (Apple Silicon only)
