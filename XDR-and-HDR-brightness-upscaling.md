@@ -68,8 +68,6 @@ Under `Native XDR brightness upscaling settings` you can also adjust some more d
 * **XDR brightness scale minimum** - how dark the slider scale can make the screen. The default `1` already provides more dimming (almost to full black) than what's normally available but you can set it to `0` to allow full dimming.
 * **XDR brightness scale maximum** - maximum brightness. This is by default 1600 nits for XDR displays. You can set it to 1000 nits for a more conservative approach (this is the sustained full-white brightness level of XDR displays) or around 1300-1400 if you don't want the display to compensate and lower the brightness at the upper end of the scale when bright content is displayed.
 
-> 🚧 Under construction
-
 ### Enabling/disabling software color table upscaling (Apple Silicon only)
 
 You can manually enable/disable the feature (if available) under :gear (`Settings`) > `Displays`:
@@ -121,9 +119,13 @@ The following settings need to be enabled for the feature to work and be easily 
 <img width="600" src="https://github.com/waydabber/BetterDisplay/assets/37590873/141c050f-e2ef-4b70-9170-e7e390daf1a9">
 </div>
 
+### Why Brightness seems to actually decreasing on XDR displays at the upper end of the brightness scale when upscaling is in effect?
+
+The XDR display has a peak (1600 nits - available for shorter periods of time and for a smaller area of the screen) and sustained brightness level (1000 nits - available for an all-bright display). By default upscaling settings unlock brightness levels all the way up to 1600 nits, however when the screen is displaying a bright image (mostly white contents, bright wallpaper, light themed GUI etc.), the display hardware will decrease the overall backlight power to remain in the screen's specified thermal and power constraints. You can compensate for this by limiting the native XDR upscaling feature's max XDR brightness level (to around 1300-1400 nits) under `Native XDR brightness upscaling settings` at the display's settings.
+
 ## HDR upscaling calibration - _advanced reading_
 
-For third party display the app tries to automatically calibrate HDR upscaling to match the peak HDR brightness levels reported by the display. However this might not be accurate at all times. If you feel the app is not utilizing all the brightness headroom available with your display, you can manually calibrate the upscaling levels under `Settings` > `Displays` > `Calibrate HDR upscaling`.
+The app tries to automatically calibrate HDR upscaling to match the peak HDR brightness levels reported by the system when software upscaling (color table or Metal) is being used. However this might not be accurate at all times. If you feel the app is not utilizing all the brightness headroom available with your display (or it is set to too much, messing with white saturation), you can manually calibrate the upscaling levels under `Settings` > `Displays` > `Calibrate HDR upscaling`.
 
 <div align="center">
 <img width="600" alt="Screenshot 2023-03-15 at 13 25 36" src="https://user-images.githubusercontent.com/37590873/225308430-19dfa89d-194a-4c8c-9131-113fc5f7ee3f.png">
@@ -172,33 +174,18 @@ BetterDisplay allows you to disable EDR mode (explained above) even when softwar
 
 The app offers multiple brightness control methods.
 
-- Software - color table manipulation - this must be enabled for the XDR/HDR upscale feature to work
-- Software - overlay dimming (this is used when color table manipulation is disabled) - this method is incompatible with XDR/HDR upscaling
-- Hardware - Apple control (for Apple displays) - this is not required, but is compatible with XDR upscaling and it is advised to have this turned on
+- Software - color table manipulation - provides software XDR/HDR upscaling on Apple Silicon Macs.
+- Software - overlay dimming (with or without Metal) - this is used when color table manipulation is disabled. Provides software XDR/HDR upscaling for both Apple Silicon and Intel Macs.
+- Hardware - Apple control (for Apple displays) - this is not required, but is compatible with software XDR upscaling methods and it is advised to have this turned on. For native XDR upscaling this is the control method used.
 - Hardware - DDC brightness control (for third-party displays) - most third party HDR displays do not support DDC brightness in HDR mode properly. So while HDR upscaling is compatible with DDC brightness control, by default the app disables DDC brightness in HDR mode.
 - Combined brightness control - when both hardware (Apple or DDC) and software brightness control is enabled, combined brightness control can be enabled as well (this is the default setting). With combined brightness control the app attempts to provide the widest range of brightness/dimming control form zero (full black) to the maximum upscaled brightness via a single slider and via keyboard control.
 
-If both hardware and software brightness controls are enabled while combined brightness is disabled, the app in certain situations shows multiple brightness sliders (separately for hardware and for software) depending on how the sliders are set up.
+If both hardware and software brightness controls are enabled while combined brightness is disabled, the app in certain situations shows multiple brightness sliders (separately for hardware and for software) depending on how the sliders are set up - but generally hardware brightness control takes precedence and software control (and software upscaling level) can be accessed under Image Adjustments.
 
-_Note: The app signifies the current brightness control setting by varying brightness (sun) icons in the slider._
+> [!NOTE]
+> The app indicates the current brightness control setting and brightness control/upscaling method by varying slider brightness icons and slider labels (if showing slider labels is enabled under `Settings` > `Menu`).
 
 The brightness range (brightness percentage limits) change depending on the active brightness control method.
-
-### Software (colortable) brightness control only
-
-> 🚧 Under construction
-
-### Third party HDR displays: DDC brightness control and upscaling
-
-> 🚧 Under construction
-
-### XDR displays: Apple brightness control and upscaling
-
-> 🚧 Under construction
-
-### Show subsliders for combined brightness control
-
-> 🚧 Under construction
 
 ## Color table based upscaling and on-screen HDR content - _advanced reading_
 
@@ -211,7 +198,7 @@ This is not a serious limitation as watching HDR content makes sense only if the
 
 ### Making sure display shows unclipped HDR content when using the app brightness slider
 
-The brightness slider clearly indicates when HDR content appears unclipped. If the combined brightness slider is shown, the slider will snap to a "Min HW" and "Max HW" value - these represent the low and high boundaries of the slider that uses solely hardware brightness control - in this range HDR content shows unclipped:
+The brightness slider clearly indicates when HDR content appears unclipped with the color table method. If the combined brightness slider is shown, the slider will snap to a "Min HW" and "Max HW" value - these represent the low and high boundaries of the slider that uses solely hardware brightness control - in this range HDR content shows unclipped:
 
 <div align="center">
 <img width="297" alt="Screenshot 2023-03-15 at 17 21 04" src="https://user-images.githubusercontent.com/37590873/225374772-1cb0efb2-c882-4db2-9be4-431216b7ee3c.png">
