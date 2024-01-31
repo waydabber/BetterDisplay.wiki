@@ -173,9 +173,7 @@ Technical details: when XDR upscaling is enabled, the app puts the display into 
 BetterDisplay allows you to disable EDR mode (explained above) even when software XDR upscaling is enabled. For this you need to uncheck `Enable Continuous XDR upscaling readiness` under `Settings` > `Advanced`. This will make transition to upscaled brightness somewhat slow and choppy as the display needs to be put to EDR mode all the time and the brightness headroom must ramp-up properly for the upscaling feature to work with its full potential.
 
 <div align="center">
-
 <img width="600" alt="Screenshot 2024-01-29 at 13 38 57" src="https://github.com/waydabber/BetterDisplay/assets/37590873/d9763678-d4dc-4253-bcf7-4c12179658c7">
-
 </div>
 
 ## Upscaling and brightness control methods
