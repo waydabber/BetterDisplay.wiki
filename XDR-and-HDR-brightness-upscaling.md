@@ -72,7 +72,7 @@ Under `Native XDR brightness upscaling settings` you can also adjust some more d
 
 You can manually enable/disable the feature (if available) under :gear (`Settings`) > `Displays`:
 
-<img width="957" alt="Screenshot 2024-01-31 at 13 10 56" src="https://github.com/waydabber/BetterDisplay/assets/37590873/486e6606-00ed-4d22-adf6-2b8e08599c2d">
+<img width="600" alt="Screenshot 2024-01-31 at 13 10 56" src="https://github.com/waydabber/BetterDisplay/assets/37590873/486e6606-00ed-4d22-adf6-2b8e08599c2d">
 
 Note: the setting is worded slightly differently for XDR and third party HDR displays.
 
@@ -83,7 +83,7 @@ In order to enable Metal upscaling, you need to simply disable color table adjus
 > [!NOTE]
 > On Intel Macs you need to do this step in order to achieve upscaling for HDR displays (for XDR displays it is recommended to use  native XDR upscaling instead).
 
-<img width="957" alt="Screenshot 2024-01-31 at 13 11 13" src="https://github.com/waydabber/BetterDisplay/assets/37590873/d9aa73f1-446c-46c3-bcb8-8eff2c786095">
+<img width="600" alt="Screenshot 2024-01-31 at 13 11 13" src="https://github.com/waydabber/BetterDisplay/assets/37590873/d9aa73f1-446c-46c3-bcb8-8eff2c786095">
 
 ## Software/hardware safety considerations
 
@@ -165,7 +165,7 @@ BetterDisplay allows you to disable EDR mode (explained above) even when softwar
 
 <div align="center">
 
-<img width="950" alt="Screenshot 2024-01-29 at 13 38 57" src="https://github.com/waydabber/BetterDisplay/assets/37590873/d9763678-d4dc-4253-bcf7-4c12179658c7">
+<img width="600" alt="Screenshot 2024-01-29 at 13 38 57" src="https://github.com/waydabber/BetterDisplay/assets/37590873/d9763678-d4dc-4253-bcf7-4c12179658c7">
 
 </div>
 
