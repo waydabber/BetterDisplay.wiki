@@ -61,7 +61,9 @@ If the feature is generally available and enabled, you can activate native XDR u
 
 You can generally enable/disable the feature under the XDR display's tab under `Settings` > `Displays` and configure auto-activation upon app startup and when the display is connected - so you don't have to manually select the `BetterDisplay XDR` profile.
 
+<div align="center">
 <img width="950" alt="Screenshot 2024-01-31 at 12 44 56" src="https://github.com/waydabber/BetterDisplay/assets/37590873/40bd0fff-3c86-4f1a-a772-520e9a4e8542">
+</div>
 
 Under `Native XDR brightness upscaling settings` you can also adjust some more details - among these:
 
@@ -72,7 +74,9 @@ Under `Native XDR brightness upscaling settings` you can also adjust some more d
 
 You can manually enable/disable the feature (if available) under :gear (`Settings`) > `Displays`:
 
+<div align="center">
 <img width="600" alt="Screenshot 2024-01-31 at 13 10 56" src="https://github.com/waydabber/BetterDisplay/assets/37590873/486e6606-00ed-4d22-adf6-2b8e08599c2d">
+</div>
 
 Note: the setting is worded slightly differently for XDR and third party HDR displays.
 
@@ -83,7 +87,9 @@ In order to enable Metal upscaling, you need to simply disable color table adjus
 > [!NOTE]
 > On Intel Macs you need to do this step in order to achieve upscaling for HDR displays (for XDR displays it is recommended to use  native XDR upscaling instead).
 
+<div align="center">
 <img width="600" alt="Screenshot 2024-01-31 at 13 11 13" src="https://github.com/waydabber/BetterDisplay/assets/37590873/d9aa73f1-446c-46c3-bcb8-8eff2c786095">
+</div>
 
 ## Software/hardware safety considerations
 
@@ -130,16 +136,19 @@ The XDR display has a peak (1600 nits - available for shorter periods of time an
 The app tries to automatically calibrate HDR upscaling to match the peak HDR brightness levels reported by the system when software upscaling (color table or Metal) is being used. However this might not be accurate at all times. If you feel the app is not utilizing all the brightness headroom available with your display (or it is set to too much, messing with white saturation), you can manually calibrate the upscaling levels under `Settings` > `Displays` > `Calibrate HDR upscaling`.
 
 <div align="center">
-<img width="600" alt="Screenshot 2023-03-15 at 13 25 36" src="https://user-images.githubusercontent.com/37590873/225308430-19dfa89d-194a-4c8c-9131-113fc5f7ee3f.png">
+<img width="600" alt="Screenshot 2024-01-31 at 13 15 42" src="https://github.com/waydabber/BetterDisplay/assets/37590873/e05da9bf-f1e1-4709-b1ae-2df4839dc5a7">
 </div>
 
 During calibration a slider and a control image appears which will help you in the calibration process - the goal of calibration is to maximize brightness while avoiding white saturation crush.
 
 <div align="center">
-<img width="600" alt="Screenshot 2023-03-15 at 13 26 33" src="https://user-images.githubusercontent.com/37590873/225309271-b958ca5c-d1bd-419e-a769-69855273ab30.png">
+<img width="600" alt="Screenshot 2024-01-31 at 13 16 21" src="https://github.com/waydabber/BetterDisplay/assets/37590873/0b1bec6c-c40b-4740-a79b-2a9092f1ff51">
 </div>
 
 For added accuracy, you can check your white saturation levels using relevant [display test patterns](http://www.lagom.nl/lcd-test/white.php).
+
+> [!NOTE]
+> Calibration works for both color table and Metal based software upscaling. For native XDR displays you can alter the maximum brightness level under the display's `Native XDR brightness upscaling settings` section.
 
 ### Dynamic calibration on Apple XDR displays for software upscaling methods
 
