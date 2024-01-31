@@ -72,16 +72,18 @@ Under `Native XDR brightness upscaling settings` you can also adjust some more d
 
 You can manually enable/disable the feature (if available) under :gear (`Settings`) > `Displays`:
 
-<div align="center">
-<img width="400" alt="Screenshot 2023-03-13 at 14 17 46" src="https://user-images.githubusercontent.com/37590873/224713311-2aaedc2d-fd78-480a-a855-e0c9644f2778.png">
-<img width="400" alt="Screenshot 2023-03-13 at 14 17 50" src="https://user-images.githubusercontent.com/37590873/224713322-d0feb744-45fb-463b-b1e7-a3c49e325532.png">
-</div>
+<img width="957" alt="Screenshot 2024-01-31 at 13 10 56" src="https://github.com/waydabber/BetterDisplay/assets/37590873/486e6606-00ed-4d22-adf6-2b8e08599c2d">
 
 Note: the setting is worded slightly differently for XDR and third party HDR displays.
 
 ### Enabling/disabling software Metal upscaling (Apple Silicon, Intel)
 
-> 🚧 Under construction
+In order to enable Metal upscaling, you need to simply disable color table adjustments and keep XDR or HDR brightness upscaling enabled.
+
+> [!NOTE]
+> On Intel Macs you need to do this step in order to achieve upscaling for HDR displays (for XDR displays it is recommended to use  native XDR upscaling instead).
+
+<img width="957" alt="Screenshot 2024-01-31 at 13 11 13" src="https://github.com/waydabber/BetterDisplay/assets/37590873/d9aa73f1-446c-46c3-bcb8-8eff2c786095">
 
 ## Software/hardware safety considerations
 
