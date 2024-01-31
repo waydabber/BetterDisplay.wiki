@@ -232,7 +232,7 @@ When using keyboard controls, it might be difficult to discern whether the curre
 These settings can be enabled/disabled under `Settings` > `Advanced`:
 
 <div align="center">
-<img width="600" alt="Screenshot 2023-03-15 at 17 35 57" src="https://user-images.githubusercontent.com/37590873/225379268-27edacca-3151-4fc3-9143-7e61d5126cf1.png">
+<img width="600" alt="Screenshot 2024-01-31 at 13 26 58" src="https://github.com/waydabber/BetterDisplay/assets/37590873/6f117d9d-5647-4264-beb8-22710f192779">
 </div>
 
 #### Intermediate keyboard/OSD step at neutral settings
@@ -252,7 +252,7 @@ With this setting enabled (by default it is disabled), the app briefly show an u
 When the app restores neutral settings so HDR content is not clipped, there might be a very brief flash/flicker on screen especially in multi-monitor mode (it might affect all screens). Because of this, setting neutral can be turned off under `Settings` > `Advanced`. It is best to leave this setting as default, but if HDR accuracy is not a concern, it can be safely changed.
 
 <div align="center">
-<img width="600" alt="Screenshot 2023-03-15 at 18 01 03" src="https://user-images.githubusercontent.com/37590873/225385644-4b807eac-210c-4125-9870-3728e146803f.png">
+<img width="600" alt="Screenshot 2024-01-31 at 13 30 16" src="https://github.com/waydabber/BetterDisplay/assets/37590873/58d32883-9a33-4270-bf84-81529cd805b2">
 </div>
 
 Important note: HDR content is clipped when certain color adjustments are in place (sliders under app menu's `Image Adjustments` submenu) even when XDR/HDR upscaling is not utilized.
