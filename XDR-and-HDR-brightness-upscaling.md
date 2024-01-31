@@ -62,7 +62,7 @@ If the feature is generally available and enabled, you can activate native XDR u
 You can generally enable/disable the feature under the XDR display's tab under `Settings` > `Displays` and configure auto-activation upon app startup and when the display is connected - so you don't have to manually select the `BetterDisplay XDR` profile.
 
 <div align="center">
-<img width="950" alt="Screenshot 2024-01-31 at 12 44 56" src="https://github.com/waydabber/BetterDisplay/assets/37590873/40bd0fff-3c86-4f1a-a772-520e9a4e8542">
+<img width="600" alt="Screenshot 2024-01-31 at 12 44 56" src="https://github.com/waydabber/BetterDisplay/assets/37590873/40bd0fff-3c86-4f1a-a772-520e9a4e8542">
 </div>
 
 Under `Native XDR brightness upscaling settings` you can also adjust some more details - among these:
