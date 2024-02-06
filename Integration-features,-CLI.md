@@ -425,3 +425,7 @@ Getting the notification is simple. Just add somewhere an observer:
 ```
 
 Some additional considerations: https://github.com/waydabber/BetterDisplay/issues/2532#issuecomment-1921127320
+
+## App Intents support (macOS Shortcuts)
+
+The app supports the macOS Shortcuts apps via the App Intents framework as well. Please note that not all operations are available as App Intents - for advanced users it is recommended to use CLI from the Shortcuts app.
