@@ -233,6 +233,10 @@ Here are some discussions and comments that contain examples on how to use vario
 - https://github.com/waydabber/BetterDisplay/issues/2420#issuecomment-1905697289
 - https://github.com/waydabber/BetterDisplay/discussions/2570?converting=1#discussioncomment-8256300
 
+Managing virtual screens:
+
+https://github.com/waydabber/BetterDisplay/issues/2521#issuecomment-1928114756
+
 ## License management via command line
 
 Activating and deactivating licenses via command line comes handy in a corporate environment using automated license management solutions.
