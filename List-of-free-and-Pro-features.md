@@ -58,6 +58,8 @@ Please note that this comparison is only meant to give you a big picture, does n
 | Color profile selector | :free: | | | :moneybag: | | |
 | SDR/HDR color profile auto-switch | :moneybag: | | |
 | Basic brightness syncing | | :free: | |
+| Display groups | :hourglass::moneybag: | | |
+| Advanced layout management | :hourglass::moneybag: | | |
 | Advanced Brightness syncing | :hourglass::moneybag: | | |
 | Presets | :hourglass::moneybag: | | |
 | Schedule based settings | :hourglass::moneybag: | | |
