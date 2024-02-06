@@ -58,17 +58,17 @@ Please note that this comparison is only meant to give you a big picture, does n
 | Color profile selector | :free: | | | :moneybag: | | |
 | SDR/HDR color profile auto-switch | :moneybag: | | |
 | Basic brightness syncing | | :free: | |
+| Command Line Integration | :free: | | :free: |
+| macOS Shortcuts app (App Intents) | :free: | | |
+| HTTP, custom URL scheme | :free: | | |
+| [MediaMate](https://wouter01.github.io/MediaMate/) integration | :moneybag: | | |
+| Open source | | :free: | :free: |
 | Display groups | :hourglass::moneybag: | | |
 | Advanced layout management | :hourglass::moneybag: | | |
 | Advanced Brightness syncing | :hourglass::moneybag: | | |
 | Presets | :hourglass::moneybag: | | |
 | Schedule based settings | :hourglass::moneybag: | | |
 | App specific settings | :hourglass::moneybag: | | |
-| Command Line Integration | :free: | | :free: |
-| macOS Shortcuts app (App Intents) | :free: | | |
-| HTTP, custom URL scheme | :free: | | |
-| [MediaMate](https://wouter01.github.io/MediaMate/) integration | :moneybag: | | |
-| Open source | | :free: | :free: |
 | | | | | | | | |
 | License cost | $18/€18+tax | \$0 | $0 |
 | Trial days | 14 | \- | \- |
