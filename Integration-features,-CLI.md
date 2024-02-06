@@ -423,3 +423,5 @@ Getting the notification is simple. Just add somewhere an observer:
     } catch {}
   }
 ```
+
+Some additional considerations: https://github.com/waydabber/BetterDisplay/issues/2532#issuecomment-1921127320
