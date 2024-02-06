@@ -235,7 +235,7 @@ Here are some discussions and comments that contain examples on how to use vario
 
 Managing virtual screens:
 
-https://github.com/waydabber/BetterDisplay/issues/2521#issuecomment-1928114756
+- https://github.com/waydabber/BetterDisplay/issues/2521#issuecomment-1928114756
 
 ## License management via command line
 
