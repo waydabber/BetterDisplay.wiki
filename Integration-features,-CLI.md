@@ -342,7 +342,11 @@ BetterDisplay sends the response with the following notification name:
 
 `com.betterdisplay.BetterDisplay.response`
 
----
+### betterdisplaycli
+
+Check out betterdisplaycli which serves as a simple CLI tool for BetterDisplay and demonstrates how to integrate your app using notification dispatch:
+
+https://github.com/waydabber/betterdisplaycli
 
 ## OSD notification dispatch integration
 
