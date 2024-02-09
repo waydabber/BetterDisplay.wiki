@@ -8,7 +8,7 @@ BetterDisplay gives you both HiDPI resolutions when it is unavailable and flexib
 
 Some Macs have issues with custom resolutions. Apple Silicon Macs notoriously don't allow sub-4K resolution displays to have HiDPI ("Retina") resolutions even though some 1440p display would greatly benefit from having a HiDPI "Retina" mode _(Update: app version v1.4.6 or newer enables some HiDPI resolution by default on these displays on Ventura 13.2 or later without any special configuration)_. On other Macs the resolution options for wide displays are too constrained.
 
-BetterDisplay solves the problem by **unlocking your screens making them fully scalable natively while providing a nice HiDPI resolution slider to freely scale the desktop size**. Also available is the option to create a flexible virtual screen (dummy) that support an unprecedented range of Retina resolutions. You can then utilize this virtual screen as a mirror source for your display achieving any HiDPI resolution or for other purposes.
+BetterDisplay solves the problem by **unlocking your screens making them fully scalable natively while providing a nice HiDPI resolution slider to freely scale the desktop size**. Also available is the option to create a flexible virtual screen that support an unprecedented range of Retina resolutions. You can then utilize this virtual screen as a mirror source for your display achieving any HiDPI resolution or for other purposes.
 
 ## Setting up native smooth scaling
 
@@ -48,7 +48,7 @@ https://github.com/waydabber/BetterDisplay/assets/37590873/a55ad33c-0638-4858-a7
 - The feature is **compatible with macOS Monterey 12.4+, macOS Ventura** and works on natively connected (USB-C, DisplayPort, HDMI) and built-in displays. The maximum allowed scaled (HiDPI) desktop size can't exceed the native display resolution. You'll also need the latest BetterDisplay version.
 - The feature works if the system properly detects the `Native panel pixel resolution`. If this is not correctly shown for your display under `Settings` > `Displays`, please select the `Edit native panel pixel resolution` option and enter the correct values!
 - The slider 100% will be the `Default resolution` (on normally LoDPI display this tends to be the native resoltuion - which will mean the slider maxes out at 100%, on HiDPI display half of the native resolution - which will make the resolution slider max out at 200%). If you want to rescale the resolution slider, change the `Default resolution` to an accessible different resolution than it is set.
-- The maximum resolution that can be set for low PPI displays corresponds to the `Native panel pixel resolution` which is available only as normal resolution (not HiDPI). Converting the native resolution to HIDPI would not make sense (except for some special use cases like screenshot and accessibility zooming quality improvement) - for this or to achieve a higher-than-native-resolution scaling (for extra screen real estate) you can continue to use virtual screen (dummy) mirroring.
+- The maximum resolution that can be set for low PPI displays corresponds to the `Native panel pixel resolution` which is available only as normal resolution (not HiDPI). Converting the native resolution to HIDPI would not make sense (except for some special use cases like screenshot and accessibility zooming quality improvement) - for this or to achieve a higher-than-native-resolution scaling (for extra screen real estate) you can continue to use virtual screen mirroring.
 - The **maximum horizontal pixel count is constrained on the entry-level M1/M2 configurations to 6K** (meaning 6144px or 3072px HiDPI). On M1/M2 Pro/Max/Ultra the max horizontal pixel count is 8K (meaning 7680px, which translates to max 3840px horizontal HiDPI resolution). These limits might pose an issue to ultra-wide display users trying to go beyond a certain horizontal resolution.
 - On some displays the native resolution is not reported properly by the OS. This causes issues with native smooth scaling. In order to make the feature work, you need to manually set the native panel pixel resolution.
 
@@ -63,7 +63,7 @@ https://github.com/waydabber/BetterDisplay/assets/37590873/a55ad33c-0638-4858-a7
 </div>
 </details>
 
-## Scaled HiDPI resolutions with virtual screen (dummy) mirroring
+## Scaled HiDPI resolutions with virtual screen mirroring
 
 An alternative (for some scenarios the only valid) approach is to create a virtual screen and mirror or stream it to your real display in order to get custom resolutions. This works for Sidecar and other non-native devices (like DisplayLink) and also enables scaling beyond the native resolution of the display panel on Apple Silicon (for added screen real estate).
 
@@ -105,9 +105,9 @@ Please note that some apps (mostly those that use Apple's Mac Catalyst technolog
 
 ### Notes and troubleshooting for the virtual screen mirroring method
   
-- Due to the finnicky nature of macOS display and mirror management, sometimes setting up the mirror fails or the mirror reverts to work 'the other way around' (namely instead of the virtual screen being mirrored to the display, the display is being mirrored to the virtual screen). In this case you should stop the mirroring (select `Mirror Target` > `Stop Mirroring`) and reconfigure the mirror under the virtual screen (dummy) in the display list `Mirror Target` > `Display Name`.
+- Due to the finnicky nature of macOS display and mirror management, sometimes setting up the mirror fails or the mirror reverts to work 'the other way around' (namely instead of the virtual screen being mirrored to the display, the display is being mirrored to the virtual screen). In this case you should stop the mirroring (select `Mirror Target` > `Stop Mirroring`) and reconfigure the mirror under the virtual screen in the display list `Mirror Target` > `Display Name`.
 - Sometimes the created mirror might not be the main display (the display with the menu bar and the one where windows are located by default) or a created but invisible virtual screen becomes the main display which makes moving forward difficult. You can easily change any display or mirror set to be main by simply choosing `Settings` > `Set as main` under the display in the app menu.
-- If you find that your new dummy or dummy mirror is not located where you actually want it to be relative to your other displays, you can easily move around a display using `Settings` > `Move Next to ...` from the app menu.
+- If you find that your new virtual screen or virtual screen mirror is not located where you actually want it to be relative to your other displays, you can easily move around a display using `Settings` > `Move Next to ...` from the app menu.
 - You can configure both mirroring, main status, resolution and everything else in System Settings the old fashioned way as well. If you are not using Pro, you need to use System Settings to set up mirroring.
 </details>
 
