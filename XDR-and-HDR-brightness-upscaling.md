@@ -20,7 +20,7 @@ In case of third party HDR displays, at least a VESA DisplayHDR 600 or equivalen
 
 The app supports the following hardware and software assisted upscaling methods (in the order of superiority):
 
-- **Hardware - native XDR brightness upscaling** - works with Apple XDR displays only (built-in or external), third party HDR displays are not supported. Unlocks the entire brightness range with no strings attached - no clipped or overblown HDR videos, full native sliders compatibility, no extra CPU/GPU usage. Works both on **Apple Silicon** and **Intel** Macs (the latter with an external Pro XDR Display). To activate the feature, select `BetterDisplay XDR` under the `XDR Preset` menu under the display's app menu block. Set up auto-activation for a particular display under `Settings` > `Displays`.
+- **Hardware - native XDR brightness upscaling** - works with Apple XDR displays only (built-in), third party HDR displays are not supported. Unlocks the entire brightness range with no strings attached - no clipped or overblown HDR videos, full native sliders compatibility, no extra CPU/GPU usage. Works on **Apple Silicon**. To activate the feature, select `BetterDisplay XDR` under the `XDR Preset` menu under the display's app menu block. Set up auto-activation for a particular display under `Settings` > `Displays`.
 - **Software - color table XDR/HDR brightness upscaling** - This method manipulates the display's color table (gamma table and EOTF - this affects how color component intensity levels are converted to optical information) in a way that normal desktop SDR content luminance values are extended beyond the SDR range, reaching into the HDR luminance range. Due to technical constraints this method causes clipped HDR content - HDR videos extending beyond SDR brightness levels will be capped at max SDR brightness. Works only on Apple Silicon Macs. Requires HDR to be enabled (on third party displays) and `Color table adjustments` option to be _enabled_ under the display's settings to work.
 - **Software - metal XDR/HDR brightness upscaling** - activated when native XDR or (the default) software upscaling methods are unavailable. Works on Intel Macs too with external HDR or XDR displays. Might cause overblown HDR content (depending on the GPU used and desktop composition details). Requires HDR to be enabled (on third party displays) and `Color table adjustments` option to be _disabled_ under the display's settings to work.
 
@@ -51,7 +51,7 @@ If the feature is properly accessible, you can simply use the keyboard brightnes
 <img width="346" alt="Screenshot 2024-01-29 at 12 53 25 copy" src="https://github.com/waydabber/BetterDisplay/assets/37590873/4feefc8b-0868-4506-ba96-52cc4cc834c9">
 </div>
 
-### Enabling/disabling hardware native XDR upscaling (Apple Silicon, Intel, requires Apple XDR display)
+### Enabling/disabling hardware native XDR upscaling (Apple Silicon, requires Apple XDR display)
 
 If the feature is generally available and enabled, you can activate native XDR upscaling from under the XDR display's XDR Presets menu by selecting the `BetterDisplay XDR` profile. This will reconfigure the display so native upscaling is enabled. You can then use the keyboard controls or the brightness slider to reach full peak brightness.
 
@@ -69,6 +69,10 @@ Under `Native XDR brightness upscaling settings` you can also adjust some more d
 
 * **XDR brightness scale minimum** - how dark the slider scale can make the screen. The default `1` already provides more dimming (almost to full black) than what's normally available but you can set it to `0` to allow full dimming.
 * **XDR brightness scale maximum** - maximum brightness. This is by default 1600 nits for XDR displays. You can set it to 1000 nits for a more conservative approach (this is the sustained full-white brightness level of XDR displays) or around 1300-1400 if you don't want the display to compensate and lower the brightness at the upper end of the scale when bright content is displayed.
+
+> [!WARNING]
+>
+> The feature can be turned on for external Pro Display XDR screens (Apple Silicon, Intel), but this is experimental and might not work properly but cause a reconnect loop with such display. Proceed with caution!
 
 ### Enabling/disabling software color table upscaling (Apple Silicon only)
 
