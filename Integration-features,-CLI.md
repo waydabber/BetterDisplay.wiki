@@ -20,8 +20,6 @@ Various integration features must be activated under Settings > Application > In
 
 
 
-BetterDisplay Version 2.2.3 Pre-Release Build 26965 - Integration Help
-
 ## General overview and syntax
 
 The app supports the following integration methods:
@@ -177,7 +175,7 @@ Parameters affect how an operation is carried out. Some parameters can be mixed 
 - `resolution` - Display/screen resolution (in WIDTHxHEIGHT) format. Specific values must be provided. Device (display) specific feature.
 - `refreshRate` - Refresh rate (in Hz). Specific values must be provided. Device (display) specific feature.
 - `colorDepth` - Color depth (typically: 8 or 10 bits per channel). Setting this value works on Intel Macs only. Specific values must be provided. Device (display) specific feature.
-- `placement` - Display placement in the global coordinate space of the display layout (in X:Y format). Uses logical pixels. Specific values must be provided. Device (display) specific feature. Pro feature.
+- `placement` - Display placement in the global coordinate space of the display layout (in `XxY` format). Uses logical pixels. Specific values must be provided. Device (display) specific feature. Pro feature.
 - `mute` - Display mute. Works on devices with volume control (DDC volume and optionally DDC mute). Bool value (`on` or `off`) must be specified. Device (display) specific feature.
 - `hardwareBacklight` - Turns Hardware backlight on or off. Works on displays with backlight technology and proper DDC support. Bool value (`on` or `off`) must be specified. Device (display) specific feature.
 - `hiDPI` - Turns HiDPI rendering on or off. Works with resolutions that have both LoDPI and HiDPI alternatives. Bool value (`on` or `off`) must be specified. Device (display) specific feature.
