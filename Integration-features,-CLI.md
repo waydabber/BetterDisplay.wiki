@@ -1,4 +1,4 @@
-As of version v2.2.0 BetterDisplay provides various app integration options.
+BetterDisplay provides various app integration options.
 
 > [!NOTE] 
 > The article reflects app version v2.2.3
@@ -15,9 +15,6 @@ Various integration features must be activated under Settings > Application > In
 <div align="center">
 <img width="700" alt="Screenshot 2024-01-08 at 17 35 13" src="https://github.com/waydabber/BetterDisplay/assets/37590873/2d5dd1cc-6c47-4b58-a288-f02afc364fc2">
 </div>
-
-> [!NOTE]
-> Please note that the following guide was updated to reflect app version v2.2.2.
 
 <!-- *** ------------------------- START OF GENERATED BETTERDISPLAY CLI HELP TEXT -->
 
@@ -318,9 +315,6 @@ When the app is already activated, the license key can be omitted (the output wi
 ### Deactivate an other activation
 
 When the app is already activated, the license key can be omitted. 
-
-> [!WARNING]
-> This command requires app version v2.2.1 or newer!
 
 `./BetterDisplay manageLicense -deactivate -activationid=<activation ID> -key=<license key>`
 
