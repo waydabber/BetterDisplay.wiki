@@ -246,7 +246,11 @@ Here are some discussions and comments that contain examples on how to use vario
 - https://github.com/waydabber/BetterDisplay/issues/2420#issuecomment-1905697289
 - https://github.com/waydabber/BetterDisplay/discussions/2570?converting=1#discussioncomment-8256300
 
-Color profiles and XDR presets (v2.2.3 or newer):
+Changing display modes:
+
+- https://github.com/waydabber/BetterDisplay/issues/2646#issuecomment-1946631590
+
+Color profiles and XDR presets:
 
 - https://github.com/waydabber/BetterDisplay/issues/2633#issuecomment-1939349170
 - https://github.com/waydabber/BetterDisplay/issues/2634#issuecomment-1939526260
