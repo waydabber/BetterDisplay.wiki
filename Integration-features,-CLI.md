@@ -1,7 +1,7 @@
 As of version v2.2.0 BetterDisplay provides various app integration options.
 
 > [!NOTE] 
-> The article reflects app version v2.2.2
+> The article reflects app version v2.2.3
 
 > [!WARNING] 
 > Some of the features described in this entry require a [[Pro license|Getting a Pro License]].
@@ -23,6 +23,8 @@ Various integration features must be activated under Settings > Application > In
 
 
 
+BetterDisplay Version 2.2.3 Pre-Release Build 26965 - Integration Help
+
 ## General overview and syntax
 
 The app supports the following integration methods:
@@ -31,20 +33,30 @@ The app supports the following integration methods:
 - Custom URL scheme based integration
 - HTTP integration
 - Notification based integration - for more details on this, see: https://betterdisplay.pro/integration
+- macOS Shortcuts (App Intents)
 
 The various integration methods can be separately enabled and disabled under Settings in the application UI.
 
 An integration command might receive one or more operations and zero or more parameters. A parameter might or might not have a value associated with it.
 
-### Syntax for command line integration:
+### Syntax for command line access:
 
 `./BetterDisplay operation [operation] [-parameter[=value]] [-parameter[=value]]`
 
-The app binary `BetterDisplay` is available in the installed macOS app bundle (the full path when installed under `Applications` is `/Applications/BetterDisplay.app/Contents/MacOS/BetterDisplay`).
+Notes:
 
-Example (sets the brightness of a display with the name `MyDisplay` to 80%):
+- The app binary `BetterDisplay` is available in the installed macOS app bundle (the full path when installed under `Applications` is `/Applications/BetterDisplay.app/Contents/MacOS/BetterDisplay`).
+- You can use both single and double hyphen parameter style.
+
+You can also use `betterdisplaycli` for simpler access. Installation via Homebrew:
+
+`brew install waydabber/betterdisplay/betterdisplaycli`
+
+Examples (both commands set the brightness of a display with the name `MyDisplay` to 80%):
 
 `./BetterDisplay set -name=MyDisplay -brightness=0.8`
+
+`betterdisplaycli set --name=MyDisplay --brightness=80%`
 
 ### Syntax for custom URL scheme integration:
 
@@ -67,6 +79,8 @@ Example (raw URL and scripted access using `curl` command with proper escaping):
 `curl http://localhost:55777/set\?name=MyDisplay\&brightness=0.8`
 
 The listening port can be customized under Settings. Example uses local access via `localhost` - use the appropriate hostname with remote calls. To safeguard access, a special token can optionally be defined in Settings which must then be present in the URL via a `token=` parameter.
+
+With URLs you can use %20 to substitute for space.
 
 ## Operations
 
@@ -160,6 +174,13 @@ Parameters affect how an operation is carried out. Some parameters can be mixed 
 - `rotation` - Display rotation. Valid values are `0`, `90`, `180`, `270`. Works on display framebuffers with rotation support. Pro feature. Specific values must be provided. Device (display) specific feature.
 - `favoriteMode` - Set display mode to the one recorded in the specified favorite slot. Valid values are `1` to `5`. Pro feature. Specific values must be provided. Device (display) specific feature.
 - `saveFavoriteMode` - Records current display mode to a specified favorite slot. Valid values are `1` to `5`. Pro feature. Specific values must be provided. Device (display) specific feature.
+- `colorProfileURL` - Color profile setting for a display. Specific values must be provided. Device (display) specific feature.
+- `xdrPreset` - XDR preset setting for a display. Specific values must be provided. Device (display) specific feature.
+- `displayModeNumber` - Display mode number. Specific values must be provided. Device (display) specific feature.
+- `resolution` - Display/screen resolution (in WIDTHxHEIGHT) format. Specific values must be provided. Device (display) specific feature.
+- `refreshRate` - Refresh rate (in Hz). Specific values must be provided. Device (display) specific feature.
+- `colorDepth` - Color depth (typically: 8 or 10 bits per channel). Setting this value works on Intel Macs only. Specific values must be provided. Device (display) specific feature.
+- `placement` - Display placement in the global coordinate space of the display layout (in X:Y format). Uses logical pixels. Specific values must be provided. Device (display) specific feature. Pro feature.
 - `mute` - Display mute. Works on devices with volume control (DDC volume and optionally DDC mute). Bool value (`on` or `off`) must be specified. Device (display) specific feature.
 - `hardwareBacklight` - Turns Hardware backlight on or off. Works on displays with backlight technology and proper DDC support. Bool value (`on` or `off`) must be specified. Device (display) specific feature.
 - `hiDPI` - Turns HiDPI rendering on or off. Works with resolutions that have both LoDPI and HiDPI alternatives. Bool value (`on` or `off`) must be specified. Device (display) specific feature.
@@ -172,7 +193,12 @@ Parameters affect how an operation is carried out. Some parameters can be mixed 
 - `hardwareFactoryReset` - Reset factory settings for a display. Requires a DDC compatible external display that supports this feature. Command, no value must be specified. Device (display) specific feature.
 - `resetColorAdjustments` - Reset software color adjustments. Requires a display with color table manipulation support. Command, no value must be specified. Device (display) specific feature.
 - `reinitialize` - Reinitialize display connection and reload custom configuration. Works with natively connected displays with EDID. Command, no value must be specified. Device (display) specific feature.
-- `resetVMM7100` - Reset VMM7100 HDMI adapter (feature must be enabled by setting the app's `enableVMM7100` bool Userdefault to `yes` while the app is not running). Command, no value must be specified. Not a device (display) specific feature.
+- `resetVMM7100` - Reset VMM7100 HDMI adapter if present. Command, no value must be specified. Not a device (display) specific feature.
+- `colorProfileReset` - Reset color profile to factory setting for a display. Command, no value must be specified. Device (display) specific feature.
+- `xdrPresetReset` - Reset XDR preset to factory setting for a display. Command, no value must be specified. Device (display) specific feature.
+- `identifiers` - Lists display and virtual screen identifiers in a JSON structure.  Use with the `get` operation. Information retrieval feature. Device (display) specific feature.
+- `xdrPresetList` - List XDR presets suitable for a display. Use with the `get` operation.  Use with the `get` operation. Information retrieval feature. Device (display) specific feature.
+- `displayModeList` - Lists available display modes. Use with the `get` operation. Information retrieval feature. Device (display) specific feature.
 - `nightShiftValue` - Specifies Night Shift value. Pro feature. A contiguous range of values are accepted. Not a device (display) specific feature.
 - `nightShift` - Turns Night Shift on or off. Pro feature. Bool value (`on` or `off`) must be specified. Not a device (display) specific feature.
 - `trueTone` - Turns True Tone on or off. Pro feature. Bool value (`on` or `off`) must be specified. Not a device (display) specific feature.
@@ -185,7 +211,7 @@ Parameters affect how an operation is carried out. Some parameters can be mixed 
 - `reconfigure` - Redetect/reconfigure displays. Command, no value must be specified. Not a device (display) specific feature.
 - `disconnectAllButMain` - Disconnects all displays except the current main display. Pro feature. Command, no value must be specified. Not a device (display) specific feature.
 - `restartApp` - Restart BetterDisplay. Command, no value must be specified. Not a device (display) specific feature.
-- `identifiers` - Lists display and virtual screen and identifiers in a JSON structure. Use with the `get` operation
+- `installedColorProfileURLs` - List installed color profiles.  Use with the `get` operation. Information retrieval feature. Not a device (display) specific feature.
 
 ### Parameters specific for various features
 
@@ -194,6 +220,8 @@ Parameters affect how an operation is carried out. Some parameters can be mixed 
 ### List of control codes accepted by the `vcp` parameter:
 
 `horizontalFrequency`, `verticalFrequency`, `sourceColorCoding`, `displayUsageTime`, `displayControllerId`, `displayFirmwareLevel`, `osdLanguage`, `powerMode`, `imageMode`, `vcpVersion`, `horizontalPosition`, `horizontalSize`, `horizontalPincushion`, `horizontalPincushionBalance`, `horizontalConvergenceRB`, `horizontalConvergenceMG`, `horizontalLinearity`, `horizontalLinearityBalance`, `verticalPosition`, `verticalSize`, `verticalPincushion`, `verticalPincushionBalance`, `verticalConvergenceRB`, `verticalConvergenceMG`, `verticalLinearity`, `verticalLinearityBalance`, `horizontalParallelogram`, `verticalParallelogram`, `horizontalKeystone`, `verticalKeystone`, `rotation`, `topCornerFlare`, `topCornerHook`, `bottomCornerFlare`, `bottomCornerHook`, `horizontalMirror`, `verticalMirror`, `displayScaling`, `windowPositionTopLeftX`, `windowPositionTopLeftY`, `windowPositionBottomRightX`, `windowPositionBottomRightY`, `scanMode`, `degauss`, `newControlValue`, `softControls`, `activeControl`, `performancePreservation`, `inputSelect`, `inputSelectAlt`, `ambientLightSensor`, `remoteProcedureCall`, `displayIdentificationOnDataOperation`, `tvChannelUpDown`, `flatPanelSubPixelLayout`, `displayTechnologyType`, `displayDescriptorLength`, `transmitDisplayDescriptor`, `enableDisplayOfDisplayDescriptor`, `applicationEnableKey`, `displayEnableKey`, `statusIndicator`, `auxiliaryDisplaySize`, `auxiliaryDisplayData`, `outputSelect`, `assetTag`, `auxiliaryPowerOutput`, `scratchPad`, `audioSpeakerVolume`, `speakerSelect`, `audioMicrophoneVolume`, `audioJackConnectionStatus`, `audioMuteScreenBlank`, `audioTreble`, `audioBass`, `audioBalanceLR`, `audioProcessorMode`, `osd`, `sixAxisHueControlBlue`, `sixAxisHueControlCyan`, `sixAxisHueControlGreen`, `sixAxisHueControlMagenta`, `sixAxisHueControlRed`, `sixAxisHueControlYellow`, `sixAxisSaturationControlBlue`, `sixAxisSaturationControlCyan`, `sixAxisSaturationControlGreen`, `sixAxisSaturationControlMagenta`, `sixAxisSaturationControlRed`, `sixAxisSaturationControlYellow`, `adjustZoom`, `autoColorSetup`, `autoSetup`, `autoSetupOnOff`, `backlightControlLegacy`, `backlightLevelWhite`, `backlightLevelRed`, `backlightLevelGreen`, `backlightLevelBlue`, `blockLutOperation`, `clock`, `clockPhase`, `colorSaturation`, `colorTemperatureIncrement`, `colorTemperatureRequest`, `contrast`, `displayApplication`, `fleshToneEnhancement`, `focus`, `gamma`, `grayScaleExpansion`, `horizontalMoire`, `hue`, `luminance`, `lutSize`, `screenOrientation`, `selectColorPreset`, `sharpness`, `singlePointLutOperation`, `stereoVideoMode`, `tvBlackLevel`, `tvContrast`, `tvSharpness`, `userColorVisionCompensation`, `velocityScanModulation`, `verticalMoire`, `videoBlackLevelBlue`, `videoBlackLevelGreen`, `videoBlackLevelRed`, `videoGainBlue`, `videoGainGreen`, `videoGainRed`, `windowBackground`, `windowControlOnOff`, `windowSelect`, `windowSize`, `windowTransparency`, `restoreFactoryDefaults`, `restoreFactoryLuminanceContrastDefaults`, `restoreFactoryGeometryDefaults`, `restoreFactoryColorDefaults`, `restoreFactoryTvDefaults`, `settings`, `blackStabilizer`, `colorPresetC`, `powerControl`, `topLeftScreenPurity`, `topRightScreenPurity`, `bottomLeftScreenPurity`, `bottomRightScreenPurity`
+
+
 
 
 
