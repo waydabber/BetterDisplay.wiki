@@ -19,21 +19,6 @@ Various integration features must be activated under Settings > Application > In
 > [!NOTE]
 > Please note that the following guide was updated to reflect app version v2.2.2.
 
-## CLI access by installing `betterdisplaycli`
-
-Traditional CLI operations can be accessed by using the app binary embedded in the Application Bundle. If the app is installed under `/Applications`, you can an absolute path whenever you are using CLI commands. For example this will print the help:
-
-`/Applications/BetterDisplay.app/Contents/MacOS/BetterDisplay help`
-
-To simplify CLI access, you can install `betterdisplaycli`. With this installed, you can simplify CLI access:
-
-`betterdisplaycli help`
-
-BetterDisplay is available can be installed in the following ways:
-
-- Automatically using Homebrew: `brew install waydabber/betterdisplay/betterdisplaycli`
-- Manually from this repo: https://github.com/waydabber/betterdisplaycli
-
 <!-- *** ------------------------- START OF GENERATED BETTERDISPLAY CLI HELP TEXT -->
 
 
@@ -259,9 +244,28 @@ Managing virtual screens:
 
 - https://github.com/waydabber/BetterDisplay/issues/2521#issuecomment-1928114756
 
+## CLI access by installing `betterdisplaycli`
+
+Traditional CLI operations can be accessed by using the app binary embedded in the Application Bundle. If the app is installed under `/Applications`, you can an absolute path whenever you are using CLI commands. For example this will print the help:
+
+`/Applications/BetterDisplay.app/Contents/MacOS/BetterDisplay help`
+
+To simplify CLI access, you can install `betterdisplaycli`. With this installed, you can simplify CLI access:
+
+`betterdisplaycli help`
+
+BetterDisplay is available can be installed in the following ways:
+
+- Automatically using Homebrew: `brew install waydabber/betterdisplay/betterdisplaycli`
+- Manually from this repo: https://github.com/waydabber/betterdisplaycli
+
 ## License management via command line
 
 Activating and deactivating licenses via command line comes handy in a corporate environment using automated license management solutions.
+
+> [!NOTE]
+> 
+> License management CLI features are not accessible by using `betterdisplaycli`, you need to use the app binary itself.
 
 ### Print current activation status
 
