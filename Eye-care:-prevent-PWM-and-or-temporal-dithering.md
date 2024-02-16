@@ -10,8 +10,15 @@ BetterDisplay has some capabilities to help with these issues.
 
 ## Preventing PWM
 
-> [!WARNING] 
-> Under construction...
+In order to prevent PWM flicker, you first need to figure out the hardware brightness threshold below which PWM is activated. For most displays this is somewhere between the 30% and 50% range. You can use various techniques to figure out the exact treshold or you can simply assume 40% which should be safe for most displays.
+
+In order to prevent the display to use hardware brightness levels below the PWM threshold and use BetterDisplay's software dimming instead (which does not trigger PWM), you should change the `Combined brightness - minimum allowed hardware brightness level` setting under the display's `Advanced control settings` section (make sure `Combined brightness` is enabled for the display).
+
+<div align="center">
+<img width="600" src="https://github.com/waydabber/BetterDisplay/assets/37590873/b53d5d9d-e0f5-403f-847c-550733fd3736">
+</div>
+
+This technique works both for built-in displays and external displays with hardware birghtness control.
 
 ## Help with temporal dithering
 
