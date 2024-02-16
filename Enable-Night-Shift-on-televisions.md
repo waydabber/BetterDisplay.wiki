@@ -24,4 +24,6 @@ In order to enable Night Shift for your television, you need to force the displa
 
 After this, Night Shift should be available for your display. You can check whether the operation was successful by looking at the `Current display role` value in the display role section.
 
-![tv](https://github.com/waydabber/BetterDisplay/assets/37590873/3f73616c-7792-49ea-9261-d7922f40d0a2)
+<div align="center">
+<img width="900" src="https://github.com/waydabber/BetterDisplay/assets/37590873/3f73616c-7792-49ea-9261-d7922f40d0a2">
+</div>
