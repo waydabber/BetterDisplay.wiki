@@ -14,6 +14,7 @@ The (seemingly distant) goal of this Wiki is to serve as a User's Guide (once it
 
 - [XDR and HDR brightness upscaling](https://github.com/waydabber/BetterDisplay/wiki/XDR-and-HDR-brightness-upscaling)
 - [Enable Night Shift for televisions](https://github.com/waydabber/BetterDisplay/wiki/Enable-Night-Shift-for-televisions)
+- [Eye care: prevent PWM and/or temporal dithering](https://github.com/waydabber/BetterDisplay/wiki/Eye-care:-prevent-PWM-and-or-temporal-dithering)
 
 #### Streaming/Sidecar
 
