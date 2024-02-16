@@ -76,12 +76,13 @@ Recommended steps:
 - A partial fix was introduced in BetterDisplay v2.1.x - if you are on macOS Sonoma, please make sure you update to the latest BetterDisplay version.
 - If you are still experiencing the issue and use flexible scaling, you can enable the `Reinitialize external displays with flexible scaling enabled if needed` feature under `Settings` > `Displays` > `Overview` > `Advanced displays settings`. With this enabled, the app will check for flexible resolutions for displays where the feature is enabled and if it does not find them (which might indicate that the display configuration was not properly loaded), it will perform a reinitialization:
 
-<dev align="center">
+<div align="center">
 <img width="600" src="https://github.com/waydabber/BetterDisplay/assets/37590873/e7e3f880-ea98-460b-b742-254782e65918">
-</dev>
+</div>
+
 - You can manually reinitialize the displays to fix the issue as well when needed.
 
-<dev align="center">
+<div align="center">
 <img width="300" src="https://github.com/waydabber/BetterDisplay/assets/37590873/76c0445a-a7b7-4425-a5b2-99fccc04fe2e">
 </div>
 
