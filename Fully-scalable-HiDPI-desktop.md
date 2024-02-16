@@ -80,7 +80,7 @@ Recommended steps:
 <img width="600" src="https://github.com/waydabber/BetterDisplay/assets/37590873/e7e3f880-ea98-460b-b742-254782e65918">
 </div>
 
-- You can manually reinitialize the displays to fix the issue as well when needed.
+- You can manually reinitialize the displays to fix the issue as well when needed. This helps with custom resolutions as well (when you are not using flexible scaling).
 
 <div align="center">
 <img width="300" src="https://github.com/waydabber/BetterDisplay/assets/37590873/76c0445a-a7b7-4425-a5b2-99fccc04fe2e">
