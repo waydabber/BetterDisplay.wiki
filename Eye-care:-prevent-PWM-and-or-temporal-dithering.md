@@ -8,12 +8,23 @@ BetterDisplay has some capabilities to help with these issues.
 > [!NOTE] 
 > The article reflects app version v2.2.3
 
-### Preventing PWM
+## Preventing PWM
 
 > [!WARNING] 
 > Under construction...
 
-### Help with temporal dithering
+## Help with temporal dithering
 
-> [! WARNING] 
-> Under construction...
+### Preventing temporal dithering on Intel Macs
+
+Intel Macs allow you to switch between 8-bit and 10-bit color depth. In order to prevent temporal dithering for most displays, you simply need to switch to 8-bit color depth under the display's `Color Depth` submenu in the app menu.
+
+### Preventing temporal dithering on Apple Silicon Macs
+
+Apple Silicon Macs automatically select the best available color depth for a display connection - this usually results in 10-bit color depth with no option to change this and thus prevent temporal dithering.
+
+A workaround for this is to create a virtual screen using the app (which always uses a 8-bit color depth) and mirror it to your real screen. Based on user feedback this helps with temporal dithering issues. 
+
+> [!NOTE]
+> Using virtual screen mirroring to prevent temporal dithering is a workaround with some drawbacks. Virtual screen mirroring has some bugs (mouse cursor issues, color issues, sleep issues) in macOS when employed on Apple Silicon Macs.
+
