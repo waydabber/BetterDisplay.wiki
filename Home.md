@@ -10,9 +10,10 @@ The (seemingly distant) goal of this Wiki is to serve as a User's Guide (once it
 - [Fully scalable HiDPI desktop](https://github.com/waydabber/BetterDisplay/wiki/Fully-scalable-HiDPI-desktop)
 - [MacOS scaling, HiDPI, LoDPI explanation](https://github.com/waydabber/BetterDisplay/wiki/MacOS-scaling,-HiDPI,-LoDPI-explanation)
 
-### Brightness control
+### Brightness and image control
 
 - [XDR and HDR brightness upscaling](https://github.com/waydabber/BetterDisplay/wiki/XDR-and-HDR-brightness-upscaling)
+- [Enable Night Shift for televisions](https://github.com/waydabber/BetterDisplay/wiki/Enable-Night-Shift-for-televisions)
 
 #### Streaming/Sidecar
 
