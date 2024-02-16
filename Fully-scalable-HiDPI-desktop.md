@@ -71,14 +71,17 @@ https://github.com/waydabber/BetterDisplay/assets/37590873/a55ad33c-0638-4858-a7
 
 Sadly macOS Sonoma has a serious bug that's not been fixed so far by Apple. Upon connecting a display or wake sometimes the custom display configuration is not loaded by the system.
 
-Recommended steps:
-
 - A partial fix was introduced in BetterDisplay v2.1.x - if you are on macOS Sonoma, please make sure you update to the latest BetterDisplay version.
+
+Recommended way to deal with the issue when flexible scaling is used:
+
 - If you are still experiencing the issue and use flexible scaling, you can enable the `Reinitialize external displays with flexible scaling enabled if needed` feature under `Settings` > `Displays` > `Overview` > `Advanced displays settings`. With this enabled, the app will check for flexible resolutions for displays where the feature is enabled and if it does not find them (which might indicate that the display configuration was not properly loaded), it will perform a reinitialization:
 
 <div align="center">
 <img width="600" src="https://github.com/waydabber/BetterDisplay/assets/37590873/e7e3f880-ea98-460b-b742-254782e65918">
 </div>
+
+If you are not using flexible scaling but added custom resolutions or performed some other system configuration changes, you have the following options:
 
 - You can manually reinitialize the displays to fix the issue as well when needed. This helps with custom resolutions as well (when you are not using flexible scaling).
 
@@ -86,7 +89,13 @@ Recommended steps:
 <img width="300" src="https://github.com/waydabber/BetterDisplay/assets/37590873/76c0445a-a7b7-4425-a5b2-99fccc04fe2e">
 </div>
 
-- If you regularly experience this issue with a display, you can configure reinitialization on wake or unlock under the `Additional settings` section of the display under `Settings` > `Displays`
+- You can also assign a keyboard shortcut to reinitialization to simplify the manual process.
+
+<div align="center">
+<img width="600" src="https://github.com/waydabber/BetterDisplay/assets/37590873/fb29aad1-11bc-43f8-84ab-456ab7f55ac0">
+</div>
+
+- If you regularly experience this issue with a display, you can configure reinitialization on wake or unlock under the `Additional settings` section of the display under `Settings` > `Displays`.
 
 ## Scaled HiDPI resolutions with virtual screen mirroring
 
