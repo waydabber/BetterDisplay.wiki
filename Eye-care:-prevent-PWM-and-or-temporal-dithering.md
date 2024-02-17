@@ -30,7 +30,7 @@ Intel Macs allow you to switch between 8-bit and 10-bit color depth. In order to
 
 Apple Silicon Macs automatically select the best available color depth for a display connection - this usually results in 10-bit color depth with no option to change this and thus prevent temporal dithering.
 
-A workaround for this is to create a virtual screen using the app (which always uses a 8-bit color depth) and mirror it to your real screen. Based on user feedback this helps with temporal dithering issues. 
+A workaround for this is to create a virtual screen using the app (which always uses a 8-bit color depth) and mirror it to your real screen (go to `Settings` > `Displays` > `Create New Virtual Screen...`, select `Match aspect ratio...`, select the display and toggle on `Configure virtual screen mirroring`, then click `Create Virtual Screen`). Based on user feedback this helps with temporal dithering issues.
 
 > [!NOTE]
 > Using virtual screen mirroring to prevent temporal dithering is a workaround with some drawbacks. Virtual screen mirroring has some bugs (mouse cursor issues, color issues, sleep issues) in macOS when employed on Apple Silicon Macs.
