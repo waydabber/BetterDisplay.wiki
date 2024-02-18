@@ -73,7 +73,7 @@ Sadly macOS Sonoma has a serious bug that's not been fixed so far by Apple. Upon
 
 - A partial fix was introduced in BetterDisplay v2.1.x - if you are on macOS Sonoma, please make sure you update to the latest BetterDisplay version.
 
-Recommended way to deal with the issue when flexible scaling is used:
+**Recommended way to deal with the issue when flexible scaling is used:**
 
 - If you are still experiencing the issue and use flexible scaling, you can enable the `Reinitialize external displays with flexible scaling enabled if needed` feature under `Settings` > `Displays` > `Overview` > `Advanced displays settings`. With this enabled, the app will check for flexible resolutions for displays where the feature is enabled and if it does not find them (which might indicate that the display configuration was not properly loaded), it will perform a reinitialization:
 
@@ -81,7 +81,7 @@ Recommended way to deal with the issue when flexible scaling is used:
 <img width="600" src="https://github.com/waydabber/BetterDisplay/assets/37590873/e7e3f880-ea98-460b-b742-254782e65918">
 </div>
 
-If you are not using flexible scaling but added custom resolutions or performed some other system configuration changes, you have the following options:
+**If you are not using flexible scaling but only added custom resolutions or performed other system configuration changes:**
 
 - You can manually reinitialize the displays to fix the issue as well when needed. This helps with custom resolutions as well (when you are not using flexible scaling).
 
