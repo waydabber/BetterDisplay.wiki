@@ -97,6 +97,10 @@ Sadly macOS Sonoma has a serious bug that's not been fixed so far by Apple. Upon
 
 - If you regularly experience this issue with a display, you can configure reinitialization on wake or unlock under the `Additional settings` section of the display under `Settings` > `Displays`.
 
+<div align="center">
+<img width="600" src="https://github.com/waydabber/BetterDisplay/assets/37590873/cc87861a-157e-4879-8b60-b72375491ca5">
+</div>
+
 ## Scaled HiDPI resolutions with virtual screen mirroring
 
 An alternative (for some scenarios the only valid) approach is to create a virtual screen and mirror or stream it to your real display in order to get custom resolutions. This works for Sidecar and other non-native devices (like DisplayLink) and also enables scaling beyond the native resolution of the display panel on Apple Silicon (for added screen real estate).
