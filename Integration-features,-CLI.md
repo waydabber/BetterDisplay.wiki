@@ -267,6 +267,10 @@ Managing virtual screens:
 
 - https://github.com/waydabber/BetterDisplay/issues/2521#issuecomment-1928114756
 
+Moving a display relative to an other display using `-moveTo` (note you can use `-placement` for coordinates):
+
+- https://github.com/waydabber/BetterDisplay/issues/2669#issuecomment-1953082107
+
 ## CLI access by installing `betterdisplaycli`
 
 Traditional CLI operations can be accessed by using the app binary embedded in the Application Bundle. If the app is installed under `/Applications`, you can an absolute path whenever you are using CLI commands. For example this will print the help:
