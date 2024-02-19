@@ -267,9 +267,10 @@ Managing virtual screens:
 
 - https://github.com/waydabber/BetterDisplay/issues/2521#issuecomment-1928114756
 
-Moving a display relative to an other display using `-moveTo` (note you can use `-placement` for coordinates):
+Moving a display relative to an other display using `-moveTo` (note you can use `-placement` for coordinates) and configure mirroring:
 
 - https://github.com/waydabber/BetterDisplay/issues/2669#issuecomment-1953082107
+- https://github.com/waydabber/BetterDisplay/issues/2666#issuecomment-1953187609
 
 ## CLI access by installing `betterdisplaycli`
 
