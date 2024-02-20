@@ -272,6 +272,10 @@ Moving a display relative to an other display using `-moveTo` (note you can use 
 - https://github.com/waydabber/BetterDisplay/issues/2669#issuecomment-1953082107
 - https://github.com/waydabber/BetterDisplay/issues/2666#issuecomment-1953187609
 
+Configuring display protection settings:
+
+- https://github.com/waydabber/BetterDisplay/issues/2670#issuecomment-1954846564
+
 ## CLI access by installing `betterdisplaycli`
 
 Traditional CLI operations can be accessed by using the app binary embedded in the Application Bundle. If the app is installed under `/Applications`, you can an absolute path whenever you are using CLI commands. For example this will print the help:
