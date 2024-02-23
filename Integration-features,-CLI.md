@@ -276,6 +276,10 @@ Configuring display protection settings:
 
 - https://github.com/waydabber/BetterDisplay/issues/2670#issuecomment-1954846564
 
+Configuring PIP and streaming:
+
+- https://github.com/waydabber/BetterDisplay/issues/2668#issuecomment-1961223199
+
 ## CLI access by installing `betterdisplaycli`
 
 Traditional CLI operations can be accessed by using the app binary embedded in the Application Bundle. If the app is installed under `/Applications`, you can an absolute path whenever you are using CLI commands. For example this will print the help:
