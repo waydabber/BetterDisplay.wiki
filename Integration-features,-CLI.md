@@ -59,6 +59,7 @@ Examples (both commands set the brightness of a display with the name `MyDisplay
 Example (raw URL and scripted access using `open` command with proper escaping):
 
 `BetterDisplay://set?name=MyDisplay&brightness=0.8`
+
 `open BetterDisplay://set\?name=MyDisplay\&brightness=0.8`
 
 To safeguard access, a special token can optionally be defined in Settings which must then be present in the URL via a `token=` parameter. The custom URL scheme integration supports x-callback-url to report back success or error and results. More information: https://x-callback-url.com/specification/
@@ -70,6 +71,7 @@ To safeguard access, a special token can optionally be defined in Settings which
 Example (raw URL and scripted access using `curl` command with proper escaping):
 
 `http://localhost:55777/set?name=MyDisplay&brightness=0.8`
+
 `curl http://localhost:55777/set\?name=MyDisplay\&brightness=0.8`
 
 The listening port can be customized under Settings. Example uses local access via `localhost` - use the appropriate hostname with remote calls. To safeguard access, a special token can optionally be defined in Settings which must then be present in the URL via a `token=` parameter.
