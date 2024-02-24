@@ -279,6 +279,7 @@ Configuring display protection settings:
 Configuring PIP and streaming:
 
 - https://github.com/waydabber/BetterDisplay/issues/2668#issuecomment-1961223199
+- https://github.com/waydabber/BetterDisplay/issues/2667#issuecomment-1962436317
 
 ## CLI access by installing `betterdisplaycli`
 
