@@ -5,8 +5,6 @@ BetterDisplay provides various app integration options.
 
 > [!WARNING] 
 > Some of the features described in this entry require a [[Pro license|Getting a Pro License]].
->
-> This entry is under construction, features mentioned are currently under active development, **details and syntax may change**.
 
 ## Enabling integration features
 
