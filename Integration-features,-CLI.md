@@ -23,7 +23,7 @@ Various integration features must be activated under Settings > Application > In
 
 The app supports the following integration methods:
 
-- Command line integration
+- Command line integration (using the app binary or [betterdisplaycli](https://github.com/waydabber/betterdisplaycli))
 - Custom URL scheme based integration
 - HTTP integration
 - Notification based integration - for more details on this, see: https://betterdisplay.pro/integration
@@ -225,6 +225,7 @@ Parameters affect how an operation is carried out. Some parameters can be mixed 
 
 - `freeAspect` - Free aspect ratio. Used by the following: `stream`, `pip`. Bool value (`on` or `off`) must be specified. Pro feature.
 - `directPixelMapping` - Direct (1:1) pixel mapping. Used by the following: `stream`. Bool value (`on` or `off`) must be specified. Pro feature.
+- `integerScaling` - Integer scaling. Used by the following: `stream`, `pip`. Bool value (`on` or `off`) must be specified. Pro feature.
 - `rotateBy` - Rotate image. Valid values are `0`, `90`, `180`, `270`. Used by the following: `stream`, `pip`. Specific values must be provided. Pro feature.
 - `flipHorizontal` - Flip horizontally. Used by the following: `stream`, `pip`. Bool value (`on` or `off`) must be specified. Pro feature.
 - `flipVertical` - Flip vertically. Used by the following: `stream`, `pip`. Bool value (`on` or `off`) must be specified. Pro feature.
