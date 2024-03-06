@@ -1,7 +1,7 @@
 BetterDisplay provides various app integration options.
 
 > [!NOTE] 
-> The article reflects app version v2.2.4
+> The article reflects app version v2.2.5
 
 > [!WARNING] 
 > Some of the features described in this entry require a [[Pro license|Getting a Pro License]].
@@ -19,11 +19,12 @@ Various integration features must be activated under Settings > Application > In
 
 
 
+
 ## General overview and syntax
 
 The app supports the following integration methods:
 
-- Command line integration (using the app binary or [betterdisplaycli](https://github.com/waydabber/betterdisplaycli))
+- Command line integration
 - Custom URL scheme based integration
 - HTTP integration
 - Notification based integration - for more details on this, see: https://betterdisplay.pro/integration
@@ -224,8 +225,8 @@ Parameters affect how an operation is carried out. Some parameters can be mixed 
 ### Parameters specific for various features
 
 - `freeAspect` - Free aspect ratio. Used by the following: `stream`, `pip`. Bool value (`on` or `off`) must be specified. Pro feature.
-- `directPixelMapping` - Direct (1:1) pixel mapping. Used by the following: `stream`. Bool value (`on` or `off`) must be specified. Pro feature.
 - `integerScaling` - Integer scaling. Used by the following: `stream`, `pip`. Bool value (`on` or `off`) must be specified. Pro feature.
+- `directPixelMapping` - Direct (1:1) pixel mapping. Used by the following: `stream`. Bool value (`on` or `off`) must be specified. Pro feature.
 - `rotateBy` - Rotate image. Valid values are `0`, `90`, `180`, `270`. Used by the following: `stream`, `pip`. Specific values must be provided. Pro feature.
 - `flipHorizontal` - Flip horizontally. Used by the following: `stream`, `pip`. Bool value (`on` or `off`) must be specified. Pro feature.
 - `flipVertical` - Flip vertically. Used by the following: `stream`, `pip`. Bool value (`on` or `off`) must be specified. Pro feature.
@@ -241,6 +242,8 @@ Parameters affect how an operation is carried out. Some parameters can be mixed 
 - `partialHeight` - Crop window height (percentage value, relative to the display size). Used by the following: `stream`, `pip`. A contiguous range of values are accepted. Pro feature.
 - `resume` - Resume stream on connect. Used by the following: `stream`. Bool value (`on` or `off`) must be specified. Pro feature.
 - `priority` - Window priority. Used by the following: `pip`. Specific values must be provided. Pro feature. Available values: `normal`, `topmost`, `absolute`.
+- `unmovable` - Unmovable PIP window. Requires the `priority` to be set to `absolute`. Used by the following: `pip`. Bool value (`on` or `off`) must be specified. Pro feature.
+- `clickthrough` - Click-through PIP window. Requires `priority` to be set to `absolute`, `unmovable` to be `on` and `alpha` set to a transparent level. Used by the following: `pip`. Bool value (`on` or `off`) must be specified. Pro feature.
 - `showTitlebar` - Show window titlebar. Used by the following: `pip`. Bool value (`on` or `off`) must be specified. Pro feature.
 - `showShadow` - Show window shadow (works only when free aspect ratio is enabled). Used by the following: `pip`. Bool value (`on` or `off`) must be specified. Pro feature.
 - `alpha` - Window alpha (transparency, percentage value expected). Used by the following: `pip`. A contiguous range of values are accepted. Pro feature.
@@ -257,6 +260,8 @@ Parameters affect how an operation is carried out. Some parameters can be mixed 
 - `targetNameLike` - Identify a target  using a part of its displayed name in BetterDisplay (case insensitive). Used by the following: `moveTo`, `mirror`, `stream`, `pip`.
 - `targetOriginalName` - Identify a target device using its name in BetterDisplay. Used by the following: `moveTo`, `mirror`, `stream`, `pip`.
 - `targetOriginalNameLike` - Identify a target device using a part of its name in BetterDisplay (case insensitive). Used by the following: `moveTo`, `mirror`, `stream`, `pip`.
+
+
 
 
 
