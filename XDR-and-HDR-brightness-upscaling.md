@@ -182,9 +182,6 @@ BetterDisplay allows you to disable EDR mode (explained above) even when softwar
 
 ## Upscaling and brightness control methods
 
-> [!WARNING]
-> This section of the tutorial is outdated and does not apply to current app versions!
-
 The app offers multiple brightness control methods.
 
 - Software - color table manipulation - provides software XDR/HDR upscaling on Apple Silicon Macs.
