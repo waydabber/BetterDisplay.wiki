@@ -29,7 +29,7 @@ Intel Macs allow you to switch between 8-bit and 10-bit color depth. In order to
 ### Preventing temporal dithering on Apple Silicon Macs
 
 > [!NOTE]
-> UPDATE: To prevent temporar dithering on Apple Silicon Macs, you can use https://github.com/aiaf/Stillcolor.
+> UPDATE: To prevent temporal dithering on Apple Silicon Macs, you can use https://github.com/aiaf/Stillcolor.
 
 Apple Silicon Macs automatically select the best available color depth for a display connection - this usually results in 10-bit color depth with no option to change this and thus prevent temporal dithering.
 
