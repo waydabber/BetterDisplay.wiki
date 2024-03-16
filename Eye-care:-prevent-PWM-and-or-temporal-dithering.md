@@ -28,7 +28,9 @@ Apple Silicon Macs automatically select the best available color depth for a dis
 
 Starting with version v2.3.0 you can toggle `GPU Dithering` under Image Adjustments to turn dithering on and off for Apple Silicon Macs. This option is available and useful for the built-in displays. You can hold OPTION key when opening Image Adjustments to enable this setting for external displays. Please note that this setting changes GPU side dithering and does not have much effect on external displays that have their own hardware temporal dithering algorithms.
 
-<img width="386" alt="Screenshot 2024-03-16 at 17 49 56" src="https://github.com/waydabber/BetterDisplay/assets/37590873/74bad5a2-8dfc-49f5-b0ee-db1ed87fcd7e">
+<div align="center">
+<img width="386" src="https://github.com/waydabber/BetterDisplay/assets/37590873/74bad5a2-8dfc-49f5-b0ee-db1ed87fcd7e">
+</div>
 
 An other workaround for this is to create a virtual screen using the app (which always uses a 8-bit color depth) and mirror it to your real screen (go to `Settings` > `Displays` > `Create New Virtual Screen...`, select `Match aspect ratio...`, select the display and toggle on `Configure virtual screen mirroring`, then click `Create Virtual Screen`). Based on user feedback this helps with temporal dithering issues.
 
