@@ -29,7 +29,7 @@ Please note that this comparison is only meant to give you a big picture, does n
 | DDC input customization | :free: | | |
 | DDC power control | :free: | | :free: | | :free: |
 | Custom scaled resolution editing | :free: | | |
-| Native smooth scaling | :moneybag: | | |
+| Flexible HiDPI scaling | :moneybag: | | |
 | Disconnect/connect displays | :moneybag: | | |
 | Night Shift for TVs | :free: | | |
 | Display name override | :free: | | |
