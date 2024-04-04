@@ -56,15 +56,16 @@ Please note that this comparison is only meant to give you a big picture, does n
 | EDID override (Intel) | :moneybag: | | |
 | Color profile selector | :free: | | | :moneybag: | | |
 | SDR/HDR color profile auto-switch | :moneybag: | | |
-| Basic brightness syncing | | :free: | |
 | Command Line Integration | :free: | | :free: |
 | macOS Shortcuts app (App Intents) | :free: | | |
 | HTTP, custom URL scheme | :free: | | |
 | [MediaMate](https://wouter01.github.io/MediaMate/) integration | :moneybag: | | |
 | Open source | | :free: | :free: |
-| Display groups | :hourglass::moneybag: | | |
+| Custom display groups | :moneybag: | | |
+| Basic brightness syncing | :free: | :free: | |
+| Advanced brightness & image adjustments syncing | :moneybag: | | |
+| Resolution syncing | :hourglass::moneybag: | | |
 | Advanced layout management | :hourglass::moneybag: | | |
-| Advanced Brightness syncing | :hourglass::moneybag: | | |
 | Presets | :hourglass::moneybag: | | |
 | Schedule based settings | :hourglass::moneybag: | | |
 | App specific settings | :hourglass::moneybag: | | |
