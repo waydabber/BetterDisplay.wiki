@@ -54,7 +54,6 @@ Please note that this comparison is only meant to give you a big picture, does n
 | EDID retrieval | :free: | | |
 | EDID override (Apple Silicon) | :moneybag: | | |
 | EDID override (Intel) | :moneybag: | | |
-| Custom timings on Intel | | | | :moneybag: | | |
 | Color profile selector | :free: | | | :moneybag: | | |
 | SDR/HDR color profile auto-switch | :moneybag: | | |
 | Basic brightness syncing | | :free: | |
