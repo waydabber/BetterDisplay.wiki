@@ -1,7 +1,7 @@
 BetterDisplay provides various app integration options.
 
 > [!NOTE] 
-> The article reflects app version v2.2.5
+> The article reflects app version v2.3.0
 
 > [!WARNING] 
 > Some of the features described in this entry require a [[Pro license|Getting a Pro License]].
@@ -19,6 +19,8 @@ Various integration features must be activated under Settings > Application > In
 
 
 
+
+BetterDisplay Version 2.3.0b Build 29119 - Integration Help
 
 ## General overview and syntax
 
@@ -147,6 +149,7 @@ Parameters affect how an operation is carried out. Some parameters can be mixed 
 - `gGain` - Software gain for RGB green component. Works on displays with color table manipulation support. Pro feature. A contiguous range of values are accepted. Device (display) specific feature.
 - `bGain` - Software gain for RGB blue component. Works on displays with color table manipulation support. Pro feature. A contiguous range of values are accepted. Device (display) specific feature.
 - `temperature` - Software color temperature. Works on displays with color table manipulation support. Pro feature. A contiguous range of values are accepted. Device (display) specific feature.
+- `quantization` - Software color quantization. Works on displays with color table manipulation support. Pro feature. A contiguous range of values are accepted. Device (display) specific feature.
 - `contrast` - Software contrast. Works on displays with color table manipulation support. A contiguous range of values are accepted. Device (display) specific feature.
 - `underscan` - Underscan. Works on displays with backling framebuffers that have underscan control support. A contiguous range of values are accepted. Device (display) specific feature.
 - `ddc` - Sends a direct DDC command to the display. Requires a natively connected display with DDC enabled. Specify `set` and `get` for DDC write and read. Use the `vcp` parameter to specify the DDC control code. Use `value` to provide value for a `set` operation. Specific values must be provided. Device (display) specific feature.
@@ -179,6 +182,8 @@ Parameters affect how an operation is carried out. Some parameters can be mixed 
 - `colorDepth` - Color depth (typically: 8 or 10 bits per channel). Setting this value works on Intel Macs only. Specific values must be provided. Device (display) specific feature.
 - `placement` - Display placement in the global coordinate space of the display layout (in `XxY` format). Uses logical pixels. Specific values must be provided. Device (display) specific feature.
 - `moveTo` - Move display next to an other display in the display layout using direction specifiers. A target display (relative to which the display is moved) must be specified. Specific values must be provided. Command, no value must be specified. Device (display) specific feature. Pro feature. Available values: `topLeftCorner`, `topLeft`, `top`, `topRight`, `topRightCorner`, `leftTop`, `left`, `leftBottom`, `rightTop`, `right`, `rightBottom`, `bottomLeftCorner`, `bottomLeft`, `bottom`, `bottomRight`, `bottomRightCorner`.
+- `framebufferBoolProperty` - Set a boolean framebuffer property. Use `specifier` to specify the framebuffer property name. Bool value (`on` or `off`) must be specified. Device (display) specific feature.
+- `framebufferNumericProperty` - Set a numeric framebuffer property. Use `specifier` to specify the framebuffer property name. Specific values must be provided. Device (display) specific feature.
 - `mute` - Display mute. Works on devices with volume control (DDC volume and optionally DDC mute). Bool value (`on` or `off`) must be specified. Device (display) specific feature.
 - `hardwareBacklight` - Turns Hardware backlight on or off. Works on displays with backlight technology and proper DDC support. Bool value (`on` or `off`) must be specified. Device (display) specific feature.
 - `hiDPI` - Turns HiDPI rendering on or off. Works with resolutions that have both LoDPI and HiDPI alternatives. Bool value (`on` or `off`) must be specified. Device (display) specific feature.
@@ -187,6 +192,8 @@ Parameters affect how an operation is carried out. Some parameters can be mixed 
 - `autoBrightness` - Turns auto brightness on or off. Requires an Apple display. Bool value (`on` or `off`) must be specified. Device (display) specific feature.
 - `notch` - Turns the Apple Liquid Retina Display "ears" and "notch" area on or off. Requires a compatible display and works with certain resolutions only that have notched and notchless alternatives. Pro feature. Bool value (`on` or `off`) must be specified. Device (display) specific feature.
 - `main` - Sets a display as a main display (unsetting is only possible by designating an other display as main) or get its main status. Bool value (`on` or `off`) must be specified. Device (display) specific feature.
+- `gpuDithering` - GPU dithering. Bool value (`on` or `off`) must be specified. Device (display) specific feature.
+- `inverted` - Invert colors (using color table adjustments). Bool value (`on` or `off`) must be specified. Device (display) specific feature.
 - `mirror` - Mirror display. One or more target display must be specified. Bool value (`on` or `off`) must be specified. Device (display) specific feature.
 - `stream` - Enable/disable streaming for a display. Must also be specified (without value) if a stream specific setting is changed. Bool value (`on` or `off`) must be specified. Device (display) specific feature. Pro feature.
 - `pip` - Enable/disable picture in picture for a display. Must also be specified (without value) if a stream specific setting is changed. Bool value (`on` or `off`) must be specified. Device (display) specific feature. Pro feature.
@@ -205,6 +212,10 @@ Parameters affect how an operation is carried out. Some parameters can be mixed 
 - `resetVMM7100` - Reset VMM7100 HDMI adapter if present. Command, no value must be specified. Not a device (display) specific feature.
 - `colorProfileReset` - Reset color profile to factory setting for a display. Command, no value must be specified. Device (display) specific feature.
 - `xdrPresetReset` - Reset XDR preset to factory setting for a display. Command, no value must be specified. Device (display) specific feature.
+- `standardFramebuffer` - Set framebuffer color mapping to normal. Command, no value must be specified. Device (display) specific feature.
+- `invertedFramebuffer` - Set framebuffer color mapping to inverted. Command, no value must be specified. Device (display) specific feature.
+- `grayscaleFramebuffer` - Set framebuffer color mapping to grayscale. Command, no value must be specified. Device (display) specific feature.
+- `invertedGrayscaleFramebuffer` - Set framebuffer color mapping to inverted grayscale. Command, no value must be specified. Device (display) specific feature.
 - `identifiers` - Lists display and virtual screen identifiers in a JSON structure.  Use with the `get` operation. Information retrieval feature. Device (display) specific feature.
 - `xdrPresetList` - List XDR presets suitable for a display. Use with the `get` operation.  Use with the `get` operation. Information retrieval feature. Device (display) specific feature.
 - `displayModeList` - Lists available display modes. Use with the `get` operation. Information retrieval feature. Device (display) specific feature.
@@ -219,7 +230,10 @@ Parameters affect how an operation is carried out. Some parameters can be mixed 
 - `osdIntegrationNotification` - Turns third party OSD integration app notifications on/off. Bool value (`on` or `off`) must be specified. Not a device (display) specific feature.
 - `reconfigure` - Redetect/reconfigure displays. Command, no value must be specified. Not a device (display) specific feature.
 - `disconnectAllButMain` - Disconnects all displays except the current main display. Pro feature. Command, no value must be specified. Not a device (display) specific feature.
+- `connectAllDisplays` - Connets all displays (even unlisted ones). Pro feature. Command, no value must be specified. Not a device (display) specific feature.
 - `restartApp` - Restart BetterDisplay. Command, no value must be specified. Not a device (display) specific feature.
+- `sidecarList` - List Sidecar display names and UUIDs. Information retrieval feature. Not a device (display) specific feature.
+- `sidecarConnected` - Connect a Sidecar display specify Sidecar display's name or UUID using `specifier` Bool value (`on` or `off`) must be specified. Not a device (display) specific feature.
 - `installedColorProfileURLs` - List installed color profiles.  Use with the `get` operation. Information retrieval feature. Not a device (display) specific feature.
 
 ### Parameters specific for various features
@@ -253,6 +267,7 @@ Parameters affect how an operation is carried out. Some parameters can be mixed 
 - `width` - Window width (percentage value, relative to the target display size). Used by the following: `pip`. A contiguous range of values are accepted. Pro feature.
 - `height` - Window height (percentage value, relative to the target display size). Used by the following: `pip`. A contiguous range of values are accepted. Pro feature.
 - `vcp` - Specifies the DDC coontrol code (VCP - Virtual Control Panel) that is being accessed when sending a DDC command. Use VCP name, decimal or a hexadecimal number (supplied with `0x` prefix). Used by the following: `ddc`, `ddcAlt`. Specific values must be provided. Available values: `nope`, `horizontalFrequency`, `verticalFrequency`, `sourceColorCoding`, `displayUsageTime`, `displayControllerId`, `displayFirmwareLevel`, `osdLanguage`, `powerMode`, `imageMode`, `vcpVersion`, `horizontalPosition`, `horizontalSize`, `horizontalPincushion`, `horizontalPincushionBalance`, `horizontalConvergenceRB`, `horizontalConvergenceMG`, `horizontalLinearity`, `horizontalLinearityBalance`, `verticalPosition`, `verticalSize`, `verticalPincushion`, `verticalPincushionBalance`, `verticalConvergenceRB`, `verticalConvergenceMG`, `verticalLinearity`, `verticalLinearityBalance`, `horizontalParallelogram`, `verticalParallelogram`, `horizontalKeystone`, `verticalKeystone`, `rotation`, `topCornerFlare`, `topCornerHook`, `bottomCornerFlare`, `bottomCornerHook`, `horizontalMirror`, `verticalMirror`, `displayScaling`, `windowPositionTopLeftX`, `windowPositionTopLeftY`, `windowPositionBottomRightX`, `windowPositionBottomRightY`, `scanMode`, `degauss`, `newControlValue`, `softControls`, `activeControl`, `performancePreservation`, `inputSelect`, `inputSelectAlt`, `ambientLightSensor`, `remoteProcedureCall`, `displayIdentificationOnDataOperation`, `tvChannelUpDown`, `flatPanelSubPixelLayout`, `displayTechnologyType`, `displayDescriptorLength`, `transmitDisplayDescriptor`, `enableDisplayOfDisplayDescriptor`, `applicationEnableKey`, `displayEnableKey`, `statusIndicator`, `auxiliaryDisplaySize`, `auxiliaryDisplayData`, `outputSelect`, `assetTag`, `auxiliaryPowerOutput`, `scratchPad`, `audioSpeakerVolume`, `speakerSelect`, `audioMicrophoneVolume`, `audioJackConnectionStatus`, `audioMuteScreenBlank`, `audioTreble`, `audioBass`, `audioBalanceLR`, `audioProcessorMode`, `osd`, `sixAxisHueControlBlue`, `sixAxisHueControlCyan`, `sixAxisHueControlGreen`, `sixAxisHueControlMagenta`, `sixAxisHueControlRed`, `sixAxisHueControlYellow`, `sixAxisSaturationControlBlue`, `sixAxisSaturationControlCyan`, `sixAxisSaturationControlGreen`, `sixAxisSaturationControlMagenta`, `sixAxisSaturationControlRed`, `sixAxisSaturationControlYellow`, `adjustZoom`, `autoColorSetup`, `autoSetup`, `autoSetupOnOff`, `backlightControlLegacy`, `backlightLevelWhite`, `backlightLevelRed`, `backlightLevelGreen`, `backlightLevelBlue`, `blockLutOperation`, `clock`, `clockPhase`, `colorSaturation`, `colorTemperatureIncrement`, `colorTemperatureRequest`, `contrast`, `displayApplication`, `fleshToneEnhancement`, `focus`, `gamma`, `grayScaleExpansion`, `horizontalMoire`, `hue`, `luminance`, `lutSize`, `screenOrientation`, `selectColorPreset`, `sharpness`, `singlePointLutOperation`, `stereoVideoMode`, `tvBlackLevel`, `tvContrast`, `tvSharpness`, `userColorVisionCompensation`, `velocityScanModulation`, `verticalMoire`, `videoBlackLevelBlue`, `videoBlackLevelGreen`, `videoBlackLevelRed`, `videoGainBlue`, `videoGainGreen`, `videoGainRed`, `windowBackground`, `windowControlOnOff`, `windowSelect`, `windowSize`, `windowTransparency`, `restoreFactoryDefaults`, `restoreFactoryLuminanceContrastDefaults`, `restoreFactoryGeometryDefaults`, `restoreFactoryColorDefaults`, `restoreFactoryTvDefaults`, `settings`, `blackStabilizer`, `colorPresetC`, `powerControl`, `topLeftScreenPurity`, `topRightScreenPurity`, `bottomLeftScreenPurity`, `bottomRightScreenPurity`.
+- `specifier` - Specifies additional information for a feature. Used by the following: `framebufferBoolProperty`, `framebufferNumericProperty`, `sidecarConnected`. Specific values must be provided.
 - `targetTagID` - Identify a target device via the display's tagID which is a BetterDisplay provided unique numeric ID specific to this app installation. Used by the following: `moveTo`, `mirror`, `stream`, `pip`.
 - `targetUUID` - Identify a target device via the display's UUID assigned by this macOS installation. Used by the following: `moveTo`, `mirror`, `stream`, `pip`.
 - `targetDisplayID` - Identify a target device using the displayID issued by macOS. This ID might change from time-to-time. Used by the following: `moveTo`, `mirror`, `stream`, `pip`.
@@ -260,7 +275,6 @@ Parameters affect how an operation is carried out. Some parameters can be mixed 
 - `targetNameLike` - Identify a target  using a part of its displayed name in BetterDisplay (case insensitive). Used by the following: `moveTo`, `mirror`, `stream`, `pip`.
 - `targetOriginalName` - Identify a target device using its name in BetterDisplay. Used by the following: `moveTo`, `mirror`, `stream`, `pip`.
 - `targetOriginalNameLike` - Identify a target device using a part of its name in BetterDisplay (case insensitive). Used by the following: `moveTo`, `mirror`, `stream`, `pip`.
-
 
 
 
