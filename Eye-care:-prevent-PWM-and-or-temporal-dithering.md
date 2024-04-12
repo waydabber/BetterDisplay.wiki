@@ -24,15 +24,16 @@ This technique works both for built-in displays and external displays with hardw
 
 ### Preventing temporal dithering on Apple Silicon Macs
 
-Apple Silicon Macs automatically select the best available color depth for a display connection - this usually results in 10-bit color depth with no option to change this and thus prevent temporal dithering.
+Apple Silicon Macs automatically select the best available color depth for a display connection - this usually results in 10-bit color depth with no option to change this and thus prevent temporal dithering (or FRC - a high frequency switching between color levels to achieve an interim color).
 
-Starting with version v2.3.0 you can toggle `GPU Dithering` under Image Adjustments to turn dithering on and off for Apple Silicon Macs. This option is available and useful for the built-in displays. You can hold OPTION key when opening Image Adjustments to enable this setting for external displays. Please note that this setting changes GPU side dithering and does not have much effect on external displays that have their own hardware temporal dithering algorithms.
+Starting with version v2.3.0 you can toggle `GPU Dithering` under Image Adjustments to turn temporal dithering on and off for Apple Silicon Macs. This option is available and useful both for the built-in and external displays. Please note that this setting changes GPU side dithering and disables dithering for built-in Apple displays - external displays that have their might have their own additional hardware temporal dithering algorithms (still disabling GPU dithering helps).
 
+</div>
 <div align="center">
-<img width="386" src="https://github.com/waydabber/BetterDisplay/assets/37590873/74bad5a2-8dfc-49f5-b0ee-db1ed87fcd7e">
+<img width="364" alt="Screenshot 2024-04-12 at 10 30 46" src="https://github.com/waydabber/BetterDisplay/assets/37590873/8c589199-0e2d-49b1-ba00-33028d75ce10">
 </div>
 
-An other workaround for this is to create a virtual screen using the app (which always uses a 8-bit color depth) and mirror it to your real screen (go to `Settings` > `Displays` > `Create New Virtual Screen...`, select `Match aspect ratio...`, select the display and toggle on `Configure virtual screen mirroring`, then click `Create Virtual Screen`). Based on user feedback this helps with temporal dithering issues.
+A possible alternate option is to create a virtual screen using the app (which always uses a 8-bit color depth) and mirror it to your real screen (go to `Settings` > `Displays` > `Create New Virtual Screen...`, select `Match aspect ratio...`, select the display and toggle on `Configure virtual screen mirroring`, then click `Create Virtual Screen`). Based on user feedback this helps with temporal dithering issues.
 
 > [!NOTE]
 > Using virtual screen mirroring to prevent temporal dithering is a workaround with some drawbacks. Virtual screen mirroring has some bugs (mouse cursor issues, color issues, sleep issues) in macOS when employed on Apple Silicon Macs.
@@ -40,3 +41,12 @@ An other workaround for this is to create a virtual screen using the app (which 
 ### Preventing temporal dithering on Intel Macs
 
 Intel Macs allow you to switch between 8-bit and 10-bit color depth. In order to prevent temporal dithering for most displays, you simply need to switch to 8-bit color depth under the display's `Color Depth` submenu in the app menu.
+
+## Creating an e-book like appearance and limit number of on-screen colors
+
+A great way to reduce the number of rendered color is to use the quantization filter. This, combined with grayscale rendering can create an e-book like appearance which some find soothing to the eyes (to access the `Grayscale Framebuffer` option, hold the `OPTION` key while opening Image Adjustments).
+
+</div>
+<div align="center">
+<img width="451" alt="Screenshot 2024-04-12 at 10 34 41" src="https://github.com/waydabber/BetterDisplay/assets/37590873/db0f6857-3216-4cf5-994e-cb22dedc03b8">
+</div>
