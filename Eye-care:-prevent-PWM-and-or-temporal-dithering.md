@@ -44,7 +44,7 @@ Intel Macs allow you to switch between 8-bit and 10-bit color depth. In order to
 
 ## Creating an e-book like appearance and limit number of on-screen colors
 
-A great way to reduce the number of rendered color is to use the quantization filter. This, combined with grayscale rendering can create an e-book like appearance which some find soothing to the eyes (to access the `Grayscale Framebuffer` option, hold the `OPTION` key while opening Image Adjustments).
+A great way to reduce the number of rendered color is to use the quantization filter. This, combined with grayscale rendering can create an e-book like appearance which some find soothing to the eyes (to access the `Grayscale Framebuffer` option - available on Apple Silicon only -, hold the `OPTION` key while opening Image Adjustments).
 
 </div>
 <div align="center">
