@@ -365,41 +365,41 @@ Activating and deactivating licenses via command line comes handy in a corporate
 
 > [!NOTE]
 > 
-> License management CLI features are not accessible by using `betterdisplaycli`, you need to use the app binary itself.
+> License management CLI features are not accessible by using `betterdisplaycli`, you need to use the app binary itself, using an absolute path.
 
 ### Print current activation status
 
-`./BetterDisplay manageLicense -status`
+`/Applications/BetterDisplay.app/Contents/MacOS/BetterDisplay manageLicense -status`
 
 ### Activate the app
 
-`./BetterDisplay manageLicense -activate -email=<email address> -key=<license key>`
+`/Applications/BetterDisplay.app/Contents/MacOS/BetterDisplay manageLicense -activate -email=<email address> -key=<license key>`
 
 ### Deactivate the app
 
-`./BetterDisplay manageLicense -deactivate`
+`/Applications/BetterDisplay.app/Contents/MacOS/BetterDisplay manageLicense -deactivate`
 
 ### List existing activations
 
 When the app is already activated, the license key can be omitted (the output will be a JSON structure, containing the activation date, activation ID and the primary network adapter MAC address of the Mac associated with the license):
 
-`./BetterDisplay manageLicense -activations`
+`/Applications/BetterDisplay.app/Contents/MacOS/BetterDisplay manageLicense -activations`
 
-`./BetterDisplay manageLicense -activations -key=<license key>`
+`/Applications/BetterDisplay.app/Contents/MacOS/BetterDisplay manageLicense -activations -key=<license key>`
 
 ### Deactivate an other activation
 
 When the app is already activated, the license key can be omitted. 
 
-`./BetterDisplay manageLicense -deactivate -activationid=<activation ID> -key=<license key>`
+`/Applications/BetterDisplay.app/Contents/MacOS/BetterDisplay manageLicense -deactivate -activationid=<activation ID> -key=<license key>`
 
 ### Hide or show the Pro activation/deacativation UI
 
 Hiding activation/deactivation UI and the license key from the app GUI is useful in a corporate environment to avoid accidental deactivation or easy copying of the product key:
 
-`./BetterDisplay manageLicense -hideui`
+`/Applications/BetterDisplay.app/Contents/MacOS/BetterDisplay manageLicense -hideui`
 
-`./BetterDisplay manageLicense -showui`
+`/Applications/BetterDisplay.app/Contents/MacOS/BetterDisplay manageLicense -showui`
 
 ## DistributedNotificationCenter based integration with third party apps
 
