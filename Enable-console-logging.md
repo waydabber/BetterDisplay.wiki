@@ -21,7 +21,7 @@ You should see something like this:
 
 ## Launch the app in verbose mode
 
-UPDATE: From app version v2.1.3 you can also launch the app from Terminal in verbose mode. The log will be sent to the default output (seen in Terminal):
+From app version v2.1.3 you can also launch the app from Terminal in verbose mode. Make sure you use an absolute path to launch the app! The log will be sent to the default output (seen in Terminal):
 
 `/Applications/BetterDisplay.app/Contents/MacOS/BetterDisplay -v`
 
