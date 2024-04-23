@@ -354,7 +354,7 @@ To simplify CLI access, you can install `betterdisplaycli`. With this installed,
 
 `betterdisplaycli help`
 
-BetterDisplay is available can be installed in the following ways:
+The tool can be installed in the following ways:
 
 - Automatically using Homebrew: `brew install waydabber/betterdisplay/betterdisplaycli`
 - Manually from this repo: https://github.com/waydabber/betterdisplaycli
@@ -365,7 +365,7 @@ Activating and deactivating licenses via command line comes handy in a corporate
 
 > [!NOTE]
 > 
-> License management CLI features are not accessible by using `betterdisplaycli`, you need to use the app binary itself, using an absolute path.
+> License management CLI features are not accessible by using `betterdisplaycli`, you need to use the app binary itself, **using an absolute path**.
 
 ### Print current activation status
 
