@@ -60,7 +60,6 @@ Please note that this comparison is only meant to give you a big picture, does n
 | macOS Shortcuts app (App Intents) | :free: | | |
 | HTTP, custom URL scheme | :free: | | |
 | [MediaMate](https://wouter01.github.io/MediaMate/) integration | :moneybag: | | |
-| Open source | | :free: | :free: |
 | Custom display groups | :moneybag: | | |
 | Basic brightness syncing | :free: | :free: | |
 | Advanced brightness & image adjustments syncing | :moneybag: | | |
@@ -69,6 +68,7 @@ Please note that this comparison is only meant to give you a big picture, does n
 | Presets | :hourglass::moneybag: | | |
 | Schedule based settings | :hourglass::moneybag: | | |
 | App specific settings | :hourglass::moneybag: | | |
+| Open source | | ✅ | ✅ |
 | | | | | | | | |
 | License cost | $18/€18+tax | \$0 | $0 |
 | Trial days | 14 | \- | \- |
