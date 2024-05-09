@@ -27,7 +27,7 @@ The following additional options are available at <b>[betterdisplay.pro/buy](htt
 
 ### Academic/student discount
 
-A 30% academic discount is available for [studentappcentre.com](https://www.studentappcentre.com/App/BetterDisplay) premium members. A 7 day membership trial is available for new subscribers (student verification required) during which you should be able to get the discounted coupon code for the app.
+A 30% student discount is available for [studentappcentre.com](https://www.studentappcentre.com/App/BetterDisplay) premium members. A 7 day membership trial is available for new subscribers (student verification required) during which you should be able to get the discounted coupon code for the app.
 
 ### Specifying currency, tax amount, VAT number and business details
 
