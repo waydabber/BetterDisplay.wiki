@@ -25,10 +25,10 @@ The following additional options are available at <b>[betterdisplay.pro/buy](htt
 - **Google Pay** (requires Google Chrome, not available in-app)
 - **Alipay** (requires browser based checkout, country set to China)
 
-<!-- ### Academic/student discount
+### Academic/student discount
 
 A 30% student discount is available for [studentappcentre.com](https://www.studentappcentre.com/App/BetterDisplay) premium members. A 7 day free membership trial is available for new subscribers (student/academic verification required) during which one should be able to get the discounted coupon code for the app (keeping the studentappcentre.com subscription after the 7 day trial is not required!). 
--->
+
 ### Specifying currency, tax amount, VAT number and business details
 
 Currency and tax level vary by location. You can customize your location during the checkout process and the displayed price will update accordingly.
