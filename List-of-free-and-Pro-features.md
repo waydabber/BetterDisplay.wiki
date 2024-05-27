@@ -64,7 +64,7 @@ Please note that this comparison is only meant to give you a big picture, does n
 | Basic brightness syncing | :free: | :free: | |
 | Advanced brightness & image adjustments syncing | :moneybag: | | |
 | Resolution syncing / UI scale matching | :moneybag: | | |
-| Advanced layout management | :hourglass::moneybag: | | |
+| Advanced layout management | :moneybag: | | |
 | Presets | :hourglass::moneybag: | | |
 | Schedule based settings | :hourglass::moneybag: | | |
 | App specific settings | :hourglass::moneybag: | | |
