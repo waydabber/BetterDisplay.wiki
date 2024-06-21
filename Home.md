@@ -33,6 +33,7 @@ The (seemingly distant) goal of this Wiki is to serve as a User's Guide (once it
 
 - [Getting a Pro License](https://github.com/waydabber/BetterDisplay/wiki/Getting-a-Pro-License)
 - [List of free and Pro features](https://github.com/waydabber/BetterDisplay/wiki/List-of-free-and-Pro-features)
+- [License management via command line, scripted activation, MDM](https://github.com/waydabber/BetterDisplay/wiki/License-management-scripted)
 
 You can browse the available Wiki entries in the `Pages` section as well.
 

@@ -359,48 +359,6 @@ The tool can be installed in the following ways:
 - Automatically using Homebrew: `brew install waydabber/betterdisplay/betterdisplaycli`
 - Manually from this repo: https://github.com/waydabber/betterdisplaycli
 
-## License management via command line
-
-Activating and deactivating licenses via command line comes handy in a corporate environment using automated license management solutions.
-
-> [!NOTE]
-> 
-> License management CLI features are not accessible by using `betterdisplaycli`, you need to use the app binary itself, **using an absolute path**.
-
-### Print current activation status
-
-`/Applications/BetterDisplay.app/Contents/MacOS/BetterDisplay manageLicense -status`
-
-### Activate the app
-
-`/Applications/BetterDisplay.app/Contents/MacOS/BetterDisplay manageLicense -activate -email=<email address> -key=<license key>`
-
-### Deactivate the app
-
-`/Applications/BetterDisplay.app/Contents/MacOS/BetterDisplay manageLicense -deactivate`
-
-### List existing activations
-
-When the app is already activated, the license key can be omitted (the output will be a JSON structure, containing the activation date, activation ID and the primary network adapter MAC address of the Mac associated with the license):
-
-`/Applications/BetterDisplay.app/Contents/MacOS/BetterDisplay manageLicense -activations`
-
-`/Applications/BetterDisplay.app/Contents/MacOS/BetterDisplay manageLicense -activations -key=<license key>`
-
-### Deactivate an other activation
-
-When the app is already activated, the license key can be omitted. 
-
-`/Applications/BetterDisplay.app/Contents/MacOS/BetterDisplay manageLicense -deactivate -activationid=<activation ID> -key=<license key>`
-
-### Hide or show the Pro activation/deacativation UI
-
-Hiding activation/deactivation UI and the license key from the app GUI is useful in a corporate environment to avoid accidental deactivation or easy copying of the product key:
-
-`/Applications/BetterDisplay.app/Contents/MacOS/BetterDisplay manageLicense -hideui`
-
-`/Applications/BetterDisplay.app/Contents/MacOS/BetterDisplay manageLicense -showui`
-
 ## DistributedNotificationCenter based integration with third party apps
 
 BetterDisplay can be integrated to third party apps using macOS notification dispatch system.
