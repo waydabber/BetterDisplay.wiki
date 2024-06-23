@@ -344,6 +344,10 @@ Configuring PIP and streaming:
 - https://github.com/waydabber/BetterDisplay/issues/2668#issuecomment-1961223199
 - https://github.com/waydabber/BetterDisplay/issues/2667#issuecomment-1962436317
 
+EDID operations:
+
+- https://github.com/waydabber/BetterDisplay/issues/3107#issuecomment-2185116769
+
 ## CLI access by installing `betterdisplaycli`
 
 Traditional CLI operations can be accessed by using the app binary embedded in the Application Bundle. If the app is installed under `/Applications`, you can an absolute path whenever you are using CLI commands. For example this will print the help:
