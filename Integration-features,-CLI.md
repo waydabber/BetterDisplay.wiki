@@ -1,7 +1,7 @@
 BetterDisplay provides various app integration options.
 
 > [!NOTE] 
-> The article reflects app version v2.3.0
+> The article reflects app version v2.3.8
 
 > [!WARNING] 
 > Some of the features described in this entry require a [[Pro license|Getting a Pro License]].
@@ -18,9 +18,6 @@ Various integration features must be activated under Settings > Application > In
 
 
 
-
-
-BetterDisplay Version 2.3.0b Build 29119 - Integration Help
 
 ## General overview and syntax
 
@@ -216,9 +213,18 @@ Parameters affect how an operation is carried out. Some parameters can be mixed 
 - `invertedFramebuffer` - Set framebuffer color mapping to inverted. Command, no value must be specified. Device (display) specific feature.
 - `grayscaleFramebuffer` - Set framebuffer color mapping to grayscale. Command, no value must be specified. Device (display) specific feature.
 - `invertedGrayscaleFramebuffer` - Set framebuffer color mapping to inverted grayscale. Command, no value must be specified. Device (display) specific feature.
+- `customEDID` - Custom EDID binary in Base64 format. Use `set` and `get` to set and retrieve the currently configured data. Works on Apple Silicon Macs only. Specific values must be provided. Device (display) specific feature.
+- `applyCustomEDID` - Apply custom EDID. use `customEDID` to set the EDID data to be applied. Works on Apple Silicon Macs only. Command, no value must be specified. Device (display) specific feature. Pro feature.
+- `applyFactoryEDID` - Restore the factory EDID. Works on Apple Silicon Macs only. Command, no value must be specified. Device (display) specific feature. Pro feature.
+- `autoApplyCustomEDID` - Configures custom EDID auto-apply. Bool value (`on` or `off`) must be specified. Device (display) specific feature. Pro feature.
+- `i2cEDID` - Reads the display's EDID using I2C. Device (display) specific feature.
+- `osEDID` - Shows the display EDID recorded by the OS. Might be malformed and have some identifiers removed on newer macOS versions. Device (display) specific feature.
 - `identifiers` - Lists display and virtual screen identifiers in a JSON structure.  Use with the `get` operation. Information retrieval feature. Device (display) specific feature.
 - `xdrPresetList` - List XDR presets suitable for a display. Use with the `get` operation.  Use with the `get` operation. Information retrieval feature. Device (display) specific feature.
 - `displayModeList` - Lists available display modes. Use with the `get` operation. Information retrieval feature. Device (display) specific feature.
+- `installedColorProfileURLs` - List installed color profiles.  Use with the `get` operation. Information retrieval feature. Not a device (display) specific feature.
+- `ddcCapabilities` - Explores DDC capabilities by parsing the DDC capabilities string and attempting to read supported commands. Use with `get`. Provides a brief report. Device (display) specific feature.
+- `ddcCapabilitiesString` - Gets the DDC capabilities string from the display. Use with `get`. Provides the unparsed string. Device (display) specific feature.
 - `nightShiftValue` - Specifies Night Shift value. Pro feature. A contiguous range of values are accepted. Not a device (display) specific feature.
 - `nightShift` - Turns Night Shift on or off. Pro feature. Bool value (`on` or `off`) must be specified. Not a device (display) specific feature.
 - `trueTone` - Turns True Tone on or off. Pro feature. Bool value (`on` or `off`) must be specified. Not a device (display) specific feature.
@@ -234,7 +240,6 @@ Parameters affect how an operation is carried out. Some parameters can be mixed 
 - `restartApp` - Restart BetterDisplay. Command, no value must be specified. Not a device (display) specific feature.
 - `sidecarList` - List Sidecar display names and UUIDs. Information retrieval feature. Not a device (display) specific feature.
 - `sidecarConnected` - Connect a Sidecar display specify Sidecar display's name or UUID using `specifier` Bool value (`on` or `off`) must be specified. Not a device (display) specific feature.
-- `installedColorProfileURLs` - List installed color profiles.  Use with the `get` operation. Information retrieval feature. Not a device (display) specific feature.
 
 ### Parameters specific for various features
 
@@ -275,6 +280,8 @@ Parameters affect how an operation is carried out. Some parameters can be mixed 
 - `targetNameLike` - Identify a target  using a part of its displayed name in BetterDisplay (case insensitive). Used by the following: `moveTo`, `mirror`, `stream`, `pip`.
 - `targetOriginalName` - Identify a target device using its name in BetterDisplay. Used by the following: `moveTo`, `mirror`, `stream`, `pip`.
 - `targetOriginalNameLike` - Identify a target device using a part of its name in BetterDisplay (case insensitive). Used by the following: `moveTo`, `mirror`, `stream`, `pip`.
+
+
 
 
 
