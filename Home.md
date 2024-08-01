@@ -47,4 +47,4 @@ You can browse the available Wiki entries in the `Pages` section as well.
 - The app's Privacy Policy is available [here](https://github.com/waydabber/BetterDisplay/discussions/1658).
 - Read the License Terms [here](https://github.com/waydabber/BetterDisplay/discussions/739).
 - [Thanks to the early backers of BetterDisplay](https://github.com/waydabber/BetterDisplay/discussions/2703) (then BetterDummy).
-- The latest internal 2.x.x builds are available here: https://github.com/waydabber/BetterDisplay/releases/tag/v2.0.0-pre-release
+- The latest internal builds are available here: https://github.com/waydabber/BetterDisplay/releases/tag/pre
