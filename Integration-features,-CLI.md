@@ -1,7 +1,7 @@
 BetterDisplay provides various app integration options.
 
 > [!NOTE] 
-> The article reflects app version v2.3.8
+> The article reflects app version v3.0.0
 
 > [!WARNING] 
 > Some of the features described in this entry require a [[Pro license|Getting a Pro License]].
@@ -35,11 +35,11 @@ An integration command might receive one or more operations and zero or more par
 
 ### Syntax for command line access:
 
-`./BetterDisplay operation [operation] [-parameter[=value]] [-parameter[=value]]`
+`./BetterDisplayDEV operation [operation] [-parameter[=value]] [-parameter[=value]]`
 
 Notes:
 
-- The app binary `BetterDisplay` is available in the installed macOS app bundle (the full path when installed under `Applications` is `/Applications/BetterDisplay.app/Contents/MacOS/BetterDisplay`).
+- The app binary `BetterDisplayDEV` is available in the installed macOS app bundle (the full path when installed under `Applications` is `/Applications/BetterDisplayDEV.app/Contents/MacOS/BetterDisplayDEV`).
 - You can use both single and double hyphen parameter style.
 
 You can also use `betterdisplaycli` for simpler access. Installation via Homebrew:
@@ -48,19 +48,19 @@ You can also use `betterdisplaycli` for simpler access. Installation via Homebre
 
 Examples (both commands set the brightness of a display with the name `MyDisplay` to 80%):
 
-`./BetterDisplay set -name=MyDisplay -brightness=0.8`
+`./BetterDisplayDEV set -name=MyDisplay -brightness=0.8`
 
 `betterdisplaycli set --name=MyDisplay --brightness=80%`
 
 ### Syntax for custom URL scheme integration:
 
-`BetterDisplay://operation/[operation/ (...)][?parameter[=value]][&parameter[=value]]`
+`BetterDisplayDEV://operation/[operation/ (...)][?parameter[=value]][&parameter[=value]]`
 
 Example (raw URL and scripted access using `open` command with proper escaping):
 
-`BetterDisplay://set?name=MyDisplay&brightness=0.8`
+`BetterDisplayDEV://set?name=MyDisplay&brightness=0.8`
 
-`open BetterDisplay://set\?name=MyDisplay\&brightness=0.8`
+`open BetterDisplayDEV://set\?name=MyDisplay\&brightness=0.8`
 
 To safeguard access, a special token can optionally be defined in Settings which must then be present in the URL via a `token=` parameter. The custom URL scheme integration supports x-callback-url to report back success or error and results. More information: https://x-callback-url.com/specification/
 
@@ -76,7 +76,7 @@ Example (raw URL and scripted access using `curl` command with proper escaping):
 
 The listening port can be customized under Settings. Example uses local access via `localhost` - use the appropriate hostname with remote calls. To safeguard access, a special token can optionally be defined in Settings which must then be present in the URL via a `token=` parameter.
 
-With URLs you can use %20 to substitute for space.
+With URLs you can use `%20` to substitute for space.
 
 ## Operations
 
@@ -96,13 +96,13 @@ Parameters affect how an operation is carried out. Some parameters can be mixed 
 
 ### Device identification and device listing
 
-- `tagID` - Identify a device via the display's tagID which is a BetterDisplay provided unique numeric ID specific to this app installation.
+- `tagID` - Identify a device via the display's tagID which is a BetterDisplayDEV provided unique numeric ID specific to this app installation.
 - `UUID` - Identify a device via the display's UUID assigned by this macOS installation.
 - `displayID` - Identify a device using the displayID issued by macOS. This ID might change from time-to-time.
-- `name` - Identify a device using its displayed name in BetterDisplay.
-- `nameLike` - Identify a device using a part of its displayed name in BetterDisplay (case insensitive).
-- `originalName` - Identify a device using its name in BetterDisplay.
-- `originalNameLike` - Identify a device using a part of its name in BetterDisplay (case insensitive).
+- `name` - Identify a device using its displayed name in BetterDisplayDEV.
+- `nameLike` - Identify a device using a part of its displayed name in BetterDisplayDEV (case insensitive).
+- `originalName` - Identify a device using its name in BetterDisplayDEV.
+- `originalNameLike` - Identify a device using a part of its name in BetterDisplayDEV (case insensitive).
 - `productName` - Identify a device using its product name (as recorded in the display EDID).
 - `productNameLike` - Identify a device using a part of its name (as recorded in the display EDID, case insensitive).
 - `vendor` - Identify a device using its vendor code (numeric value).
@@ -174,6 +174,7 @@ Parameters affect how an operation is carried out. Some parameters can be mixed 
 - `colorProfileURL` - Color profile setting for a display. Specific values must be provided. Device (display) specific feature.
 - `xdrPreset` - XDR preset setting for a display. Specific values must be provided. Device (display) specific feature.
 - `displayModeNumber` - Display mode number. Specific values must be provided. Device (display) specific feature.
+- `connectionMode` - Low level connection mode. For valid mode numbers to specify with `set`, use `connectionModeList`. You can also specify a mode using the format `bpc:[8|10|12|16]+range:[limited|full]+encoding:[rgb|ycbcr]+chroma:[444|422|420]+hdrmode:[sdr|hdr10|dolby]` - if components are missing, current value is assumed, so for example specifying `bpc:8` will simply switch to 8bpc mode. Modeswitch happens only if there is a suitable mode in the compatible connection mode list. Available on Apple Silicon Macs for natively connected displays. Please note that changing the connection mode is a risky operation! Specific values must be provided. Device (display) specific feature.
 - `resolution` - Display/screen resolution (in WIDTHxHEIGHT) format. Specific values must be provided. Device (display) specific feature.
 - `refreshRate` - Refresh rate (in Hz). Specific values must be provided. Device (display) specific feature.
 - `colorDepth` - Color depth (typically: 8 or 10 bits per channel). Setting this value works on Intel Macs only. Specific values must be provided. Device (display) specific feature.
@@ -194,14 +195,16 @@ Parameters affect how an operation is carried out. Some parameters can be mixed 
 - `mirror` - Mirror display. One or more target display must be specified. Bool value (`on` or `off`) must be specified. Device (display) specific feature.
 - `stream` - Enable/disable streaming for a display. Must also be specified (without value) if a stream specific setting is changed. Bool value (`on` or `off`) must be specified. Device (display) specific feature. Pro feature.
 - `pip` - Enable/disable picture in picture for a display. Must also be specified (without value) if a stream specific setting is changed. Bool value (`on` or `off`) must be specified. Device (display) specific feature. Pro feature.
-- `protectResolution` - Enable/disable resolution protection. Setting it to `on` protects current setting. Bool value (`on` or `off`) must be specified. Device (display) specific feature.
-- `protectRefreshRate` - Enable/disable refresh rate protection. Setting it to `on` protects current setting. Bool value (`on` or `off`) must be specified. Device (display) specific feature.
-- `protectHDR` - Enable/disable HDR state protection. Setting it to `on` protects current setting. Bool value (`on` or `off`) must be specified. Device (display) specific feature.
-- `protectRotation` - Enable/disable rotation protection. Setting it to `on` protects current setting. Bool value (`on` or `off`) must be specified. Device (display) specific feature.
-- `protectAsMain` - Enable/disable main status protection. Setting it to `on` works only if the display is main display. Bool value (`on` or `off`) must be specified. Device (display) specific feature.
-- `protectSDRProfile` - Enable/disable SDR profile protection. Setting it to `on` protects current setting and works only if the display is in SDR mode. Bool value (`on` or `off`) must be specified. Device (display) specific feature.
-- `protectHDRProfile` - Enable/disable HDR profile protection. Setting it to `on` protects current setting and works only if the display is in HDR mode. Bool value (`on` or `off`) must be specified. Device (display) specific feature.
-- `protectAll` - Enable/disable all protection. Setting it to `on` turns on all protections that can be activated for a display. Bool value (`on` or `off`) must be specified. Device (display) specific feature.
+- `protectResolution` - Enable/disable resolution protection. Setting it to `on` protects current setting. Bool value (`on` or `off`) must be specified. Device (display) specific feature. Pro feature.
+- `protectRefreshRate` - Enable/disable refresh rate protection. Setting it to `on` protects current setting. Bool value (`on` or `off`) must be specified. Device (display) specific feature. Pro feature.
+- `protectHDR` - Enable/disable HDR state protection. Setting it to `on` protects current setting. Bool value (`on` or `off`) must be specified. Device (display) specific feature. Pro feature.
+- `protectRotation` - Enable/disable rotation protection. Setting it to `on` protects current setting. Bool value (`on` or `off`) must be specified. Device (display) specific feature. Pro feature.
+- `protectAsMain` - Enable/disable main status protection. Setting it to `on` works only if the display is main display. Bool value (`on` or `off`) must be specified. Device (display) specific feature. Pro feature.
+- `protectSDRProfile` - Enable/disable SDR profile protection. Setting it to `on` protects current setting and works only if the display is in SDR mode. Bool value (`on` or `off`) must be specified. Device (display) specific feature. Pro feature.
+- `protectHDRProfile` - Enable/disable HDR profile protection. Setting it to `on` protects current setting and works only if the display is in HDR mode. Bool value (`on` or `off`) must be specified. Device (display) specific feature. Pro feature.
+- `protectSDRColorMode` - Enable/disable SDR color mode protection. Setting it to `on` protects current setting and works only if the display is in SDR mode. Requires Apple Silicon. Bool value (`on` or `off`) must be specified. Device (display) specific feature. Pro feature.
+- `protectHDRColorMode` - Enable/disable HDR color mode protection. Setting it to `on` protects current setting and works only if the display is in HDR mode. Requires Apple Silicon. Bool value (`on` or `off`) must be specified. Device (display) specific feature. Pro feature.
+- `protectAll` - Enable/disable all protection. Setting it to `on` turns on all protections that can be activated for a display. Bool value (`on` or `off`) must be specified. Device (display) specific feature. Pro feature.
 - `hardwarePowerOff` - Turns a display off. Requires a DDC compatible external display that supports this feature. Command, no value must be specified. Device (display) specific feature.
 - `hardwareFactoryReset` - Reset factory settings for a display. Requires a DDC compatible external display that supports this feature. Command, no value must be specified. Device (display) specific feature.
 - `resetColorAdjustments` - Reset software color adjustments. Requires a display with color table manipulation support. Command, no value must be specified. Device (display) specific feature.
@@ -225,6 +228,9 @@ Parameters affect how an operation is carried out. Some parameters can be mixed 
 - `installedColorProfileURLs` - List installed color profiles.  Use with the `get` operation. Information retrieval feature. Not a device (display) specific feature.
 - `ddcCapabilities` - Explores DDC capabilities by parsing the DDC capabilities string and attempting to read supported commands. Use with `get`. Provides a brief report. Device (display) specific feature.
 - `ddcCapabilitiesString` - Gets the DDC capabilities string from the display. Use with `get`. Provides the unparsed string. Device (display) specific feature.
+- `preferredConnectionMode` - Shows preferred connection mode. Available on Apple Silicon Macs for natively connected displays. Use with the `get` operation. Information retrieval feature. Device (display) specific feature.
+- `connectionModeListAll` - Lists all available connection modes. Available on Apple Silicon Macs for natively connected displays. Use with the `get` operation. Information retrieval feature. Device (display) specific feature.
+- `connectionModeList` - Lists available connection modes matching current mode (in terms of resolution, refresh rate, HDR state). Available on Apple Silicon Macs for natively connected displays. Use with the `get` operation. Information retrieval feature. Device (display) specific feature.
 - `nightShiftValue` - Specifies Night Shift value. Pro feature. A contiguous range of values are accepted. Not a device (display) specific feature.
 - `nightShift` - Turns Night Shift on or off. Pro feature. Bool value (`on` or `off`) must be specified. Not a device (display) specific feature.
 - `trueTone` - Turns True Tone on or off. Pro feature. Bool value (`on` or `off`) must be specified. Not a device (display) specific feature.
@@ -271,15 +277,17 @@ Parameters affect how an operation is carried out. Some parameters can be mixed 
 - `originY` - Window origin Y (percentage value, relative to the target display size, zero is the bottom of the screen). Used by the following: `pip`. A contiguous range of values are accepted. Pro feature.
 - `width` - Window width (percentage value, relative to the target display size). Used by the following: `pip`. A contiguous range of values are accepted. Pro feature.
 - `height` - Window height (percentage value, relative to the target display size). Used by the following: `pip`. A contiguous range of values are accepted. Pro feature.
-- `vcp` - Specifies the DDC coontrol code (VCP - Virtual Control Panel) that is being accessed when sending a DDC command. Use VCP name, decimal or a hexadecimal number (supplied with `0x` prefix). Used by the following: `ddc`, `ddcAlt`. Specific values must be provided. Available values: `nope`, `horizontalFrequency`, `verticalFrequency`, `sourceColorCoding`, `displayUsageTime`, `displayControllerId`, `displayFirmwareLevel`, `osdLanguage`, `powerMode`, `imageMode`, `vcpVersion`, `horizontalPosition`, `horizontalSize`, `horizontalPincushion`, `horizontalPincushionBalance`, `horizontalConvergenceRB`, `horizontalConvergenceMG`, `horizontalLinearity`, `horizontalLinearityBalance`, `verticalPosition`, `verticalSize`, `verticalPincushion`, `verticalPincushionBalance`, `verticalConvergenceRB`, `verticalConvergenceMG`, `verticalLinearity`, `verticalLinearityBalance`, `horizontalParallelogram`, `verticalParallelogram`, `horizontalKeystone`, `verticalKeystone`, `rotation`, `topCornerFlare`, `topCornerHook`, `bottomCornerFlare`, `bottomCornerHook`, `horizontalMirror`, `verticalMirror`, `displayScaling`, `windowPositionTopLeftX`, `windowPositionTopLeftY`, `windowPositionBottomRightX`, `windowPositionBottomRightY`, `scanMode`, `degauss`, `newControlValue`, `softControls`, `activeControl`, `performancePreservation`, `inputSelect`, `inputSelectAlt`, `ambientLightSensor`, `remoteProcedureCall`, `displayIdentificationOnDataOperation`, `tvChannelUpDown`, `flatPanelSubPixelLayout`, `displayTechnologyType`, `displayDescriptorLength`, `transmitDisplayDescriptor`, `enableDisplayOfDisplayDescriptor`, `applicationEnableKey`, `displayEnableKey`, `statusIndicator`, `auxiliaryDisplaySize`, `auxiliaryDisplayData`, `outputSelect`, `assetTag`, `auxiliaryPowerOutput`, `scratchPad`, `audioSpeakerVolume`, `speakerSelect`, `audioMicrophoneVolume`, `audioJackConnectionStatus`, `audioMuteScreenBlank`, `audioTreble`, `audioBass`, `audioBalanceLR`, `audioProcessorMode`, `osd`, `sixAxisHueControlBlue`, `sixAxisHueControlCyan`, `sixAxisHueControlGreen`, `sixAxisHueControlMagenta`, `sixAxisHueControlRed`, `sixAxisHueControlYellow`, `sixAxisSaturationControlBlue`, `sixAxisSaturationControlCyan`, `sixAxisSaturationControlGreen`, `sixAxisSaturationControlMagenta`, `sixAxisSaturationControlRed`, `sixAxisSaturationControlYellow`, `adjustZoom`, `autoColorSetup`, `autoSetup`, `autoSetupOnOff`, `backlightControlLegacy`, `backlightLevelWhite`, `backlightLevelRed`, `backlightLevelGreen`, `backlightLevelBlue`, `blockLutOperation`, `clock`, `clockPhase`, `colorSaturation`, `colorTemperatureIncrement`, `colorTemperatureRequest`, `contrast`, `displayApplication`, `fleshToneEnhancement`, `focus`, `gamma`, `grayScaleExpansion`, `horizontalMoire`, `hue`, `luminance`, `lutSize`, `screenOrientation`, `selectColorPreset`, `sharpness`, `singlePointLutOperation`, `stereoVideoMode`, `tvBlackLevel`, `tvContrast`, `tvSharpness`, `userColorVisionCompensation`, `velocityScanModulation`, `verticalMoire`, `videoBlackLevelBlue`, `videoBlackLevelGreen`, `videoBlackLevelRed`, `videoGainBlue`, `videoGainGreen`, `videoGainRed`, `windowBackground`, `windowControlOnOff`, `windowSelect`, `windowSize`, `windowTransparency`, `restoreFactoryDefaults`, `restoreFactoryLuminanceContrastDefaults`, `restoreFactoryGeometryDefaults`, `restoreFactoryColorDefaults`, `restoreFactoryTvDefaults`, `settings`, `blackStabilizer`, `colorPresetC`, `powerControl`, `topLeftScreenPurity`, `topRightScreenPurity`, `bottomLeftScreenPurity`, `bottomRightScreenPurity`.
+- `vcp` - Specifies the DDC coontrol code (VCP - Virtual Control Panel) that is being accessed when sending a DDC command. Use VCP name, decimal or a hexadecimal number (supplied with `0x` prefix). Used by the following: `ddc`, `ddcAlt`. Specific values must be provided. Available values: `unknown`, `horizontalFrequency`, `verticalFrequency`, `sourceColorCoding`, `displayUsageTime`, `displayControllerId`, `displayFirmwareLevel`, `osdLanguage`, `powerMode`, `imageMode`, `vcpVersion`, `horizontalPosition`, `horizontalSize`, `horizontalPincushion`, `horizontalPincushionBalance`, `horizontalConvergenceRB`, `horizontalConvergenceMG`, `horizontalLinearity`, `horizontalLinearityBalance`, `verticalPosition`, `verticalSize`, `verticalPincushion`, `verticalPincushionBalance`, `verticalConvergenceRB`, `verticalConvergenceMG`, `verticalLinearity`, `verticalLinearityBalance`, `horizontalParallelogram`, `verticalParallelogram`, `horizontalKeystone`, `verticalKeystone`, `rotation`, `topCornerFlare`, `topCornerHook`, `bottomCornerFlare`, `bottomCornerHook`, `horizontalMirror`, `verticalMirror`, `displayScaling`, `windowPositionTopLeftX`, `windowPositionTopLeftY`, `windowPositionBottomRightX`, `windowPositionBottomRightY`, `scanMode`, `degauss`, `newControlValue`, `softControls`, `activeControl`, `performancePreservation`, `inputSelect`, `inputSelectAlt`, `ambientLightSensor`, `remoteProcedureCall`, `displayIdentificationOnDataOperation`, `tvChannelUpDown`, `flatPanelSubPixelLayout`, `displayTechnologyType`, `displayDescriptorLength`, `transmitDisplayDescriptor`, `enableDisplayOfDisplayDescriptor`, `applicationEnableKey`, `displayEnableKey`, `statusIndicator`, `auxiliaryDisplaySize`, `auxiliaryDisplayData`, `outputSelect`, `assetTag`, `auxiliaryPowerOutput`, `scratchPad`, `audioSpeakerVolume`, `speakerSelect`, `audioMicrophoneVolume`, `audioJackConnectionStatus`, `audioMuteScreenBlank`, `audioTreble`, `audioBass`, `audioBalanceLR`, `audioProcessorMode`, `osd`, `sixAxisHueControlBlue`, `sixAxisHueControlCyan`, `sixAxisHueControlGreen`, `sixAxisHueControlMagenta`, `sixAxisHueControlRed`, `sixAxisHueControlYellow`, `sixAxisSaturationControlBlue`, `sixAxisSaturationControlCyan`, `sixAxisSaturationControlGreen`, `sixAxisSaturationControlMagenta`, `sixAxisSaturationControlRed`, `sixAxisSaturationControlYellow`, `adjustZoom`, `autoColorSetup`, `autoSetup`, `autoSetupOnOff`, `backlightControlLegacy`, `backlightLevelWhite`, `backlightLevelRed`, `backlightLevelGreen`, `backlightLevelBlue`, `blockLutOperation`, `clock`, `clockPhase`, `colorSaturation`, `colorTemperatureIncrement`, `colorTemperatureRequest`, `contrast`, `displayApplication`, `fleshToneEnhancement`, `focus`, `gamma`, `grayScaleExpansion`, `horizontalMoire`, `hue`, `luminance`, `lutSize`, `screenOrientation`, `selectColorPreset`, `sharpness`, `singlePointLutOperation`, `stereoVideoMode`, `tvBlackLevel`, `tvContrast`, `tvSharpness`, `userColorVisionCompensation`, `velocityScanModulation`, `verticalMoire`, `videoBlackLevelBlue`, `videoBlackLevelGreen`, `videoBlackLevelRed`, `videoGainBlue`, `videoGainGreen`, `videoGainRed`, `windowBackground`, `windowControlOnOff`, `windowSelect`, `windowSize`, `windowTransparency`, `restoreFactoryDefaults`, `restoreFactoryLuminanceContrastDefaults`, `restoreFactoryGeometryDefaults`, `restoreFactoryColorDefaults`, `restoreFactoryTvDefaults`, `settings`, `blackStabilizer`, `colorPresetC`, `powerControl`, `topLeftScreenPurity`, `topRightScreenPurity`, `bottomLeftScreenPurity`, `bottomRightScreenPurity`.
 - `specifier` - Specifies additional information for a feature. Used by the following: `framebufferBoolProperty`, `framebufferNumericProperty`, `sidecarConnected`. Specific values must be provided.
-- `targetTagID` - Identify a target device via the display's tagID which is a BetterDisplay provided unique numeric ID specific to this app installation. Used by the following: `moveTo`, `mirror`, `stream`, `pip`.
+- `targetTagID` - Identify a target device via the display's tagID which is a BetterDisplayDEV provided unique numeric ID specific to this app installation. Used by the following: `moveTo`, `mirror`, `stream`, `pip`.
 - `targetUUID` - Identify a target device via the display's UUID assigned by this macOS installation. Used by the following: `moveTo`, `mirror`, `stream`, `pip`.
 - `targetDisplayID` - Identify a target device using the displayID issued by macOS. This ID might change from time-to-time. Used by the following: `moveTo`, `mirror`, `stream`, `pip`.
-- `targetName` - Identify a target device using its displayed name in BetterDisplay. Used by the following: `moveTo`, `mirror`, `stream`, `pip`.
-- `targetNameLike` - Identify a target  using a part of its displayed name in BetterDisplay (case insensitive). Used by the following: `moveTo`, `mirror`, `stream`, `pip`.
-- `targetOriginalName` - Identify a target device using its name in BetterDisplay. Used by the following: `moveTo`, `mirror`, `stream`, `pip`.
-- `targetOriginalNameLike` - Identify a target device using a part of its name in BetterDisplay (case insensitive). Used by the following: `moveTo`, `mirror`, `stream`, `pip`.
+- `targetName` - Identify a target device using its displayed name in BetterDisplayDEV. Used by the following: `moveTo`, `mirror`, `stream`, `pip`.
+- `targetNameLike` - Identify a target  using a part of its displayed name in BetterDisplayDEV (case insensitive). Used by the following: `moveTo`, `mirror`, `stream`, `pip`.
+- `targetOriginalName` - Identify a target device using its name in BetterDisplayDEV. Used by the following: `moveTo`, `mirror`, `stream`, `pip`.
+- `targetOriginalNameLike` - Identify a target device using a part of its name in BetterDisplayDEV (case insensitive). Used by the following: `moveTo`, `mirror`, `stream`, `pip`.
+
+
 
 
 
