@@ -28,6 +28,7 @@ Please note that this comparison is only meant to give you a big picture, does n
 | DDC input switching | :free: | | :free: |
 | DDC input customization | :free: | | |
 | DDC power control | :free: | | :free: | | :free: |
+| DDC capabilities and auto-config | :free: | | :free: | | |
 | Custom scaled resolution editing | :free: | | |
 | Flexible HiDPI scaling | :moneybag: | | |
 | Disconnect/connect displays | :moneybag: | | |
@@ -37,6 +38,7 @@ Please note that this comparison is only meant to give you a big picture, does n
 | Virtual screen creation | :free: | | |
 | Virtual screen association | :free: | | |
 | Display mode selector menu | :free: | | |
+| Color mode selector for Apple Silicon | :free: | | |
 | Resolution slider | :free: | | |
 | Picture in Picture | :moneybag: | | |
 | Custom virtual screens | :moneybag: | | |
