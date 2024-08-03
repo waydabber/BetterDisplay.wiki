@@ -19,6 +19,7 @@ Various integration features must be activated under Settings > Application > In
 
 
 
+
 ## General overview and syntax
 
 The app supports the following integration methods:
@@ -35,11 +36,11 @@ An integration command might receive one or more operations and zero or more par
 
 ### Syntax for command line access:
 
-`./BetterDisplayDEV operation [operation] [-parameter[=value]] [-parameter[=value]]`
+`./BetterDisplay operation [operation] [-parameter[=value]] [-parameter[=value]]`
 
 Notes:
 
-- The app binary `BetterDisplayDEV` is available in the installed macOS app bundle (the full path when installed under `Applications` is `/Applications/BetterDisplayDEV.app/Contents/MacOS/BetterDisplayDEV`).
+- The app binary `BetterDisplay` is available in the installed macOS app bundle (the full path when installed under `Applications` is `/Applications/BetterDisplay.app/Contents/MacOS/BetterDisplay`).
 - You can use both single and double hyphen parameter style.
 
 You can also use `betterdisplaycli` for simpler access. Installation via Homebrew:
@@ -48,19 +49,19 @@ You can also use `betterdisplaycli` for simpler access. Installation via Homebre
 
 Examples (both commands set the brightness of a display with the name `MyDisplay` to 80%):
 
-`./BetterDisplayDEV set -name=MyDisplay -brightness=0.8`
+`./BetterDisplay set -name=MyDisplay -brightness=0.8`
 
 `betterdisplaycli set --name=MyDisplay --brightness=80%`
 
 ### Syntax for custom URL scheme integration:
 
-`BetterDisplayDEV://operation/[operation/ (...)][?parameter[=value]][&parameter[=value]]`
+`BetterDisplay://operation/[operation/ (...)][?parameter[=value]][&parameter[=value]]`
 
 Example (raw URL and scripted access using `open` command with proper escaping):
 
-`BetterDisplayDEV://set?name=MyDisplay&brightness=0.8`
+`BetterDisplay://set?name=MyDisplay&brightness=0.8`
 
-`open BetterDisplayDEV://set\?name=MyDisplay\&brightness=0.8`
+`open BetterDisplay://set\?name=MyDisplay\&brightness=0.8`
 
 To safeguard access, a special token can optionally be defined in Settings which must then be present in the URL via a `token=` parameter. The custom URL scheme integration supports x-callback-url to report back success or error and results. More information: https://x-callback-url.com/specification/
 
@@ -96,13 +97,13 @@ Parameters affect how an operation is carried out. Some parameters can be mixed 
 
 ### Device identification and device listing
 
-- `tagID` - Identify a device via the display's tagID which is a BetterDisplayDEV provided unique numeric ID specific to this app installation.
+- `tagID` - Identify a device via the display's tagID which is a BetterDisplay provided unique numeric ID specific to this app installation.
 - `UUID` - Identify a device via the display's UUID assigned by this macOS installation.
 - `displayID` - Identify a device using the displayID issued by macOS. This ID might change from time-to-time.
-- `name` - Identify a device using its displayed name in BetterDisplayDEV.
-- `nameLike` - Identify a device using a part of its displayed name in BetterDisplayDEV (case insensitive).
-- `originalName` - Identify a device using its name in BetterDisplayDEV.
-- `originalNameLike` - Identify a device using a part of its name in BetterDisplayDEV (case insensitive).
+- `name` - Identify a device using its displayed name in BetterDisplay.
+- `nameLike` - Identify a device using a part of its displayed name in BetterDisplay (case insensitive).
+- `originalName` - Identify a device using its name in BetterDisplay.
+- `originalNameLike` - Identify a device using a part of its name in BetterDisplay (case insensitive).
 - `productName` - Identify a device using its product name (as recorded in the display EDID).
 - `productNameLike` - Identify a device using a part of its name (as recorded in the display EDID, case insensitive).
 - `vendor` - Identify a device using its vendor code (numeric value).
@@ -279,24 +280,13 @@ Parameters affect how an operation is carried out. Some parameters can be mixed 
 - `height` - Window height (percentage value, relative to the target display size). Used by the following: `pip`. A contiguous range of values are accepted. Pro feature.
 - `vcp` - Specifies the DDC coontrol code (VCP - Virtual Control Panel) that is being accessed when sending a DDC command. Use VCP name, decimal or a hexadecimal number (supplied with `0x` prefix). Used by the following: `ddc`, `ddcAlt`. Specific values must be provided. Available values: `unknown`, `horizontalFrequency`, `verticalFrequency`, `sourceColorCoding`, `displayUsageTime`, `displayControllerId`, `displayFirmwareLevel`, `osdLanguage`, `powerMode`, `imageMode`, `vcpVersion`, `horizontalPosition`, `horizontalSize`, `horizontalPincushion`, `horizontalPincushionBalance`, `horizontalConvergenceRB`, `horizontalConvergenceMG`, `horizontalLinearity`, `horizontalLinearityBalance`, `verticalPosition`, `verticalSize`, `verticalPincushion`, `verticalPincushionBalance`, `verticalConvergenceRB`, `verticalConvergenceMG`, `verticalLinearity`, `verticalLinearityBalance`, `horizontalParallelogram`, `verticalParallelogram`, `horizontalKeystone`, `verticalKeystone`, `rotation`, `topCornerFlare`, `topCornerHook`, `bottomCornerFlare`, `bottomCornerHook`, `horizontalMirror`, `verticalMirror`, `displayScaling`, `windowPositionTopLeftX`, `windowPositionTopLeftY`, `windowPositionBottomRightX`, `windowPositionBottomRightY`, `scanMode`, `degauss`, `newControlValue`, `softControls`, `activeControl`, `performancePreservation`, `inputSelect`, `inputSelectAlt`, `ambientLightSensor`, `remoteProcedureCall`, `displayIdentificationOnDataOperation`, `tvChannelUpDown`, `flatPanelSubPixelLayout`, `displayTechnologyType`, `displayDescriptorLength`, `transmitDisplayDescriptor`, `enableDisplayOfDisplayDescriptor`, `applicationEnableKey`, `displayEnableKey`, `statusIndicator`, `auxiliaryDisplaySize`, `auxiliaryDisplayData`, `outputSelect`, `assetTag`, `auxiliaryPowerOutput`, `scratchPad`, `audioSpeakerVolume`, `speakerSelect`, `audioMicrophoneVolume`, `audioJackConnectionStatus`, `audioMuteScreenBlank`, `audioTreble`, `audioBass`, `audioBalanceLR`, `audioProcessorMode`, `osd`, `sixAxisHueControlBlue`, `sixAxisHueControlCyan`, `sixAxisHueControlGreen`, `sixAxisHueControlMagenta`, `sixAxisHueControlRed`, `sixAxisHueControlYellow`, `sixAxisSaturationControlBlue`, `sixAxisSaturationControlCyan`, `sixAxisSaturationControlGreen`, `sixAxisSaturationControlMagenta`, `sixAxisSaturationControlRed`, `sixAxisSaturationControlYellow`, `adjustZoom`, `autoColorSetup`, `autoSetup`, `autoSetupOnOff`, `backlightControlLegacy`, `backlightLevelWhite`, `backlightLevelRed`, `backlightLevelGreen`, `backlightLevelBlue`, `blockLutOperation`, `clock`, `clockPhase`, `colorSaturation`, `colorTemperatureIncrement`, `colorTemperatureRequest`, `contrast`, `displayApplication`, `fleshToneEnhancement`, `focus`, `gamma`, `grayScaleExpansion`, `horizontalMoire`, `hue`, `luminance`, `lutSize`, `screenOrientation`, `selectColorPreset`, `sharpness`, `singlePointLutOperation`, `stereoVideoMode`, `tvBlackLevel`, `tvContrast`, `tvSharpness`, `userColorVisionCompensation`, `velocityScanModulation`, `verticalMoire`, `videoBlackLevelBlue`, `videoBlackLevelGreen`, `videoBlackLevelRed`, `videoGainBlue`, `videoGainGreen`, `videoGainRed`, `windowBackground`, `windowControlOnOff`, `windowSelect`, `windowSize`, `windowTransparency`, `restoreFactoryDefaults`, `restoreFactoryLuminanceContrastDefaults`, `restoreFactoryGeometryDefaults`, `restoreFactoryColorDefaults`, `restoreFactoryTvDefaults`, `settings`, `blackStabilizer`, `colorPresetC`, `powerControl`, `topLeftScreenPurity`, `topRightScreenPurity`, `bottomLeftScreenPurity`, `bottomRightScreenPurity`.
 - `specifier` - Specifies additional information for a feature. Used by the following: `framebufferBoolProperty`, `framebufferNumericProperty`, `sidecarConnected`. Specific values must be provided.
-- `targetTagID` - Identify a target device via the display's tagID which is a BetterDisplayDEV provided unique numeric ID specific to this app installation. Used by the following: `moveTo`, `mirror`, `stream`, `pip`.
+- `targetTagID` - Identify a target device via the display's tagID which is a BetterDisplay provided unique numeric ID specific to this app installation. Used by the following: `moveTo`, `mirror`, `stream`, `pip`.
 - `targetUUID` - Identify a target device via the display's UUID assigned by this macOS installation. Used by the following: `moveTo`, `mirror`, `stream`, `pip`.
 - `targetDisplayID` - Identify a target device using the displayID issued by macOS. This ID might change from time-to-time. Used by the following: `moveTo`, `mirror`, `stream`, `pip`.
-- `targetName` - Identify a target device using its displayed name in BetterDisplayDEV. Used by the following: `moveTo`, `mirror`, `stream`, `pip`.
-- `targetNameLike` - Identify a target  using a part of its displayed name in BetterDisplayDEV (case insensitive). Used by the following: `moveTo`, `mirror`, `stream`, `pip`.
-- `targetOriginalName` - Identify a target device using its name in BetterDisplayDEV. Used by the following: `moveTo`, `mirror`, `stream`, `pip`.
-- `targetOriginalNameLike` - Identify a target device using a part of its name in BetterDisplayDEV (case insensitive). Used by the following: `moveTo`, `mirror`, `stream`, `pip`.
-
-
-
-
-
-
-
-
-
-
-
+- `targetName` - Identify a target device using its displayed name in BetterDisplay. Used by the following: `moveTo`, `mirror`, `stream`, `pip`.
+- `targetNameLike` - Identify a target  using a part of its displayed name in BetterDisplay (case insensitive). Used by the following: `moveTo`, `mirror`, `stream`, `pip`.
+- `targetOriginalName` - Identify a target device using its name in BetterDisplay. Used by the following: `moveTo`, `mirror`, `stream`, `pip`.
+- `targetOriginalNameLike` - Identify a target device using a part of its name in BetterDisplay (case insensitive). Used by the following: `moveTo`, `mirror`, `stream`, `pip`.
 
 
 
