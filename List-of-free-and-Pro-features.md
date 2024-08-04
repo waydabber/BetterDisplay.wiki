@@ -28,7 +28,7 @@ Please note that this comparison is only meant to give you a big picture, does n
 | DDC input switching | :free: | | :free: |
 | DDC input customization | :free: | | |
 | DDC power control | :free: | | :free: | | :free: |
-| DDC capabilities and auto-config | :free: | | :free: | | |
+| DDC capabilities and auto-config | :free: | | | | |
 | Custom scaled resolution editing | :free: | | |
 | Flexible HiDPI scaling | :moneybag: | | |
 | Disconnect/connect displays | :moneybag: | | |
@@ -71,9 +71,6 @@ Please note that this comparison is only meant to give you a big picture, does n
 | Schedule based settings | :hourglass::moneybag: | | |
 | App specific settings | :hourglass::moneybag: | | |
 | Open source | | ✅ | ✅ |
-| | | | | | | | |
-| License cost | $18/€18+tax | \$0 | $0 |
-| Trial days | 14 | \- | \- |
 
 :free: - Feature is completely free without limitation, even after trial
 
