@@ -10,7 +10,7 @@ Activating and deactivating licenses via command line comes handy in a corporate
 
 ## CLI license management features
 
-The following features are available
+The following features are available:
 
 ### Print current activation status
 
