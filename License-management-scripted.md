@@ -5,8 +5,9 @@ Activating and deactivating licenses via command line comes handy in a corporate
 
 > [!WARNING]
 > License management CLI features are not accessible by using `betterdisplaycli`, you need to use the app binary itself!
-> 
-> **Always use absolute path to access the app binary!** Using a relative path will result in no response and may also instantly deactivate the local copy due to security reasons.
+
+> [!WARNING]
+> Prior to app version v3.x always **use absolute path** to access the app binary. Using a relative path with v2.x versions will result in no response and may also instantly deactivate the local copy.
 
 ## CLI license management features
 
