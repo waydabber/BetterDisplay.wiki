@@ -24,6 +24,9 @@ This technique works both for built-in displays and external displays with hardw
 
 ### Preventing temporal dithering on Apple Silicon Macs
 
+> [!NOTE] 
+> In app version v3.x the `GPU Dithering` option mentioned below can be found under the `Color Mode` menu.
+
 Apple Silicon Macs automatically select the best available color depth for a display connection - this usually results in 10-bit color depth with no option to change this and thus prevent temporal dithering (or FRC - a high frequency switching between color levels to achieve an interim color).
 
 Starting with version v2.3.0 you can toggle `GPU Dithering` under Image Adjustments to turn temporal dithering on and off for Apple Silicon Macs. This option is available and useful both for the built-in and external displays. Please note that this setting changes GPU side dithering and disables dithering for built-in Apple displays - external displays that have their might have their own additional hardware temporal dithering algorithms (still disabling GPU dithering helps).
