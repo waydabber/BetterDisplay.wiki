@@ -1,7 +1,7 @@
 BetterDisplay provides various app integration options.
 
 > [!NOTE] 
-> The article reflects app version v3.0.0
+> The article reflects app version v3.0.3
 
 > [!WARNING] 
 > Some of the features described in this entry require a [[Pro license|Getting a Pro License]].
@@ -19,6 +19,8 @@ Various integration features must be activated under Settings > Application > In
 
 
 
+
+BetterDisplay Version 3.0.3 Build 33340 - Integration Help
 
 ## General overview and syntax
 
@@ -55,7 +57,7 @@ Examples (both commands set the brightness of a display with the name `MyDisplay
 
 ### Syntax for custom URL scheme integration:
 
-`BetterDisplay://operation/[operation/ (...)][?parameter[=value]][&parameter[=value]]`
+`BetterDisplay://operation/[operation/ (…)][?parameter[=value]][&parameter[=value]]`
 
 Example (raw URL and scripted access using `open` command with proper escaping):
 
@@ -101,7 +103,7 @@ Parameters affect how an operation is carried out. Some parameters can be mixed 
 - `UUID` - Identify a device via the display's UUID assigned by this macOS installation.
 - `displayID` - Identify a device using the displayID issued by macOS. This ID might change from time-to-time.
 - `name` - Identify a device using its displayed name in BetterDisplay.
-- `nameLike` - Identify a device using a part of its displayed name in BetterDisplay (case insensitive).
+- `nameLike` (or `n`) - Identify a device using a part of its displayed name in BetterDisplay (case insensitive).
 - `originalName` - Identify a device using its name in BetterDisplay.
 - `originalNameLike` - Identify a device using a part of its name in BetterDisplay (case insensitive).
 - `productName` - Identify a device using its product name (as recorded in the display EDID).
@@ -168,7 +170,7 @@ Parameters affect how an operation is carried out. Some parameters can be mixed 
 - `flipped` - Virtual screen flipping. Virtual screen management feature. Bool value (`on` or `off`) must be specified.
 - `virtualScreenHiDPI` - Enable HiDPI resolutions in the resolution list of a virtual screen. Virtual screen management feature. Bool value (`on` or `off`) must be specified.
 - `useResolutionList` - Use custom resolution list instead of generated resolutions based on the aspect ratio and multiplier. Virtual screen management feature. Bool value (`on` or `off`) must be specified.
-- `resolutionList` - Resolution list in `WIDTHxHEIGHT,[WIDTHxHEIGHT[,...]]` format. Virtual screen management feature.
+- `resolutionList` - Resolution list in `WIDTHxHEIGHT,[WIDTHxHEIGHT[,…]]` format. Virtual screen management feature.
 - `rotation` - Display rotation. Valid values are `0`, `90`, `180`, `270`. Works on display framebuffers with rotation support. Pro feature. Specific values must be provided. Device (display) specific feature.
 - `favoriteMode` - Set display mode to the one recorded in the specified favorite slot. Valid values are `1` to `5`. Pro feature. Specific values must be provided. Device (display) specific feature.
 - `saveFavoriteMode` - Records current display mode to a specified favorite slot. Valid values are `1` to `5`. Pro feature. Specific values must be provided. Device (display) specific feature.
@@ -287,6 +289,7 @@ Parameters affect how an operation is carried out. Some parameters can be mixed 
 - `targetNameLike` - Identify a target  using a part of its displayed name in BetterDisplay (case insensitive). Used by the following: `moveTo`, `mirror`, `stream`, `pip`.
 - `targetOriginalName` - Identify a target device using its name in BetterDisplay. Used by the following: `moveTo`, `mirror`, `stream`, `pip`.
 - `targetOriginalNameLike` - Identify a target device using a part of its name in BetterDisplay (case insensitive). Used by the following: `moveTo`, `mirror`, `stream`, `pip`.
+
 
 
 
