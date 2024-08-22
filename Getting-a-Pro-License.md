@@ -82,7 +82,11 @@ When you transfer to a computer, it is best to deactivate the license on the old
 
 ### Licenses and BetterDisplay app versions
 
-The same license code works for both the v1.x and v2.x app versions. If you purchase a license for one version, you automatically have access and can activate for the other. This way you can upgrade to the v2.x version for free if you already purchased Pro for the v1.x version - or you can downgrade to the v1.x version if you want to run the app on an older Mac that does not support the newer app version.
+- Pro for the app version v2.x is a free upgrade to all who purchased v1.x Pro.
+- Pro for the app version v3.x is a free upgrade to all who purchased v2.x Pro.
+- Those who purchased Pro earlier than the first v2.x preview release date (Jun 14, 2023) must purchase a new license to use v3.x. _Note: the app does not currently enforce this requirement (v1.x Pro licenses can technically be used to activate Pro for v3.x in order to simplify the upgrade process and provide some leeway to users who cannot afford to buy a new license and thus support app development right away)._
+- Licenses purchased with v2.x and v3.x can be used to activate all older versions (app downgrade for compatibility reasons).
+- If you purchase a license using an older version of the app, the license key can be used to activate newer versions of the app.
 
 ## License management via command line
 
