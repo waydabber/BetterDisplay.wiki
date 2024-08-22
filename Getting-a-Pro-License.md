@@ -72,6 +72,14 @@ Please make an informed purchase decision! The app comes with a generous 14 day 
 
 For more information on licensing, trial, prices and refund, please read the [License Terms & Conditions and Refund Policy](https://github.com/waydabber/BetterDisplay/discussions/739)!
 
+## Licenses and BetterDisplay app versions
+
+- Pro for the app version v2.x is a free upgrade to all who purchased v1.x Pro.
+- Pro for the app version v3.x is a free upgrade to all who purchased v2.x Pro.
+- Those who purchased Pro earlier than the first v2.x preview release date (Jun 14, 2023) must purchase a new license to use v3.x. _Note: the app does not currently enforce this requirement (v1.x Pro licenses can technically be used to activate Pro for v3.x in order to simplify the upgrade process and provide some leeway to users who cannot afford to buy a new license and thus support app development right away)._
+- Licenses purchased with v2.x and v3.x can be used to activate all older versions (app downgrade for compatibility reasons).
+- If you purchase a license using an older version of the app, the license key can be used to activate newer versions of the app.
+
 ## Transferring a license to a new computer
 
 When you transfer to a computer, it is best to deactivate the license on the old computer before transfer (especially if Migration Assistant is used) and then activate the license on the new computer after the transfer. You can deactivate the license by clicking on the `Deactivate License` button under Settings/Pro:
@@ -80,17 +88,26 @@ When you transfer to a computer, it is best to deactivate the license on the old
 <img width="600" alt="Screenshot 2023-08-20 at 16 05 10" src="https://github.com/waydabber/BetterDisplay/assets/37590873/1c71cd48-27d9-4622-8cac-9b981192da4a">
 </div>
 
-### Licenses and BetterDisplay app versions
-
-- Pro for the app version v2.x is a free upgrade to all who purchased v1.x Pro.
-- Pro for the app version v3.x is a free upgrade to all who purchased v2.x Pro.
-- Those who purchased Pro earlier than the first v2.x preview release date (Jun 14, 2023) must purchase a new license to use v3.x. _Note: the app does not currently enforce this requirement (v1.x Pro licenses can technically be used to activate Pro for v3.x in order to simplify the upgrade process and provide some leeway to users who cannot afford to buy a new license and thus support app development right away)._
-- Licenses purchased with v2.x and v3.x can be used to activate all older versions (app downgrade for compatibility reasons).
-- If you purchase a license using an older version of the app, the license key can be used to activate newer versions of the app.
-
 ## License management via command line
 
 Activating and deactivating licenses via command line comes handy in a corporate environment using automated license management solutions. See the following wiki entry for available commands:
 
 [License management via command line](https://github.com/waydabber/BetterDisplay/wiki/Integration-features,-CLI#license-management-via-command-line)
+
+## Activation Troubleshooting
+
+### Activation error after a Migration Assistant transfer
+
+If you did not deactivate the license on the old computer and transfer the app using Migration Assistant, the app will not be activated but the license code will be filled in. Pressing the `Activate License` button might not work. This is a bug in Paddle's activation SDK - to fix the issue, you need to (in a rather unintuitive way) press `Deactivate License` button under `Manage License` and then proceed with activation as usual by re-entering the license key.
+
+### Lack of network connectivity
+
+This can be caused by a network configuration issue or possibly some kind of third party security/firewall app preventing the Paddle licensing component from effectively communicate with Paddle's activation servers to verify the license code. If the app is prevented from communicating, the app menu's `Tools` > `Check for Updates` feature should not work either - this should give an easy way to confirm whether this is an issue. 
+
+The best course of action is to troubleshoot network connectivity issues or allow the app to communicate by configuring the security/firewall app accordingly.
+
+### Reaching activation limit
+
+An other issue might be reaching the activation limit associated with the license key which prevents further activations - use the app's  [license management CLI features](https://github.com/waydabber/BetterDisplay/wiki/Integration-features,-CLI#license-management-via-command-line) to check the number of activations and deactivate unused activations if needed.
+
 
