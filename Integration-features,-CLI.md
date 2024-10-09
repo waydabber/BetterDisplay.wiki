@@ -1,7 +1,7 @@
 BetterDisplay provides various app integration options.
 
 > [!NOTE] 
-> The article reflects app version v3.0.3
+> The article reflects app version v3.1.1
 
 > [!WARNING] 
 > Some of the features described in this entry require a [[Pro license|Getting a Pro License]].
@@ -20,7 +20,7 @@ Various integration features must be activated under Settings > Application > In
 
 
 
-BetterDisplay Version 3.0.3 Build 33340 - Integration Help
+BetterDisplay Version 3.1.1 Build 34645 - Integration Help
 
 ## General overview and syntax
 
@@ -179,7 +179,7 @@ Parameters affect how an operation is carried out. Some parameters can be mixed 
 - `displayModeNumber` - Display mode number. Specific values must be provided. Device (display) specific feature.
 - `connectionMode` - Low level connection mode. For valid mode numbers to specify with `set`, use `connectionModeList`. You can also specify a mode using the format `bpc:[8|10|12|16]+range:[limited|full]+encoding:[rgb|ycbcr]+chroma:[444|422|420]+hdrmode:[sdr|hdr10|dolby]` - if components are missing, current value is assumed, so for example specifying `bpc:8` will simply switch to 8bpc mode. Modeswitch happens only if there is a suitable mode in the compatible connection mode list. Available on Apple Silicon Macs for natively connected displays. Please note that changing the connection mode is a risky operation! Specific values must be provided. Device (display) specific feature.
 - `resolution` - Display/screen resolution (in WIDTHxHEIGHT) format. Specific values must be provided. Device (display) specific feature.
-- `refreshRate` - Refresh rate (in Hz). Specific values must be provided. Device (display) specific feature.
+- `refreshRate` - Refresh rate (in Hz). Can be used in conjunction with traditional display mode selectors, like `resolution`, `hiDPI` as well. Specific values must be provided. Device (display) specific feature.
 - `colorDepth` - Color depth (typically: 8 or 10 bits per channel). Setting this value works on Intel Macs only. Specific values must be provided. Device (display) specific feature.
 - `placement` - Display placement in the global coordinate space of the display layout (in `XxY` format). Uses logical pixels. Specific values must be provided. Device (display) specific feature.
 - `moveTo` - Move display next to an other display in the display layout using direction specifiers. A target display (relative to which the display is moved) must be specified. Specific values must be provided. Command, no value must be specified. Device (display) specific feature. Pro feature. Available values: `topLeftCorner`, `topLeft`, `top`, `topRight`, `topRightCorner`, `leftTop`, `left`, `leftBottom`, `rightTop`, `right`, `rightBottom`, `bottomLeftCorner`, `bottomLeft`, `bottom`, `bottomRight`, `bottomRightCorner`.
@@ -195,6 +195,7 @@ Parameters affect how an operation is carried out. Some parameters can be mixed 
 - `main` - Sets a display as a main display (unsetting is only possible by designating an other display as main) or get its main status. Bool value (`on` or `off`) must be specified. Device (display) specific feature.
 - `gpuDithering` - GPU dithering. Bool value (`on` or `off`) must be specified. Device (display) specific feature.
 - `inverted` - Invert colors (using color table adjustments). Bool value (`on` or `off`) must be specified. Device (display) specific feature.
+- `suspendImageAdjustments` - Suspend various software image adjustments (except for brightness) for the display. Bool value (`on` or `off`) must be specified. Device (display) specific feature.
 - `mirror` - Mirror display. One or more target display must be specified. Bool value (`on` or `off`) must be specified. Device (display) specific feature.
 - `stream` - Enable/disable streaming for a display. Must also be specified (without value) if a stream specific setting is changed. Bool value (`on` or `off`) must be specified. Device (display) specific feature. Pro feature.
 - `pip` - Enable/disable picture in picture for a display. Must also be specified (without value) if a stream specific setting is changed. Bool value (`on` or `off`) must be specified. Device (display) specific feature. Pro feature.
@@ -234,6 +235,7 @@ Parameters affect how an operation is carried out. Some parameters can be mixed 
 - `preferredConnectionMode` - Shows preferred connection mode. Available on Apple Silicon Macs for natively connected displays. Use with the `get` operation. Information retrieval feature. Device (display) specific feature.
 - `connectionModeListAll` - Lists all available connection modes. Available on Apple Silicon Macs for natively connected displays. Use with the `get` operation. Information retrieval feature. Device (display) specific feature.
 - `connectionModeList` - Lists available connection modes matching current mode (in terms of resolution, refresh rate, HDR state). Available on Apple Silicon Macs for natively connected displays. Use with the `get` operation. Information retrieval feature. Device (display) specific feature.
+- `refreshRateList` - Lists available refresh rate and VRR state options matching current display mode (in terms of resolution, HDR state), including unexposed (NTSC) timings on Apple Silicon. Use with the `get` operation. Information retrieval feature. Device (display) specific feature.
 - `nightShiftValue` - Specifies Night Shift value. Pro feature. A contiguous range of values are accepted. Not a device (display) specific feature.
 - `nightShift` - Turns Night Shift on or off. Pro feature. Bool value (`on` or `off`) must be specified. Not a device (display) specific feature.
 - `trueTone` - Turns True Tone on or off. Pro feature. Bool value (`on` or `off`) must be specified. Not a device (display) specific feature.
@@ -289,6 +291,8 @@ Parameters affect how an operation is carried out. Some parameters can be mixed 
 - `targetNameLike` - Identify a target  using a part of its displayed name in BetterDisplay (case insensitive). Used by the following: `moveTo`, `mirror`, `stream`, `pip`.
 - `targetOriginalName` - Identify a target device using its name in BetterDisplay. Used by the following: `moveTo`, `mirror`, `stream`, `pip`.
 - `targetOriginalNameLike` - Identify a target device using a part of its name in BetterDisplay (case insensitive). Used by the following: `moveTo`, `mirror`, `stream`, `pip`.
+
+
 
 
 
