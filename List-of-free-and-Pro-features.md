@@ -9,6 +9,7 @@ Please note that this comparison is only meant to give you a big picture, does n
 | Easy to use GUI | :free: | :free: | |
 | Multi-method brightness control | :free: | :free: | |
 | Native XDR brightness upscaling (Apple Silicon) | :moneybag: | | |
+| Native XDR brightness upscaling nits counter | :moneybag: | | |
 | Color table XDR/HDR brightness upscaling (Apple Silicon) | :moneybag: | | |
 | Metal XDR/HDR brightness upscaling (Apple Silicon, Intel) | :moneybag: | | |
 | Native brightness and volume keys | :free: | :free: | |
@@ -38,6 +39,8 @@ Please note that this comparison is only meant to give you a big picture, does n
 | Virtual screen creation | :free: | | |
 | Virtual screen association | :free: | | |
 | Display mode selector menu | :free: | | |
+| Refresh rate selector menu | :free: | | |
+| NTSC refresh rates for Apple Silicon | :free: | | |
 | Color mode selector for Apple Silicon | :free: | | |
 | Resolution slider | :free: | | |
 | Picture in Picture | :moneybag: | | |
@@ -48,6 +51,7 @@ Please note that this comparison is only meant to give you a big picture, does n
 | Stream/PIP crop feature | :moneybag: | | |
 | Teleprompter mode (stream flipping) | :moneybag: | | |
 | Mirror configuration | :moneybag: | | |
+| Mirror protection | :moneybag: | | |
 | Color adjustments | :moneybag: | | |
 | Color temperature control | :moneybag: | | |
 | HDR extra brightness calibration | :moneybag: | | |
