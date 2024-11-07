@@ -71,16 +71,11 @@ Please note that this comparison is only meant to give you a big picture, does n
 | Advanced brightness & image adjustments syncing | :moneybag: | | |
 | Resolution syncing / UI scale matching | :moneybag: | | |
 | Advanced layout management | :moneybag: | | |
-| Presets | :hourglass::moneybag: | | |
-| Schedule based settings | :hourglass::moneybag: | | |
-| App specific settings | :hourglass::moneybag: | | |
 | Open source | | ✅ | ✅ |
 
-:free: - Feature is completely free without limitation, even after trial
+:free: - Feature is free without limitation, available after the trial is expired.
 
-:moneybag: - Feature is a paid/pro feature and is not available after a trial
-
-:hourglass: - Feature is planned
+:moneybag: - Feature is paid/pro feature and is not available after the trial without a Pro license.
 
 ## How to try the app without Pro during the Trial?
 
