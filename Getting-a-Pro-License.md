@@ -88,6 +88,9 @@ When you transfer to a computer, it is best to deactivate the license on the old
 <img width="600" alt="Screenshot 2023-08-20 at 16 05 10" src="https://github.com/waydabber/BetterDisplay/assets/37590873/1c71cd48-27d9-4622-8cac-9b981192da4a">
 </div>
 
+> [!NOTE]
+> **If the license was not deactivated before using Migration Assistant** to transfer user settings, the Paddle license file is carried over from the old Mac to the new one. However, since the hardware identifiers changed, the license will not work. In this scenario simply **open the activation dialog**, disregard the fact that the license key is pre-filled and the app is seemingly activated (while Pro features are unavailable) - **hit the `Deactivate` button** and then enter the activation details again.
+
 ## License management via command line
 
 Activating and deactivating licenses via command line comes handy in a corporate environment using automated license management solutions. See the following wiki entry for available commands:
