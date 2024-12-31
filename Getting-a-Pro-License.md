@@ -101,7 +101,7 @@ Activating and deactivating licenses via command line comes handy in a corporate
 
 ### Activation error after a Migration Assistant transfer
 
-If you did not deactivate the license on the old computer and transfer the app using Migration Assistant, the app will not be activated but the license code will be filled in. Pressing the `Activate License` button might not work. This is a bug in Paddle's activation SDK - to fix the issue, you need to (in a rather unintuitive way) press `Deactivate License` button under `Manage License` and then proceed with activation as usual by re-entering the license key.
+If the license was not deactivated before using Migration Assistant to transfer user settings, the Paddle license file is carried over from the old Mac to the new one. However, since the hardware identifiers changed, the license will not work. In this scenario simply open the activation dialog, disregard the fact that the license key is pre-filled and the app is seemingly activated (while Pro features are unavailable) - hit the Deactivate button and then enter the activation details again.
 
 ### Lack of network connectivity
 
