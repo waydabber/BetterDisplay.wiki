@@ -1,7 +1,7 @@
 BetterDisplay provides various app integration options.
 
 > [!NOTE] 
-> The article reflects app version v3.1.1
+> The article reflects app version v3.2.2
 
 > [!WARNING] 
 > Some of the features described in this entry require a [[Pro license|Getting a Pro License]].
@@ -534,3 +534,17 @@ Some additional considerations: https://github.com/waydabber/BetterDisplay/issue
 ## App Intents support (macOS Shortcuts)
 
 The app supports the macOS Shortcuts apps via the App Intents framework as well. Please note that not all operations are available as App Intents - for advanced users it is recommended to use CLI from the Shortcuts app.
+
+## Some additional unexposed app settings reachable via terminal commands
+
+`defaults write pro.betterdisplay.BetterDisplayDEV pipShowResizePercent NO`
+
+Hide PIP window resize percentage information - https://github.com/waydabber/BetterDisplay/issues/3870
+
+`defaults write pro.betterdisplay.BetterDisplayDEV pipAutoWarp YES`
+
+Enable PIP mouse cursor auto-warp - https://github.com/waydabber/BetterDisplay/issues/3569
+
+`defaults write pro.betterdisplay.BetterDisplayDEV screenStreamAutoWarp YES`
+
+Enable screen stream mouse cursor auto-warp - https://github.com/waydabber/BetterDisplay/issues/3569
