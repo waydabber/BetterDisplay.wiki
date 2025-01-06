@@ -20,8 +20,6 @@ Various integration features must be activated under Settings > Application > In
 
 
 
-BetterDisplay Version 3.1.1 Build 34645 - Integration Help
-
 ## General overview and syntax
 
 The app supports the following integration methods:
@@ -115,9 +113,11 @@ Parameters affect how an operation is carried out. Some parameters can be mixed 
 - `yearOfManufacture` - Identify a device using the year of manufacture.
 - `weekOfManufacture` - Identify a device using the week of manufacture.
 - `registryLocation` - Identify a device using its I/O registry location string.
+- `deviceType` - Identify a device based on its type. Can be `Display` or `VirtualScreen`.
 - `displayWithMouse` - Identify the display with mouse.
 - `displayWithFocus` - Identify the display with the focused window.
-- `deviceType` - Identify a device based on its type. Can be `Display` or `VirtualScreen`.
+- `displayWithMainStatus` - Identify the display set as main.
+- `displayWithNonMainStatus` - Identify display(s) set as non-main.
 
 ### Setting or getting values
 
@@ -189,6 +189,8 @@ Parameters affect how an operation is carried out. Some parameters can be mixed 
 - `hardwareBacklight` - Turns Hardware backlight on or off. Works on displays with backlight technology and proper DDC support. Bool value (`on` or `off`) must be specified. Device (display) specific feature.
 - `hiDPI` - Turns HiDPI rendering on or off. Works with resolutions that have both LoDPI and HiDPI alternatives. Bool value (`on` or `off`) must be specified. Device (display) specific feature.
 - `hdr` - Turns HDR mode on or off. Requires third party HDR capable display. Pro feature. Bool value (`on` or `off`) must be specified. Device (display) specific feature.
+- `brightnessUpscaling` - Turns software brightness upscaling on or off. Requires XDR or HDR display. Pro feature. Bool value (`on` or `off`) must be specified. Device (display) specific feature.
+- `nativeBrightnessUpscaling` - Turns native brightness upscaling on or off. Requires a built-in XDR display. Pro feature. Bool value (`on` or `off`) must be specified. Device (display) specific feature.
 - `connected` - Connects or disconnects a display or virtual screen. For displays, connection management capable connection is required. Pro feature. Bool value (`on` or `off`) must be specified. Device (display) specific feature.
 - `autoBrightness` - Turns auto brightness on or off. Requires an Apple display. Bool value (`on` or `off`) must be specified. Device (display) specific feature.
 - `notch` - Turns the Apple Liquid Retina Display "ears" and "notch" area on or off. Requires a compatible display and works with certain resolutions only that have notched and notchless alternatives. Pro feature. Bool value (`on` or `off`) must be specified. Device (display) specific feature.
@@ -226,6 +228,7 @@ Parameters affect how an operation is carried out. Some parameters can be mixed 
 - `autoApplyCustomEDID` - Configures custom EDID auto-apply. Bool value (`on` or `off`) must be specified. Device (display) specific feature. Pro feature.
 - `i2cEDID` - Reads the display's EDID using I2C. Device (display) specific feature.
 - `osEDID` - Shows the display EDID recorded by the OS. Might be malformed and have some identifiers removed on newer macOS versions. Device (display) specific feature.
+- `identifier` - Returns the specified identifier's value. Works with `tagID`, `UUID`, `displayID`, `originalName`, `name`, `productName`, `vendor`, `model`, `serial`, `alphanumericSerial`, `yearOfManufacture`, `weekOfManufacture`, `registryLocation`.  Use with the `get` operation. Information retrieval feature. Device (display) specific feature.
 - `identifiers` - Lists display and virtual screen identifiers in a JSON structure.  Use with the `get` operation. Information retrieval feature. Device (display) specific feature.
 - `xdrPresetList` - List XDR presets suitable for a display. Use with the `get` operation.  Use with the `get` operation. Information retrieval feature. Device (display) specific feature.
 - `displayModeList` - Lists available display modes. Use with the `get` operation. Information retrieval feature. Device (display) specific feature.
@@ -291,6 +294,8 @@ Parameters affect how an operation is carried out. Some parameters can be mixed 
 - `targetNameLike` - Identify a target  using a part of its displayed name in BetterDisplay (case insensitive). Used by the following: `moveTo`, `mirror`, `stream`, `pip`.
 - `targetOriginalName` - Identify a target device using its name in BetterDisplay. Used by the following: `moveTo`, `mirror`, `stream`, `pip`.
 - `targetOriginalNameLike` - Identify a target device using a part of its name in BetterDisplay (case insensitive). Used by the following: `moveTo`, `mirror`, `stream`, `pip`.
+
+
 
 
 
