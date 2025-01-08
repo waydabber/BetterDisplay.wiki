@@ -16,14 +16,6 @@ The feature is compatible with the following Macs:
 
 In case of third party HDR displays, at least a VESA DisplayHDR 600 or equivalent is recommended for meaningful results (works best on newer display techs - mini-LED etc).
 
-## What upscaling methods are available?
-
-The app supports the following hardware and software assisted upscaling methods (in the order of superiority):
-
-- **Hardware - native XDR brightness upscaling** - works with **built-in Apple XDR displays only** (built-in), the external Pro XDR Display and third party HDR displays are not supported. Unlocks the entire brightness range with no strings attached - no clipped or overblown HDR videos, full native sliders compatibility, no extra CPU/GPU usage. Works on **Apple Silicon**. To activate the feature, select `BetterDisplay XDR` under the `XDR Preset` menu under the display's app menu block. Set up auto-activation for a particular display under `Settings` > `Displays`.
-- **Software - color table XDR/HDR brightness upscaling** - This method manipulates the display's color table (gamma table and EOTF - this affects how color component intensity levels are converted to optical information) in a way that normal desktop SDR content luminance values are extended beyond the SDR range, reaching into the HDR luminance range. Due to technical constraints this method causes clipped HDR content - HDR videos extending beyond SDR brightness levels will be capped at max SDR brightness. Works only on **Apple Silicon Macs with any XDR or HDR display**. Requires HDR to be enabled (on third party displays) and `Color table adjustments` option to be _enabled_ under the display's settings.
-- **Software - Metal XDR/HDR brightness upscaling** - activated when native XDR or (the default) software upscaling methods are unavailable. Works on **Apple Silicon and Intel with any HDR or XDR display**. Might cause overblown HDR content (depending on the GPU used and desktop composition details). Requires HDR to be enabled (on third party displays) and `Color table adjustments` option to be _disabled_ under the display's settings to work.
-
 ## How to use XDR/HDR upscaling?
 
 You can simply adjust the display brightness as usual - when the feature is properly configured, the brightness range should extend to the upscaled maximum brightness when brightness upscaling is enabled.
@@ -40,6 +32,14 @@ The brightness can be adjusted using the following methods:
 - Custom keyboard shortcuts
 
 Important: to use the native Apple Keyboard brightness screens, you need to set up Accessibility permissions to the app under System Settings (this is not required when solely native XDR upscaling is configured and used).
+
+## What upscaling methods are available?
+
+The app supports the following hardware and software assisted upscaling methods (in the order of superiority):
+
+- **Hardware - native XDR brightness upscaling** - works with **built-in Apple XDR displays only** (built-in), the external Pro XDR Display and third party HDR displays are not supported. Unlocks the entire brightness range with no strings attached - no clipped or overblown HDR videos, full native sliders compatibility, no extra CPU/GPU usage. Works on **Apple Silicon**. To activate the feature, select `BetterDisplay XDR` under the `XDR Preset` menu under the display's app menu block. Set up auto-activation for a particular display under `Settings` > `Displays`.
+- **Software - color table XDR/HDR brightness upscaling** - This method manipulates the display's color table (gamma table and EOTF - this affects how color component intensity levels are converted to optical information) in a way that normal desktop SDR content luminance values are extended beyond the SDR range, reaching into the HDR luminance range. Due to technical constraints this method causes clipped HDR content - HDR videos extending beyond SDR brightness levels will be capped at max SDR brightness. Works only on **Apple Silicon Macs with any XDR or HDR display**. Requires HDR to be enabled (on third party displays) and `Color table adjustments` option to be _enabled_ under the display's settings.
+- **Software - Metal XDR/HDR brightness upscaling** - activated when native XDR or (the default) software upscaling methods are unavailable. Works on **Apple Silicon and Intel with any HDR or XDR display**. Might cause overblown HDR content (depending on the GPU used and desktop composition details). Requires HDR to be enabled (on third party displays) and `Color table adjustments` option to be _disabled_ under the display's settings to work.
 
 ## How to enable software XDR/HDR upscaling?
 
