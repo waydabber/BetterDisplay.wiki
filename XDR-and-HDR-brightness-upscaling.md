@@ -26,7 +26,12 @@ The app supports the following hardware and software assisted upscaling methods 
 
 ## How to use XDR/HDR upscaling?
 
-You can simply adjust the display brightness as usual - when the feature is properly configured, the brightness range should extend to the upscaled maximum brightness.
+You can simply adjust the display brightness as usual - when the feature is properly configured, the brightness range should extend to the upscaled maximum brightness when brightness upscaling is enabled.
+
+> [!WARNING]
+> **Starting from app version v3.3.0 brightness upscaling is no longer enabled by default. You need to enable it in the app menu by toggling the "Software Upscaling" (or for built-in XDR displays the "Software Upscaling (Native)") menu item!**
+>
+> <img width="352" alt="Screenshot 2025-01-08 at 13 41 19" src="https://github.com/user-attachments/assets/b39494cc-0a5c-451b-a7a0-f2e6561f4d03" />
 
 The brightness can be adjusted using the following methods:
 
