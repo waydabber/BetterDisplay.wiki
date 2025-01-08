@@ -12,7 +12,7 @@ The (seemingly distant) goal of this Wiki is to serve as a User's Guide (once it
 
 ### Brightness and image control
 
-- [XDR and HDR brightness upscaling](https://github.com/waydabber/BetterDisplay/wiki/XDR-and-HDR-brightness-upscaling)
+- [XDR and HDR brightness upscaling (extra brightness)](https://github.com/waydabber/BetterDisplay/wiki/XDR-and-HDR-brightness-upscaling)
 - [Enable Night Shift for televisions](https://github.com/waydabber/BetterDisplay/wiki/Enable-Night-Shift-for-televisions)
 - [Eye care: prevent PWM and/or temporal dithering](https://github.com/waydabber/BetterDisplay/wiki/Eye-care:-prevent-PWM-and-or-temporal-dithering)
 
