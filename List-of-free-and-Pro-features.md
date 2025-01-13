@@ -63,6 +63,7 @@ Please note that this comparison is only meant to give you a big picture, does n
 | Color profile selector | :free: | | | :moneybag: | | |
 | SDR/HDR color profile auto-switch | :moneybag: | | |
 | Command Line Integration | :free: | | :free: |
+| Prevent sleep while connected for display | :moneybag: | | |
 | macOS Shortcuts app (App Intents) | :free: | | |
 | HTTP, custom URL scheme | :free: | | |
 | [MediaMate](https://wouter01.github.io/MediaMate/) integration | :moneybag: | | |
