@@ -553,3 +553,7 @@ Enable PIP mouse cursor auto-warp - https://github.com/waydabber/BetterDisplay/i
 `defaults write pro.betterdisplay.BetterDisplayDEV screenStreamAutoWarp YES`
 
 Enable screen stream mouse cursor auto-warp - https://github.com/waydabber/BetterDisplay/issues/3569
+
+`defaults write pro.betterdisplay.BetterDisplay screenStreamMouseHalo NO`
+
+Disable the mouse halo (dashed circle) on screen stream targets - https://github.com/waydabber/BetterDisplay/issues/3912
