@@ -27,7 +27,13 @@ The following features are available:
 
 ### List existing activations
 
-When the app is already activated, the license key can be omitted (the output will be a JSON structure, containing the activation date, activation ID and the primary network adapter MAC address of the Mac associated with the license):
+When the app is already activated, the license key can be omitted (the output will be a JSON structure, containing the activation date, activation ID and the primary network adapter MAC address of the Mac associated with the license). Requires app version v3.3.1 or newer.
+
+`/Applications/BetterDisplay.app/Contents/MacOS/BetterDisplay manageLicense -activationsJSON`
+
+`/Applications/BetterDisplay.app/Contents/MacOS/BetterDisplay manageLicense -activationsJSON -key=<license key>`
+
+Prior to app version v3.3.1 you can use this command to get the info in a legacy structure (retained for compatibility after v3.3.1):
 
 `/Applications/BetterDisplay.app/Contents/MacOS/BetterDisplay manageLicense -activations`
 
