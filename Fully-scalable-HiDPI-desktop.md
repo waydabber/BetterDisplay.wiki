@@ -69,7 +69,7 @@ https://github.com/waydabber/BetterDisplay/assets/37590873/a55ad33c-0638-4858-a7
 
 ## Display configuration/custom resolutions bug with macOS Sonoma + fix
 
-Sadly macOS Sonoma has a serious bug that's not been fixed so far by Apple. Upon connecting a display or wake sometimes the custom display configuration is not loaded by the system.
+Sadly macOS Sonoma has a bug (fixed in macOS Sequoia) - upon connecting a display or wake sometimes the custom display configuration is not loaded by the system.
 
 - A partial fix was introduced in BetterDisplay v2.1.x - if you are on macOS Sonoma, please make sure you update to the latest BetterDisplay version.
 
