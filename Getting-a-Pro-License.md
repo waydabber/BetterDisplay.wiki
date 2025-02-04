@@ -84,8 +84,10 @@ When you transfer to a computer, it is best to deactivate the license on the old
 <img width="600" alt="Screenshot 2023-08-20 at 16 05 10" src="https://github.com/waydabber/BetterDisplay/assets/37590873/1c71cd48-27d9-4622-8cac-9b981192da4a">
 </div>
 
+If the license was not deactivated before using Migration Assistant to transfer user settings, the Paddle license file is carried over from the old Mac to the new one. However, since the hardware identifiers changed, the license will not work on the new Mac. On the current app versions you'll see a notification about it and you can simply activate your new mac using your license key. If needed, the app will automatically invalidate the old activation even if the previous Mac is no longer available or was wiped.
+
 > [!NOTE]
-> **If the license was not deactivated before using Migration Assistant** to transfer user settings, the Paddle license file is carried over from the old Mac to the new one. However, since the hardware identifiers changed, the license will not work. In this scenario simply **open the activation dialog**, disregard the fact that the license key is pre-filled and the app is seemingly activated (while Pro features are unavailable) - **hit the `Deactivate` button** and then enter the activation details again.
+> For older app versions, after using Migration Assistant without deactivating the original license first, you might need to open the activation dialog, disregard the fact that the license key is pre-filled and the app is seemingly activated (while Pro features are unavailable), then hit the `Deactivate` button and then enter the activation details again. If the app cannot be activated due to lack of activation slots and your old computer is no longer available to deactivate the license on it, you can use the app's command line features to invalidate an old activation remotely (see below).
 
 ## License management via command line
 
@@ -95,7 +97,7 @@ Activating and deactivating licenses via command line comes handy in a corporate
 
 ## Activation Troubleshooting
 
-### Activation error after a Migration Assistant transfer
+### Activation error after a Migration Assistant transfer (older app versions affected)
 
 If the license was not deactivated before using Migration Assistant to transfer user settings, the Paddle license file is carried over from the old Mac to the new one. However, since the hardware identifiers changed, the license will not work. In this scenario simply open the activation dialog, disregard the fact that the license key is pre-filled and the app is seemingly activated (while Pro features are unavailable) - hit the Deactivate button and then enter the activation details again.
 
@@ -107,6 +109,6 @@ The best course of action is to troubleshoot network connectivity issues or allo
 
 ### Reaching activation limit
 
-An other issue might be reaching the activation limit associated with the license key which prevents further activations - use the app's  [license management CLI features](https://github.com/waydabber/BetterDisplay/wiki/Integration-features,-CLI#license-management-via-command-line) to check the number of activations and deactivate unused activations if needed.
+An issue might be reaching the activation limit associated with the license key. This might prevent further activations. **Current app versions will automatically deal with this by invalidating the oldest activation** - this makes license management and moving to a new computer easy.
 
-
+For older app versions, use the app's  [license management CLI features](https://github.com/waydabber/BetterDisplay/wiki/Integration-features,-CLI#license-management-via-command-line) to check the number of activations and deactivate unused activations if needed.
