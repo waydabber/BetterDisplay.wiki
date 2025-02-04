@@ -60,7 +60,6 @@ Upon successful activation the app gives a clear feedback and unlocks all Pro fu
 </div>
 
 Please note that even if you don't buy the app, you can still use many of the features for free (if you are a non-business user).
-_Note: a web-based checkout option will be available soon._
 
 ## License Terms, Refunds
 
