@@ -360,6 +360,7 @@ Configuring PIP and streaming:
 
 - https://github.com/waydabber/BetterDisplay/issues/2668#issuecomment-1961223199
 - https://github.com/waydabber/BetterDisplay/issues/2667#issuecomment-1962436317
+- https://github.com/waydabber/BetterDisplay/issues/4055#issuecomment-2662942505
 
 EDID operations:
 
