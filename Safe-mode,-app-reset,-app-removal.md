@@ -67,7 +67,7 @@ sudo nvram -c
 
 7. Navigate to your user's  `~/Library/Application Support` folder and remove the folder `BetterDisplay` (or for older versions `BetterDummy`) - this will delete all licensing data (if you simply want to reset the app or purchased Pro and want to reinstall the app in the future, skip this step). Make sure you have the license key stored somewhere safe as after this step you'll need to enter this again and activate the app.
 
-`sudo rm -rf ~/Library/Application\ Support/BetterDisplay`
+`rm -rf ~/Library/Application\ Support/BetterDisplay`
 
 8. On Apple Silicon macs empty the NVRAM (disregard any error messages):
 
