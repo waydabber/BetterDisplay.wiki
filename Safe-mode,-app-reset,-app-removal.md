@@ -78,7 +78,7 @@ sudo nvram -c
 
 If any of the folders or files mentioned in one of the steps don't exist on your system, you can skip that step and move on to the next.
 
-Here is a script to quickly do all step in one go:
+Here is a script to quickly do all steps in one go (just copy it to Terminal and enter admin password when prompted):
 
 ```
 killall BetterDisplay
