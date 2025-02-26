@@ -77,3 +77,18 @@ sudo nvram -c
 10. Restart your Mac
 
 If any of the folders or files mentioned in one of the steps don't exist on your system, you can skip that step and move on to the next.
+
+Here is a script to quickly do all step in one go:
+
+```
+killall BetterDisplay
+defaults delete pro.betterdisplay.BetterDisplay
+sudo rm /Library/Preferences/com.apple.windowserver.displays.plist
+rm ~/Library/Preferences/ByHost/com.apple.windowserver*.plist
+sudo rm /Library/ColorSync/Profiles/Displays/*
+sudo rm -rf /Library/Displays/Contents/Resources/Overrides/*
+rm -rf ~/Library/Application\ Support/BetterDisplay
+sudo nvram -c
+rm -rf /Applications/BetterDisplay.app
+osascript -e 'tell app "System Events" to restart'
+```
