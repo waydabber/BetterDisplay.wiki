@@ -1,7 +1,7 @@
 BetterDisplay provides various app integration options.
 
 > [!NOTE] 
-> The article reflects app version v3.2.2
+> The article reflects app version v3.4.1
 
 > [!WARNING] 
 > Some of the features described in this entry require a [[Pro license|Getting a Pro License]].
@@ -15,6 +15,7 @@ Various integration features must be activated under Settings > Application > In
 </div>
 
 <!-- *** ------------------------- START OF GENERATED BETTERDISPLAY CLI HELP TEXT -->
+
 
 
 
@@ -199,8 +200,8 @@ Parameters affect how an operation is carried out. Some parameters can be mixed 
 - `inverted` - Invert colors (using color table adjustments). Bool value (`on` or `off`) must be specified. Device (display) specific feature.
 - `suspendImageAdjustments` - Suspend various software image adjustments (except for brightness) for the display. Bool value (`on` or `off`) must be specified. Device (display) specific feature.
 - `mirror` - Mirror display. One or more target display must be specified. Bool value (`on` or `off`) must be specified. Device (display) specific feature.
-- `stream` - Enable/disable streaming for a display. Must also be specified (without value) if a stream specific setting is changed. Bool value (`on` or `off`) must be specified. Device (display) specific feature. Pro feature.
-- `pip` - Enable/disable picture in picture for a display. Must also be specified (without value) if a stream specific setting is changed. Bool value (`on` or `off`) must be specified. Device (display) specific feature. Pro feature.
+- `stream` - Enable/disable streaming for a display or alter stream settings by providing additional parameters. Use `specifier` to specify the appropriate stream (or omit for the default stream `1`). Bool value (`on` or `off`) must be specified. Device (display) specific feature. Pro feature.
+- `pip` - Enable/disable picture in picture for a specified display or alter PIP settings by providing additional parameters. Use `specifier` to specify the appropriate PIP window (or omit for the default window `1`). Must also be specified (without value) if a stream specific setting is changed. Bool value (`on` or `off`) must be specified. Device (display) specific feature. Pro feature.
 - `protectResolution` - Enable/disable resolution protection. Setting it to `on` protects current setting. Bool value (`on` or `off`) must be specified. Device (display) specific feature. Pro feature.
 - `protectRefreshRate` - Enable/disable refresh rate protection. Setting it to `on` protects current setting. Bool value (`on` or `off`) must be specified. Device (display) specific feature. Pro feature.
 - `protectHDR` - Enable/disable HDR state protection. Setting it to `on` protects current setting. Bool value (`on` or `off`) must be specified. Device (display) specific feature. Pro feature.
@@ -257,6 +258,8 @@ Parameters affect how an operation is carried out. Some parameters can be mixed 
 
 ### Parameters specific for various features
 
+- `addConfiguration` - Add an additional configuration. Configuration ID needs to be specified, otherwise the first available slot will be used as ID. Used by the following: `stream`, `pip`. Command, no value must be specified. Pro feature.
+- `removeConfiguration` - Remove a configuration. Configuration ID needs to be specified. Used by the following: `stream`, `pip`. Command, no value must be specified. Pro feature.
 - `freeAspect` - Free aspect ratio. Used by the following: `stream`, `pip`. Bool value (`on` or `off`) must be specified. Pro feature.
 - `integerScaling` - Integer scaling. Used by the following: `stream`, `pip`. Bool value (`on` or `off`) must be specified. Pro feature.
 - `directPixelMapping` - Direct (1:1) pixel mapping. Used by the following: `stream`. Bool value (`on` or `off`) must be specified. Pro feature.
@@ -290,10 +293,12 @@ Parameters affect how an operation is carried out. Some parameters can be mixed 
 - `targetTagID` - Identify a target device via the display's tagID which is a BetterDisplay provided unique numeric ID specific to this app installation. Used by the following: `moveTo`, `mirror`, `stream`, `pip`.
 - `targetUUID` - Identify a target device via the display's UUID assigned by this macOS installation. Used by the following: `moveTo`, `mirror`, `stream`, `pip`.
 - `targetDisplayID` - Identify a target device using the displayID issued by macOS. This ID might change from time-to-time. Used by the following: `moveTo`, `mirror`, `stream`, `pip`.
-- `targetName` - Identify a target device using its displayed name in BetterDisplay. Used by the following: `moveTo`, `mirror`, `stream`, `pip`.
+- `targetName` (or `targetN`) - Identify a target device using its displayed name in BetterDisplay. Used by the following: `moveTo`, `mirror`, `stream`, `pip`.
 - `targetNameLike` - Identify a target  using a part of its displayed name in BetterDisplay (case insensitive). Used by the following: `moveTo`, `mirror`, `stream`, `pip`.
 - `targetOriginalName` - Identify a target device using its name in BetterDisplay. Used by the following: `moveTo`, `mirror`, `stream`, `pip`.
 - `targetOriginalNameLike` - Identify a target device using a part of its name in BetterDisplay (case insensitive). Used by the following: `moveTo`, `mirror`, `stream`, `pip`.
+
+
 
 
 
