@@ -334,6 +334,10 @@ Get the current value and max values for brightness:
 
 ## CLI examples
 
+Interacting with custom controls (`set`, `get`, `feed`, `toggle`, `perform`):
+
+- https://github.com/waydabber/BetterDisplay/issues/4136#issuecomment-2727561119
+
 Here are some discussions and comments that contain examples on how to use various CLI commands:
 
 - https://github.com/waydabber/BetterDisplay/issues/2420#issuecomment-1905697289
