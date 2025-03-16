@@ -1,7 +1,7 @@
 BetterDisplay provides various app integration options.
 
 > [!NOTE] 
-> The article reflects app version v3.4.1
+> The article reflects app version v3.4.2
 
 > [!WARNING] 
 > Some of the features described in this entry require a [[Pro license|Getting a Pro License]].
@@ -15,7 +15,6 @@ Various integration features must be activated under Settings > Application > In
 </div>
 
 <!-- *** ------------------------- START OF GENERATED BETTERDISPLAY CLI HELP TEXT -->
-
 
 
 
@@ -88,6 +87,7 @@ Operations define how a command will be interpreted. Some operations can be comb
 - `set` - Sets a value. Can be used for features that excpect a value to set.
 - `get` - Gets a value. Useful for features that can report some kind of value (and optionally minimum and maximum values for features where a range makes sense).
 - `toggle` - Toggle a bool value. Can be used for on/off (togglable) features.
+- `feed` - Updates the value of a custom control without performing a set operation. Can be used to feed/synchronize data to the custom control from an external source.
 - `create` - Create a device. You need to specify `deviceType=VirtualScreen`. You can add other `set` operation parameters to configure the virtual screen or alter its identifiers from default. If an identifier is not provided, the app will provide a default or (if it makes sense) random value.
 - `discard` - Discard a device. Use various device identifiers using identification parameters to narrow the devices you want to discard. Warning: without identifiers, the app will discard all discardable devices without question and any ability to undo - be careful with this!
 - `help` - Provides help about general usage or a specified operation, feature or parameter.
@@ -154,7 +154,8 @@ Parameters affect how an operation is carried out. Some parameters can be mixed 
 - `contrast` - Software contrast. Works on displays with color table manipulation support. A contiguous range of values are accepted. Device (display) specific feature.
 - `underscan` - Underscan. Works on displays with backling framebuffers that have underscan control support. A contiguous range of values are accepted. Device (display) specific feature.
 - `ddc` - Sends a direct DDC command to the display. Requires a natively connected display with DDC enabled. Specify `set` and `get` for DDC write and read. Use the `vcp` parameter to specify the DDC control code. Use `value` to provide value for a `set` operation. Specific values must be provided. Device (display) specific feature.
-- `ddcAlt` - Sends a direct DDC command to the display using an alternate addressing (mostly used by some LG displays to control input source). Requires a natively connected display with DDC enabled. Use the `vcp` parameter to specify the DDC control code. Use `value` to provide value for a `set` operation. Specific values must be provided. Device (display) specific feature.
+- `ddcAlt` - Sends a direct DDC command to the display using an alternate addressing (mostly used by some LG displays to control input source). Requires a natively connected display with DDC enabled. Use the `vcp` parameter to specify the DDC control code. Use `value` to provide value for a `set` or `feed` operation. Specific values must be provided. Device (display) specific feature.
+- `control` - Invokes a custom (or predefined) control by its CLI designation. Use the `specifier` parameter to specify the (custom) control name. Use `value` to provide value (if relevant) for a `set` operation. A contiguous range of values are accepted. Bool value (`on` or `off`) is accepted. No value must be specified. Device (display) specific feature.
 - `virtualScreenName` - Defines the name of the virtual screen Virtual screen management feature.
 - `virtualScreenSerial` - Defines the serial number of the virtual screen Virtual screen management feature.
 - `virtualScreenVendorNumber` - Defines the vendor number of the virtual screen Virtual screen management feature.
@@ -168,9 +169,9 @@ Parameters affect how an operation is carried out. Some parameters can be mixed 
 - `multiplierMinHeight` - Multiplier limit - height minimum. Virtual screen management feature. A contiguous range of values are accepted.
 - `multiplierMaxWidth` - Multiplier limit - width maximum. Virtual screen management feature. A contiguous range of values are accepted.
 - `multiplierMaxHeight` - Multiplier limit - height maximum. Virtual screen management feature. A contiguous range of values are accepted.
-- `flipped` - Virtual screen flipping. Virtual screen management feature. Bool value (`on` or `off`) must be specified.
-- `virtualScreenHiDPI` - Enable HiDPI resolutions in the resolution list of a virtual screen. Virtual screen management feature. Bool value (`on` or `off`) must be specified.
-- `useResolutionList` - Use custom resolution list instead of generated resolutions based on the aspect ratio and multiplier. Virtual screen management feature. Bool value (`on` or `off`) must be specified.
+- `flipped` - Virtual screen flipping. Virtual screen management feature. Bool value (`on` or `off`) is accepted.
+- `virtualScreenHiDPI` - Enable HiDPI resolutions in the resolution list of a virtual screen. Virtual screen management feature. Bool value (`on` or `off`) is accepted.
+- `useResolutionList` - Use custom resolution list instead of generated resolutions based on the aspect ratio and multiplier. Virtual screen management feature. Bool value (`on` or `off`) is accepted.
 - `resolutionList` - Resolution list in `WIDTHxHEIGHT,[WIDTHxHEIGHT[,…]]` format. Virtual screen management feature.
 - `rotation` - Display rotation. Valid values are `0`, `90`, `180`, `270`. Works on display framebuffers with rotation support. Pro feature. Specific values must be provided. Device (display) specific feature.
 - `favoriteMode` - Set display mode to the one recorded in the specified favorite slot. Valid values are `1` to `5`. Pro feature. Specific values must be provided. Device (display) specific feature.
@@ -183,50 +184,50 @@ Parameters affect how an operation is carried out. Some parameters can be mixed 
 - `refreshRate` - Refresh rate (in Hz). Can be used in conjunction with traditional display mode selectors, like `resolution`, `hiDPI` as well. Specific values must be provided. Device (display) specific feature.
 - `colorDepth` - Color depth (typically: 8 or 10 bits per channel). Setting this value works on Intel Macs only. Specific values must be provided. Device (display) specific feature.
 - `placement` - Display placement in the global coordinate space of the display layout (in `XxY` format). Uses logical pixels. Specific values must be provided. Device (display) specific feature.
-- `moveTo` - Move display next to an other display in the display layout using direction specifiers. A target display (relative to which the display is moved) must be specified. Specific values must be provided. Command, no value must be specified. Device (display) specific feature. Pro feature. Available values: `topLeftCorner`, `topLeft`, `top`, `topRight`, `topRightCorner`, `leftTop`, `left`, `leftBottom`, `rightTop`, `right`, `rightBottom`, `bottomLeftCorner`, `bottomLeft`, `bottom`, `bottomRight`, `bottomRightCorner`.
-- `framebufferBoolProperty` - Set a boolean framebuffer property. Use `specifier` to specify the framebuffer property name. Bool value (`on` or `off`) must be specified. Device (display) specific feature.
+- `moveTo` - Move display next to an other display in the display layout using direction specifiers. A target display (relative to which the display is moved) must be specified. Specific values must be provided. No value must be specified. Device (display) specific feature. Pro feature. Available values: `topLeftCorner`, `topLeft`, `top`, `topRight`, `topRightCorner`, `leftTop`, `left`, `leftBottom`, `rightTop`, `right`, `rightBottom`, `bottomLeftCorner`, `bottomLeft`, `bottom`, `bottomRight`, `bottomRightCorner`.
+- `framebufferBoolProperty` - Set a boolean framebuffer property. Use `specifier` to specify the framebuffer property name. Bool value (`on` or `off`) is accepted. Device (display) specific feature.
 - `framebufferNumericProperty` - Set a numeric framebuffer property. Use `specifier` to specify the framebuffer property name. Specific values must be provided. Device (display) specific feature.
-- `mute` - Display mute. Works on devices with volume control (DDC volume and optionally DDC mute). Bool value (`on` or `off`) must be specified. Device (display) specific feature.
-- `hardwareBacklight` - Turns Hardware backlight on or off. Works on displays with backlight technology and proper DDC support. Bool value (`on` or `off`) must be specified. Device (display) specific feature.
-- `hiDPI` - Turns HiDPI rendering on or off. Works with resolutions that have both LoDPI and HiDPI alternatives. Bool value (`on` or `off`) must be specified. Device (display) specific feature.
-- `hdr` - Turns HDR mode on or off. Requires third party HDR capable display. Pro feature. Bool value (`on` or `off`) must be specified. Device (display) specific feature.
-- `brightnessUpscaling` - Turns software brightness upscaling on or off. Requires XDR or HDR display. Pro feature. Bool value (`on` or `off`) must be specified. Device (display) specific feature.
-- `nativeBrightnessUpscaling` - Turns native brightness upscaling on or off. Requires a built-in XDR display. Pro feature. Bool value (`on` or `off`) must be specified. Device (display) specific feature.
-- `connected` - Connects or disconnects a display or virtual screen. For displays, connection management capable connection is required. Pro feature. Bool value (`on` or `off`) must be specified. Device (display) specific feature.
-- `autoBrightness` - Turns auto brightness on or off. Requires an Apple display. Bool value (`on` or `off`) must be specified. Device (display) specific feature.
-- `notch` - Turns the Apple Liquid Retina Display "ears" and "notch" area on or off. Requires a compatible display and works with certain resolutions only that have notched and notchless alternatives. Pro feature. Bool value (`on` or `off`) must be specified. Device (display) specific feature.
-- `main` - Sets a display as a main display (unsetting is only possible by designating an other display as main) or get its main status. Bool value (`on` or `off`) must be specified. Device (display) specific feature.
-- `gpuDithering` - GPU dithering. Bool value (`on` or `off`) must be specified. Device (display) specific feature.
-- `inverted` - Invert colors (using color table adjustments). Bool value (`on` or `off`) must be specified. Device (display) specific feature.
-- `suspendImageAdjustments` - Suspend various software image adjustments (except for brightness) for the display. Bool value (`on` or `off`) must be specified. Device (display) specific feature.
-- `mirror` - Mirror display. One or more target display must be specified. Bool value (`on` or `off`) must be specified. Device (display) specific feature.
-- `stream` - Enable/disable streaming for a display or alter stream settings by providing additional parameters. Use `specifier` to specify the appropriate stream (or omit for the default stream `1`). Bool value (`on` or `off`) must be specified. Device (display) specific feature. Pro feature.
-- `pip` - Enable/disable picture in picture for a specified display or alter PIP settings by providing additional parameters. Use `specifier` to specify the appropriate PIP window (or omit for the default window `1`). Must also be specified (without value) if a stream specific setting is changed. Bool value (`on` or `off`) must be specified. Device (display) specific feature. Pro feature.
-- `protectResolution` - Enable/disable resolution protection. Setting it to `on` protects current setting. Bool value (`on` or `off`) must be specified. Device (display) specific feature. Pro feature.
-- `protectRefreshRate` - Enable/disable refresh rate protection. Setting it to `on` protects current setting. Bool value (`on` or `off`) must be specified. Device (display) specific feature. Pro feature.
-- `protectHDR` - Enable/disable HDR state protection. Setting it to `on` protects current setting. Bool value (`on` or `off`) must be specified. Device (display) specific feature. Pro feature.
-- `protectRotation` - Enable/disable rotation protection. Setting it to `on` protects current setting. Bool value (`on` or `off`) must be specified. Device (display) specific feature. Pro feature.
-- `protectAsMain` - Enable/disable main status protection. Setting it to `on` works only if the display is main display. Bool value (`on` or `off`) must be specified. Device (display) specific feature. Pro feature.
-- `protectSDRProfile` - Enable/disable SDR profile protection. Setting it to `on` protects current setting and works only if the display is in SDR mode. Bool value (`on` or `off`) must be specified. Device (display) specific feature. Pro feature.
-- `protectHDRProfile` - Enable/disable HDR profile protection. Setting it to `on` protects current setting and works only if the display is in HDR mode. Bool value (`on` or `off`) must be specified. Device (display) specific feature. Pro feature.
-- `protectSDRColorMode` - Enable/disable SDR color mode protection. Setting it to `on` protects current setting and works only if the display is in SDR mode. Requires Apple Silicon. Bool value (`on` or `off`) must be specified. Device (display) specific feature. Pro feature.
-- `protectHDRColorMode` - Enable/disable HDR color mode protection. Setting it to `on` protects current setting and works only if the display is in HDR mode. Requires Apple Silicon. Bool value (`on` or `off`) must be specified. Device (display) specific feature. Pro feature.
-- `protectAll` - Enable/disable all protection. Setting it to `on` turns on all protections that can be activated for a display. Bool value (`on` or `off`) must be specified. Device (display) specific feature. Pro feature.
-- `hardwarePowerOff` - Turns a display off. Requires a DDC compatible external display that supports this feature. Command, no value must be specified. Device (display) specific feature.
-- `hardwareFactoryReset` - Reset factory settings for a display. Requires a DDC compatible external display that supports this feature. Command, no value must be specified. Device (display) specific feature.
-- `resetColorAdjustments` - Reset software color adjustments. Requires a display with color table manipulation support. Command, no value must be specified. Device (display) specific feature.
-- `reinitialize` - Reinitialize display connection and reload custom configuration. Works with natively connected displays with EDID. Command, no value must be specified. Device (display) specific feature.
-- `resetVMM7100` - Reset VMM7100 HDMI adapter if present. Command, no value must be specified. Not a device (display) specific feature.
-- `colorProfileReset` - Reset color profile to factory setting for a display. Command, no value must be specified. Device (display) specific feature.
-- `xdrPresetReset` - Reset XDR preset to factory setting for a display. Command, no value must be specified. Device (display) specific feature.
-- `standardFramebuffer` - Set framebuffer color mapping to normal. Command, no value must be specified. Device (display) specific feature.
-- `invertedFramebuffer` - Set framebuffer color mapping to inverted. Command, no value must be specified. Device (display) specific feature.
-- `grayscaleFramebuffer` - Set framebuffer color mapping to grayscale. Command, no value must be specified. Device (display) specific feature.
-- `invertedGrayscaleFramebuffer` - Set framebuffer color mapping to inverted grayscale. Command, no value must be specified. Device (display) specific feature.
+- `mute` - Display mute. Works on devices with volume control (DDC volume and optionally DDC mute). Bool value (`on` or `off`) is accepted. Device (display) specific feature.
+- `hardwareBacklight` - Turns Hardware backlight on or off. Works on displays with backlight technology and proper DDC support. Bool value (`on` or `off`) is accepted. Device (display) specific feature.
+- `hiDPI` - Turns HiDPI rendering on or off. Works with resolutions that have both LoDPI and HiDPI alternatives. Bool value (`on` or `off`) is accepted. Device (display) specific feature.
+- `hdr` - Turns HDR mode on or off. Requires third party HDR capable display. Pro feature. Bool value (`on` or `off`) is accepted. Device (display) specific feature.
+- `brightnessUpscaling` - Turns software brightness upscaling on or off. Requires XDR or HDR display. Pro feature. Bool value (`on` or `off`) is accepted. Device (display) specific feature.
+- `nativeBrightnessUpscaling` - Turns native brightness upscaling on or off. Requires a built-in XDR display. Pro feature. Bool value (`on` or `off`) is accepted. Device (display) specific feature.
+- `connected` - Connects or disconnects a display or virtual screen. For displays, connection management capable connection is required. Pro feature. Bool value (`on` or `off`) is accepted. Device (display) specific feature.
+- `autoBrightness` - Turns auto brightness on or off. Requires an Apple display. Bool value (`on` or `off`) is accepted. Device (display) specific feature.
+- `notch` - Turns the Apple Liquid Retina Display "ears" and "notch" area on or off. Requires a compatible display and works with certain resolutions only that have notched and notchless alternatives. Pro feature. Bool value (`on` or `off`) is accepted. Device (display) specific feature.
+- `main` - Sets a display as a main display (unsetting is only possible by designating an other display as main) or get its main status. Bool value (`on` or `off`) is accepted. Device (display) specific feature.
+- `gpuDithering` - GPU dithering. Bool value (`on` or `off`) is accepted. Device (display) specific feature.
+- `inverted` - Invert colors (using color table adjustments). Bool value (`on` or `off`) is accepted. Device (display) specific feature.
+- `suspendImageAdjustments` - Suspend various software image adjustments (except for brightness) for the display. Bool value (`on` or `off`) is accepted. Device (display) specific feature.
+- `mirror` - Mirror display. One or more target display must be specified. Bool value (`on` or `off`) is accepted. Device (display) specific feature.
+- `stream` - Enable/disable streaming for a display or alter stream settings by providing additional parameters. Use `specifier` to specify the appropriate stream (or omit for the default stream `1`). Bool value (`on` or `off`) is accepted. Device (display) specific feature. Pro feature.
+- `pip` - Enable/disable picture in picture for a specified display or alter PIP settings by providing additional parameters. Use `specifier` to specify the appropriate PIP window (or omit for the default window `1`). Must also be specified (without value) if a stream specific setting is changed. Bool value (`on` or `off`) is accepted. Device (display) specific feature. Pro feature.
+- `protectResolution` - Enable/disable resolution protection. Setting it to `on` protects current setting. Bool value (`on` or `off`) is accepted. Device (display) specific feature. Pro feature.
+- `protectRefreshRate` - Enable/disable refresh rate protection. Setting it to `on` protects current setting. Bool value (`on` or `off`) is accepted. Device (display) specific feature. Pro feature.
+- `protectHDR` - Enable/disable HDR state protection. Setting it to `on` protects current setting. Bool value (`on` or `off`) is accepted. Device (display) specific feature. Pro feature.
+- `protectRotation` - Enable/disable rotation protection. Setting it to `on` protects current setting. Bool value (`on` or `off`) is accepted. Device (display) specific feature. Pro feature.
+- `protectAsMain` - Enable/disable main status protection. Setting it to `on` works only if the display is main display. Bool value (`on` or `off`) is accepted. Device (display) specific feature. Pro feature.
+- `protectSDRProfile` - Enable/disable SDR profile protection. Setting it to `on` protects current setting and works only if the display is in SDR mode. Bool value (`on` or `off`) is accepted. Device (display) specific feature. Pro feature.
+- `protectHDRProfile` - Enable/disable HDR profile protection. Setting it to `on` protects current setting and works only if the display is in HDR mode. Bool value (`on` or `off`) is accepted. Device (display) specific feature. Pro feature.
+- `protectSDRColorMode` - Enable/disable SDR color mode protection. Setting it to `on` protects current setting and works only if the display is in SDR mode. Requires Apple Silicon. Bool value (`on` or `off`) is accepted. Device (display) specific feature. Pro feature.
+- `protectHDRColorMode` - Enable/disable HDR color mode protection. Setting it to `on` protects current setting and works only if the display is in HDR mode. Requires Apple Silicon. Bool value (`on` or `off`) is accepted. Device (display) specific feature. Pro feature.
+- `protectAll` - Enable/disable all protection. Setting it to `on` turns on all protections that can be activated for a display. Bool value (`on` or `off`) is accepted. Device (display) specific feature. Pro feature.
+- `hardwarePowerOff` - Turns a display off. Requires a DDC compatible external display that supports this feature. No value must be specified. Device (display) specific feature.
+- `hardwareFactoryReset` - Reset factory settings for a display. Requires a DDC compatible external display that supports this feature. No value must be specified. Device (display) specific feature.
+- `resetColorAdjustments` - Reset software color adjustments. Requires a display with color table manipulation support. No value must be specified. Device (display) specific feature.
+- `reinitialize` - Reinitialize display connection and reload custom configuration. Works with natively connected displays with EDID. No value must be specified. Device (display) specific feature.
+- `resetVMM7100` - Reset VMM7100 HDMI adapter if present. No value must be specified. Not a device (display) specific feature.
+- `colorProfileReset` - Reset color profile to factory setting for a display. No value must be specified. Device (display) specific feature.
+- `xdrPresetReset` - Reset XDR preset to factory setting for a display. No value must be specified. Device (display) specific feature.
+- `standardFramebuffer` - Set framebuffer color mapping to normal. No value must be specified. Device (display) specific feature.
+- `invertedFramebuffer` - Set framebuffer color mapping to inverted. No value must be specified. Device (display) specific feature.
+- `grayscaleFramebuffer` - Set framebuffer color mapping to grayscale. No value must be specified. Device (display) specific feature.
+- `invertedGrayscaleFramebuffer` - Set framebuffer color mapping to inverted grayscale. No value must be specified. Device (display) specific feature.
 - `customEDID` - Custom EDID binary in Base64 format. Use `set` and `get` to set and retrieve the currently configured data. Works on Apple Silicon Macs only. Specific values must be provided. Device (display) specific feature.
-- `applyCustomEDID` - Apply custom EDID. use `customEDID` to set the EDID data to be applied. Works on Apple Silicon Macs only. Command, no value must be specified. Device (display) specific feature. Pro feature.
-- `applyFactoryEDID` - Restore the factory EDID. Works on Apple Silicon Macs only. Command, no value must be specified. Device (display) specific feature. Pro feature.
-- `autoApplyCustomEDID` - Configures custom EDID auto-apply. Bool value (`on` or `off`) must be specified. Device (display) specific feature. Pro feature.
+- `applyCustomEDID` - Apply custom EDID. use `customEDID` to set the EDID data to be applied. Works on Apple Silicon Macs only. No value must be specified. Device (display) specific feature. Pro feature.
+- `applyFactoryEDID` - Restore the factory EDID. Works on Apple Silicon Macs only. No value must be specified. Device (display) specific feature. Pro feature.
+- `autoApplyCustomEDID` - Configures custom EDID auto-apply. Bool value (`on` or `off`) is accepted. Device (display) specific feature. Pro feature.
 - `i2cEDID` - Reads the display's EDID using I2C. Device (display) specific feature.
 - `osEDID` - Shows the display EDID recorded by the OS. Might be malformed and have some identifiers removed on newer macOS versions. Device (display) specific feature.
 - `identifier` - Returns the specified identifier's value. Works with `tagID`, `UUID`, `displayID`, `originalName`, `name`, `productName`, `vendor`, `model`, `serial`, `alphanumericSerial`, `yearOfManufacture`, `weekOfManufacture`, `registryLocation`.  Use with the `get` operation. Information retrieval feature. Device (display) specific feature.
@@ -241,49 +242,49 @@ Parameters affect how an operation is carried out. Some parameters can be mixed 
 - `connectionModeList` - Lists available connection modes matching current mode (in terms of resolution, refresh rate, HDR state). Available on Apple Silicon Macs for natively connected displays. Use with the `get` operation. Information retrieval feature. Device (display) specific feature.
 - `refreshRateList` - Lists available refresh rate and VRR state options matching current display mode (in terms of resolution, HDR state), including unexposed (NTSC) timings on Apple Silicon. Use with the `get` operation. Information retrieval feature. Device (display) specific feature.
 - `nightShiftValue` - Specifies Night Shift value. Pro feature. A contiguous range of values are accepted. Not a device (display) specific feature.
-- `nightShift` - Turns Night Shift on or off. Pro feature. Bool value (`on` or `off`) must be specified. Not a device (display) specific feature.
-- `trueTone` - Turns True Tone on or off. Pro feature. Bool value (`on` or `off`) must be specified. Not a device (display) specific feature.
-- `darkMode` - Turns Dark Mode on or off. Pro feature. Bool value (`on` or `off`) must be specified. Not a device (display) specific feature.
-- `disableNightShiftInHDR` - Toggles the feature on or off that toggles Night Shift when an external display is put to HDR or SDR mode using the app. Pro feature. Bool value (`on` or `off`) must be specified. Not a device (display) specific feature.
-- `proAvailable` - Returns whether Pro features are available or not. Use with `get` operation. Bool value (`on` or `off`) must be specified. Not a device (display) specific feature.
-- `osdShowBasic` - Turns showing basic native OSD (brightness, volume) on/off (useful for third party OSD app integration). Bool value (`on` or `off`) must be specified. Not a device (display) specific feature.
-- `osdShowCustom` - Turns showing custom OSD on/off (useful for third party OSD app integration). Bool value (`on` or `off`) must be specified. Not a device (display) specific feature.
-- `osdIntegrationNotification` - Turns third party OSD integration app notifications on/off. Bool value (`on` or `off`) must be specified. Not a device (display) specific feature.
-- `reconfigure` - Redetect/reconfigure displays. Command, no value must be specified. Not a device (display) specific feature.
-- `disconnectAllButMain` - Disconnects all displays except the current main display. Pro feature. Command, no value must be specified. Not a device (display) specific feature.
-- `connectAllDisplays` - Connets all displays (even unlisted ones). Pro feature. Command, no value must be specified. Not a device (display) specific feature.
-- `restartApp` - Restart BetterDisplay. Command, no value must be specified. Not a device (display) specific feature.
+- `nightShift` - Turns Night Shift on or off. Pro feature. Bool value (`on` or `off`) is accepted. Not a device (display) specific feature.
+- `trueTone` - Turns True Tone on or off. Pro feature. Bool value (`on` or `off`) is accepted. Not a device (display) specific feature.
+- `darkMode` - Turns Dark Mode on or off. Pro feature. Bool value (`on` or `off`) is accepted. Not a device (display) specific feature.
+- `disableNightShiftInHDR` - Toggles the feature on or off that toggles Night Shift when an external display is put to HDR or SDR mode using the app. Pro feature. Bool value (`on` or `off`) is accepted. Not a device (display) specific feature.
+- `proAvailable` - Returns whether Pro features are available or not. Use with `get` operation. Bool value (`on` or `off`) is accepted. Not a device (display) specific feature.
+- `osdShowBasic` - Turns showing basic native OSD (brightness, volume) on/off (useful for third party OSD app integration). Bool value (`on` or `off`) is accepted. Not a device (display) specific feature.
+- `osdShowCustom` - Turns showing custom OSD on/off (useful for third party OSD app integration). Bool value (`on` or `off`) is accepted. Not a device (display) specific feature.
+- `osdIntegrationNotification` - Turns third party OSD integration app notifications on/off. Bool value (`on` or `off`) is accepted. Not a device (display) specific feature.
+- `reconfigure` - Redetect/reconfigure displays. No value must be specified. Not a device (display) specific feature.
+- `disconnectAllButMain` - Disconnects all displays except the current main display. Pro feature. No value must be specified. Not a device (display) specific feature.
+- `connectAllDisplays` - Connets all displays (even unlisted ones). Pro feature. No value must be specified. Not a device (display) specific feature.
+- `restartApp` - Restart BetterDisplay. No value must be specified. Not a device (display) specific feature.
 - `sidecarList` - List Sidecar display names and UUIDs. Information retrieval feature. Not a device (display) specific feature.
-- `sidecarConnected` - Connect a Sidecar display specify Sidecar display's name or UUID using `specifier` Bool value (`on` or `off`) must be specified. Not a device (display) specific feature.
+- `sidecarConnected` - Connect a Sidecar display specify Sidecar display's name or UUID using `specifier` Bool value (`on` or `off`) is accepted. Not a device (display) specific feature.
 
 ### Parameters specific for various features
 
-- `addConfiguration` - Add an additional configuration. Configuration ID needs to be specified, otherwise the first available slot will be used as ID. Used by the following: `stream`, `pip`. Command, no value must be specified. Pro feature.
-- `removeConfiguration` - Remove a configuration. Configuration ID needs to be specified. Used by the following: `stream`, `pip`. Command, no value must be specified. Pro feature.
-- `freeAspect` - Free aspect ratio. Used by the following: `stream`, `pip`. Bool value (`on` or `off`) must be specified. Pro feature.
-- `integerScaling` - Integer scaling. Used by the following: `stream`, `pip`. Bool value (`on` or `off`) must be specified. Pro feature.
-- `directPixelMapping` - Direct (1:1) pixel mapping. Used by the following: `stream`. Bool value (`on` or `off`) must be specified. Pro feature.
+- `addConfiguration` - Add an additional configuration. Configuration ID needs to be specified, otherwise the first available slot will be used as ID. Used by the following: `stream`, `pip`. No value must be specified. Pro feature.
+- `removeConfiguration` - Remove a configuration. Configuration ID needs to be specified. Used by the following: `stream`, `pip`. No value must be specified. Pro feature.
+- `freeAspect` - Free aspect ratio. Used by the following: `stream`, `pip`. Bool value (`on` or `off`) is accepted. Pro feature.
+- `integerScaling` - Integer scaling. Used by the following: `stream`, `pip`. Bool value (`on` or `off`) is accepted. Pro feature.
+- `directPixelMapping` - Direct (1:1) pixel mapping. Used by the following: `stream`. Bool value (`on` or `off`) is accepted. Pro feature.
 - `rotateBy` - Rotate image. Valid values are `0`, `90`, `180`, `270`. Used by the following: `stream`, `pip`. Specific values must be provided. Pro feature.
-- `flipHorizontal` - Flip horizontally. Used by the following: `stream`, `pip`. Bool value (`on` or `off`) must be specified. Pro feature.
-- `flipVertical` - Flip vertically. Used by the following: `stream`, `pip`. Bool value (`on` or `off`) must be specified. Pro feature.
+- `flipHorizontal` - Flip horizontally. Used by the following: `stream`, `pip`. Bool value (`on` or `off`) is accepted. Pro feature.
+- `flipVertical` - Flip vertically. Used by the following: `stream`, `pip`. Bool value (`on` or `off`) is accepted. Pro feature.
 - `horizontalLocation` - Horizontal alignemnt. Used by the following: `stream`. Specific values must be provided. Pro feature. Available values: `left`, `center`, `right`.
 - `verticalLocation` - Vertical alignemnt. Used by the following: `stream`. Specific values must be provided. Pro feature. Available values: `top`, `center`, `bottom`.
-- `cursorShown` - Show mouse cursor. Used by the following: `stream`, `pip`. Bool value (`on` or `off`) must be specified. Pro feature.
+- `cursorShown` - Show mouse cursor. Used by the following: `stream`, `pip`. Bool value (`on` or `off`) is accepted. Pro feature.
 - `streamUnderscan` - Stream underscan. Used by the following: `stream`. A contiguous range of values are accepted. Pro feature.
 - `zoom` - Zoom level. Used by the following: `stream`. A contiguous range of values are accepted. Pro feature.
-- `partial` - Crop image. Used by the following: `stream`, `pip`. Bool value (`on` or `off`) must be specified. Pro feature.
+- `partial` - Crop image. Used by the following: `stream`, `pip`. Bool value (`on` or `off`) is accepted. Pro feature.
 - `partialOriginX` - Crop window origin X (percentage value, relative to the display size). Used by the following: `stream`, `pip`. A contiguous range of values are accepted. Pro feature.
 - `partialOriginY` - Crop window origin Y (percentage value, relative to the display size). Used by the following: `stream`, `pip`. A contiguous range of values are accepted. Pro feature.
 - `partialWidth` - Crop window width (percentage value, relative to the display size). Used by the following: `stream`, `pip`. A contiguous range of values are accepted. Pro feature.
 - `partialHeight` - Crop window height (percentage value, relative to the display size). Used by the following: `stream`, `pip`. A contiguous range of values are accepted. Pro feature.
-- `resume` - Resume stream on connect. Used by the following: `stream`. Bool value (`on` or `off`) must be specified. Pro feature.
+- `resume` - Resume stream on connect. Used by the following: `stream`. Bool value (`on` or `off`) is accepted. Pro feature.
 - `priority` - Window priority. Used by the following: `pip`. Specific values must be provided. Pro feature. Available values: `normal`, `topmost`, `absolute`.
-- `unmovable` - Unmovable PIP window. Requires the `priority` to be set to `absolute`. Used by the following: `pip`. Bool value (`on` or `off`) must be specified. Pro feature.
-- `clickthrough` - Click-through PIP window. Requires `priority` to be set to `absolute`, `unmovable` to be `on` and `alpha` set to a transparent level. Used by the following: `pip`. Bool value (`on` or `off`) must be specified. Pro feature.
-- `showTitlebar` - Show window titlebar. Used by the following: `pip`. Bool value (`on` or `off`) must be specified. Pro feature.
-- `showShadow` - Show window shadow (works only when free aspect ratio is enabled). Used by the following: `pip`. Bool value (`on` or `off`) must be specified. Pro feature.
+- `unmovable` - Unmovable PIP window. Requires the `priority` to be set to `absolute`. Used by the following: `pip`. Bool value (`on` or `off`) is accepted. Pro feature.
+- `clickthrough` - Click-through PIP window. Requires `priority` to be set to `absolute`, `unmovable` to be `on` and `alpha` set to a transparent level. Used by the following: `pip`. Bool value (`on` or `off`) is accepted. Pro feature.
+- `showTitlebar` - Show window titlebar. Used by the following: `pip`. Bool value (`on` or `off`) is accepted. Pro feature.
+- `showShadow` - Show window shadow (works only when free aspect ratio is enabled). Used by the following: `pip`. Bool value (`on` or `off`) is accepted. Pro feature.
 - `alpha` - Window alpha (transparency, percentage value expected). Used by the following: `pip`. A contiguous range of values are accepted. Pro feature.
-- `autoStart` - Start automatically. Used by the following: `pip`. Bool value (`on` or `off`) must be specified. Pro feature.
+- `autoStart` - Start automatically. Used by the following: `pip`. Bool value (`on` or `off`) is accepted. Pro feature.
 - `originX` - Window origin X (percentage value, relative to the target display size). Used by the following: `pip`. A contiguous range of values are accepted. Pro feature.
 - `originY` - Window origin Y (percentage value, relative to the target display size, zero is the bottom of the screen). Used by the following: `pip`. A contiguous range of values are accepted. Pro feature.
 - `width` - Window width (percentage value, relative to the target display size). Used by the following: `pip`. A contiguous range of values are accepted. Pro feature.
@@ -297,6 +298,8 @@ Parameters affect how an operation is carried out. Some parameters can be mixed 
 - `targetNameLike` - Identify a target  using a part of its displayed name in BetterDisplay (case insensitive). Used by the following: `moveTo`, `mirror`, `stream`, `pip`.
 - `targetOriginalName` - Identify a target device using its name in BetterDisplay. Used by the following: `moveTo`, `mirror`, `stream`, `pip`.
 - `targetOriginalNameLike` - Identify a target device using a part of its name in BetterDisplay (case insensitive). Used by the following: `moveTo`, `mirror`, `stream`, `pip`.
+
+
 
 
 
