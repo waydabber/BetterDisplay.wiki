@@ -1,7 +1,7 @@
 BetterDisplay provides various app integration options.
 
 > [!NOTE] 
-> The article reflects app version v3.4.2
+> The article reflects app version v3.5.3
 
 > [!WARNING] 
 > Some of the features described in this entry require a [[Pro license|Getting a Pro License]].
@@ -177,7 +177,7 @@ Parameters affect how an operation is carried out. Some parameters can be mixed 
 - `favoriteMode` - Set display mode to the one recorded in the specified favorite slot. Valid values are `1` to `5`. Pro feature. Specific values must be provided. Device (display) specific feature.
 - `saveFavoriteMode` - Records current display mode to a specified favorite slot. Valid values are `1` to `5`. Pro feature. Specific values must be provided. Device (display) specific feature.
 - `colorProfileURL` - Color profile setting for a display. Specific values must be provided. Device (display) specific feature.
-- `xdrPreset` - XDR preset setting for a display. Specific values must be provided. Device (display) specific feature.
+- `xdrPreset` - Apple Display Preset setting for a display. Specific values must be provided. Device (display) specific feature.
 - `displayModeNumber` - Display mode number. Specific values must be provided. Device (display) specific feature.
 - `connectionMode` - Low level connection mode. For valid mode numbers to specify with `set`, use `connectionModeList`. You can also specify a mode using the format `bpc:[8|10|12|16]+range:[limited|full]+encoding:[rgb|ycbcr]+chroma:[444|422|420]+hdrmode:[sdr|hdr10|dolby]` - if components are missing, current value is assumed, so for example specifying `bpc:8` will simply switch to 8bpc mode. Modeswitch happens only if there is a suitable mode in the compatible connection mode list. Available on Apple Silicon Macs for natively connected displays. Please note that changing the connection mode is a risky operation! Specific values must be provided. Device (display) specific feature.
 - `resolution` - Display/screen resolution (in WIDTHxHEIGHT) format. Specific values must be provided. Device (display) specific feature.
@@ -219,7 +219,7 @@ Parameters affect how an operation is carried out. Some parameters can be mixed 
 - `reinitialize` - Reinitialize display connection and reload custom configuration. Works with natively connected displays with EDID. No value must be specified. Device (display) specific feature.
 - `resetVMM7100` - Reset VMM7100 HDMI adapter if present. No value must be specified. Not a device (display) specific feature.
 - `colorProfileReset` - Reset color profile to factory setting for a display. No value must be specified. Device (display) specific feature.
-- `xdrPresetReset` - Reset XDR preset to factory setting for a display. No value must be specified. Device (display) specific feature.
+- `xdrPresetReset` - Reset Apple Display Preset to factory setting for a display. No value must be specified. Device (display) specific feature.
 - `standardFramebuffer` - Set framebuffer color mapping to normal. No value must be specified. Device (display) specific feature.
 - `invertedFramebuffer` - Set framebuffer color mapping to inverted. No value must be specified. Device (display) specific feature.
 - `grayscaleFramebuffer` - Set framebuffer color mapping to grayscale. No value must be specified. Device (display) specific feature.
@@ -232,7 +232,7 @@ Parameters affect how an operation is carried out. Some parameters can be mixed 
 - `osEDID` - Shows the display EDID recorded by the OS. Might be malformed and have some identifiers removed on newer macOS versions. Device (display) specific feature.
 - `identifier` - Returns the specified identifier's value. Works with `tagID`, `UUID`, `displayID`, `originalName`, `name`, `productName`, `vendor`, `model`, `serial`, `alphanumericSerial`, `yearOfManufacture`, `weekOfManufacture`, `registryLocation`.  Use with the `get` operation. Information retrieval feature. Device (display) specific feature.
 - `identifiers` - Lists display and virtual screen identifiers in a JSON structure.  Use with the `get` operation. Information retrieval feature. Device (display) specific feature.
-- `xdrPresetList` - List XDR presets suitable for a display. Use with the `get` operation.  Use with the `get` operation. Information retrieval feature. Device (display) specific feature.
+- `xdrPresetList` - List Apple Display Presets suitable for a display. Use with the `get` operation.  Use with the `get` operation. Information retrieval feature. Device (display) specific feature.
 - `displayModeList` - Lists available display modes. Use with the `get` operation. Information retrieval feature. Device (display) specific feature.
 - `installedColorProfileURLs` - List installed color profiles.  Use with the `get` operation. Information retrieval feature. Not a device (display) specific feature.
 - `ddcCapabilities` - Explores DDC capabilities by parsing the DDC capabilities string and attempting to read supported commands. Use with `get`. Provides a brief report. Device (display) specific feature.
@@ -298,6 +298,8 @@ Parameters affect how an operation is carried out. Some parameters can be mixed 
 - `targetNameLike` - Identify a target  using a part of its displayed name in BetterDisplay (case insensitive). Used by the following: `moveTo`, `mirror`, `stream`, `pip`.
 - `targetOriginalName` - Identify a target device using its name in BetterDisplay. Used by the following: `moveTo`, `mirror`, `stream`, `pip`.
 - `targetOriginalNameLike` - Identify a target device using a part of its name in BetterDisplay (case insensitive). Used by the following: `moveTo`, `mirror`, `stream`, `pip`.
+
+
 
 
 
