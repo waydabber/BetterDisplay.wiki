@@ -33,7 +33,7 @@ Or for version 1.x:
 
 This reset will not remove license files, so you don't have to activate the app again.
 
-## Exhaustive reset
+## Exhaustive reset (reset all display system settings as well)
 
 You can reset BetterDisplay and all associated settings and system changes and remove all traces of the app in the following manner:
 
@@ -78,7 +78,7 @@ sudo nvram -c
 
 If any of the folders or files mentioned in one of the steps don't exist on your system, you can skip that step and move on to the next.
 
-#### Quick version
+### Quick version
 
 Here is a script to quickly do all steps in one go (just copy it to Terminal and enter admin password when prompted):
 
@@ -94,3 +94,10 @@ sudo nvram -c
 rm -rf /Applications/BetterDisplay.app
 osascript -e 'tell app "System Events" to restart'
 ```
+
+### Reset display system settings from the app from the app
+
+This method works with app version v3.5.3 and later. Requires reboot.
+
+<img width="972" alt="Screenshot 2025-04-20 at 10 46 12" src="https://github.com/user-attachments/assets/64c46353-d095-4c7b-a47b-70c6284b1537" />
+
