@@ -1,7 +1,7 @@
 BetterDisplay provides various app integration options.
 
 > [!NOTE] 
-> The article reflects app version v3.5.3
+> The article reflects app version v3.5.4
 
 > [!WARNING] 
 > Some of the features described in this entry require a [[Pro license|Getting a Pro License]].
@@ -203,6 +203,7 @@ Parameters affect how an operation is carried out. Some parameters can be mixed 
 - `mirror` - Mirror display. One or more target display must be specified. Bool value (`on` or `off`) is accepted. Device (display) specific feature.
 - `stream` - Enable/disable streaming for a display or alter stream settings by providing additional parameters. Use `specifier` to specify the appropriate stream (or omit for the default stream `1`). Bool value (`on` or `off`) is accepted. Device (display) specific feature. Pro feature.
 - `pip` - Enable/disable picture in picture for a specified display or alter PIP settings by providing additional parameters. Use `specifier` to specify the appropriate PIP window (or omit for the default window `1`). Must also be specified (without value) if a stream specific setting is changed. Bool value (`on` or `off`) is accepted. Device (display) specific feature. Pro feature.
+- `videoFilterWindow` - Enable/disable video filter window or alter its settings by providing additional parameters. Use `specifier` to specify the appropriate video filter window (or omit for the default window `1`). Must also be specified (without value) if a stream specific setting is changed. Bool value (`on` or `off`) is accepted. Pro feature.
 - `protectResolution` - Enable/disable resolution protection. Setting it to `on` protects current setting. Bool value (`on` or `off`) is accepted. Device (display) specific feature. Pro feature.
 - `protectRefreshRate` - Enable/disable refresh rate protection. Setting it to `on` protects current setting. Bool value (`on` or `off`) is accepted. Device (display) specific feature. Pro feature.
 - `protectHDR` - Enable/disable HDR state protection. Setting it to `on` protects current setting. Bool value (`on` or `off`) is accepted. Device (display) specific feature. Pro feature.
@@ -259,45 +260,52 @@ Parameters affect how an operation is carried out. Some parameters can be mixed 
 
 ### Parameters specific for various features
 
-- `addConfiguration` - Add an additional configuration. Configuration ID needs to be specified, otherwise the first available slot will be used as ID. Used by the following: `stream`, `pip`. No value must be specified. Pro feature.
-- `removeConfiguration` - Remove a configuration. Configuration ID needs to be specified. Used by the following: `stream`, `pip`. No value must be specified. Pro feature.
+- `addConfiguration` - Add an additional configuration. Configuration ID needs to be specified, otherwise the first available slot will be used as ID. Used by the following: `stream`, `pip`, `videoFilterWindow`. No value must be specified. Pro feature.
+- `removeConfiguration` - Remove a configuration. Configuration ID needs to be specified. Used by the following: `stream`, `pip`, `videoFilterWindow`. No value must be specified. Pro feature.
 - `freeAspect` - Free aspect ratio. Used by the following: `stream`, `pip`. Bool value (`on` or `off`) is accepted. Pro feature.
 - `integerScaling` - Integer scaling. Used by the following: `stream`, `pip`. Bool value (`on` or `off`) is accepted. Pro feature.
 - `directPixelMapping` - Direct (1:1) pixel mapping. Used by the following: `stream`. Bool value (`on` or `off`) is accepted. Pro feature.
 - `rotateBy` - Rotate image. Valid values are `0`, `90`, `180`, `270`. Used by the following: `stream`, `pip`. Specific values must be provided. Pro feature.
 - `flipHorizontal` - Flip horizontally. Used by the following: `stream`, `pip`. Bool value (`on` or `off`) is accepted. Pro feature.
 - `flipVertical` - Flip vertically. Used by the following: `stream`, `pip`. Bool value (`on` or `off`) is accepted. Pro feature.
-- `horizontalLocation` - Horizontal alignemnt. Used by the following: `stream`. Specific values must be provided. Pro feature. Available values: `left`, `center`, `right`.
-- `verticalLocation` - Vertical alignemnt. Used by the following: `stream`. Specific values must be provided. Pro feature. Available values: `top`, `center`, `bottom`.
+- `horizontalLocation` - Horizontal alignment. Used by the following: `stream`. Specific values must be provided. Pro feature. Available values: `left`, `center`, `right`.
+- `verticalLocation` - Vertical alignment. Used by the following: `stream`. Specific values must be provided. Pro feature. Available values: `top`, `center`, `bottom`.
 - `cursorShown` - Show mouse cursor. Used by the following: `stream`, `pip`. Bool value (`on` or `off`) is accepted. Pro feature.
 - `streamUnderscan` - Stream underscan. Used by the following: `stream`. A contiguous range of values are accepted. Pro feature.
 - `zoom` - Zoom level. Used by the following: `stream`. A contiguous range of values are accepted. Pro feature.
+- `videoFilters` - Video filters. Used by the following: `stream`, `pip`. Bool value (`on` or `off`) is accepted. Pro feature.
+- `renderHDR` - HDR rendering for video filters. Used by the following: `stream`, `pip`. Bool value (`on` or `off`) is accepted. Pro feature.
+- `alpha` - Stream and PIP window alpha (transparency, percentage value expected). Used by the following: `stream`, `pip`, `videoFilterWindow`. A contiguous range of values are accepted. Pro feature.
 - `partial` - Crop image. Used by the following: `stream`, `pip`. Bool value (`on` or `off`) is accepted. Pro feature.
 - `partialOriginX` - Crop window origin X (percentage value, relative to the display size). Used by the following: `stream`, `pip`. A contiguous range of values are accepted. Pro feature.
 - `partialOriginY` - Crop window origin Y (percentage value, relative to the display size). Used by the following: `stream`, `pip`. A contiguous range of values are accepted. Pro feature.
 - `partialWidth` - Crop window width (percentage value, relative to the display size). Used by the following: `stream`, `pip`. A contiguous range of values are accepted. Pro feature.
 - `partialHeight` - Crop window height (percentage value, relative to the display size). Used by the following: `stream`, `pip`. A contiguous range of values are accepted. Pro feature.
 - `resume` - Resume stream on connect. Used by the following: `stream`. Bool value (`on` or `off`) is accepted. Pro feature.
-- `priority` - Window priority. Used by the following: `pip`. Specific values must be provided. Pro feature. Available values: `normal`, `topmost`, `absolute`.
-- `unmovable` - Unmovable PIP window. Requires the `priority` to be set to `absolute`. Used by the following: `pip`. Bool value (`on` or `off`) is accepted. Pro feature.
-- `clickthrough` - Click-through PIP window. Requires `priority` to be set to `absolute`, `unmovable` to be `on` and `alpha` set to a transparent level. Used by the following: `pip`. Bool value (`on` or `off`) is accepted. Pro feature.
-- `showTitlebar` - Show window titlebar. Used by the following: `pip`. Bool value (`on` or `off`) is accepted. Pro feature.
-- `showShadow` - Show window shadow (works only when free aspect ratio is enabled). Used by the following: `pip`. Bool value (`on` or `off`) is accepted. Pro feature.
-- `alpha` - Window alpha (transparency, percentage value expected). Used by the following: `pip`. A contiguous range of values are accepted. Pro feature.
-- `autoStart` - Start automatically. Used by the following: `pip`. Bool value (`on` or `off`) is accepted. Pro feature.
-- `originX` - Window origin X (percentage value, relative to the target display size). Used by the following: `pip`. A contiguous range of values are accepted. Pro feature.
-- `originY` - Window origin Y (percentage value, relative to the target display size, zero is the bottom of the screen). Used by the following: `pip`. A contiguous range of values are accepted. Pro feature.
-- `width` - Window width (percentage value, relative to the target display size). Used by the following: `pip`. A contiguous range of values are accepted. Pro feature.
-- `height` - Window height (percentage value, relative to the target display size). Used by the following: `pip`. A contiguous range of values are accepted. Pro feature.
+- `priority` - Window priority. Used by the following: `pip`, `videoFilterWindow`. Specific values must be provided. Pro feature. Available values: `normal`, `topmost`, `absolute`.
+- `unmovable` - Unmovable PIP window. Requires the `priority` to be set to `absolute`. Used by the following: `pip`, `videoFilterWindow`. Bool value (`on` or `off`) is accepted. Pro feature.
+- `clickthrough` - Click-through PIP window. Requires `priority` to be set to `absolute`, `unmovable` to be `on` and `alpha` set to a transparent level. Used by the following: `pip`, `videoFilterWindow`. Bool value (`on` or `off`) is accepted. Pro feature.
+- `showTitlebar` - Show window titlebar. Used by the following: `pip`, `videoFilterWindow`. Bool value (`on` or `off`) is accepted. Pro feature.
+- `showShadow` - Show window shadow (works only when free aspect ratio is enabled). Used by the following: `pip`, `videoFilterWindow`. Bool value (`on` or `off`) is accepted. Pro feature.
+- `excludePipWindow` - Exclude PIP window. Used by the following: `pip`. Bool value (`on` or `off`) is accepted. Pro feature.
+- `magnification` - Magnification. Used by the following: `pip`. A contiguous range of values are accepted. Pro feature.
+- `autoStart` - Start automatically. Used by the following: `pip`, `videoFilterWindow`. Bool value (`on` or `off`) is accepted. Pro feature.
+- `originX` - Window origin X (percentage value, relative to the target display size). Used by the following: `pip`, `videoFilterWindow`. A contiguous range of values are accepted. Pro feature.
+- `originY` - Window origin Y (percentage value, relative to the target display size, zero is the bottom of the screen). Used by the following: `pip`, `videoFilterWindow`. A contiguous range of values are accepted. Pro feature.
+- `width` - Window width (percentage value, relative to the target display size). Used by the following: `pip`, `videoFilterWindow`. A contiguous range of values are accepted. Pro feature.
+- `height` - Window height (percentage value, relative to the target display size). Used by the following: `pip`, `videoFilterWindow`. A contiguous range of values are accepted. Pro feature.
 - `vcp` - Specifies the DDC coontrol code (VCP - Virtual Control Panel) that is being accessed when sending a DDC command. Use VCP name, decimal or a hexadecimal number (supplied with `0x` prefix). Used by the following: `ddc`, `ddcAlt`. Specific values must be provided. Available values: `unknown`, `horizontalFrequency`, `verticalFrequency`, `sourceColorCoding`, `displayUsageTime`, `displayControllerId`, `displayFirmwareLevel`, `osdLanguage`, `powerMode`, `imageMode`, `vcpVersion`, `horizontalPosition`, `horizontalSize`, `horizontalPincushion`, `horizontalPincushionBalance`, `horizontalConvergenceRB`, `horizontalConvergenceMG`, `horizontalLinearity`, `horizontalLinearityBalance`, `verticalPosition`, `verticalSize`, `verticalPincushion`, `verticalPincushionBalance`, `verticalConvergenceRB`, `verticalConvergenceMG`, `verticalLinearity`, `verticalLinearityBalance`, `horizontalParallelogram`, `verticalParallelogram`, `horizontalKeystone`, `verticalKeystone`, `rotation`, `topCornerFlare`, `topCornerHook`, `bottomCornerFlare`, `bottomCornerHook`, `horizontalMirror`, `verticalMirror`, `displayScaling`, `windowPositionTopLeftX`, `windowPositionTopLeftY`, `windowPositionBottomRightX`, `windowPositionBottomRightY`, `scanMode`, `degauss`, `newControlValue`, `softControls`, `activeControl`, `performancePreservation`, `inputSelect`, `inputSelectAlt`, `ambientLightSensor`, `remoteProcedureCall`, `displayIdentificationOnDataOperation`, `tvChannelUpDown`, `flatPanelSubPixelLayout`, `displayTechnologyType`, `displayDescriptorLength`, `transmitDisplayDescriptor`, `enableDisplayOfDisplayDescriptor`, `applicationEnableKey`, `displayEnableKey`, `statusIndicator`, `auxiliaryDisplaySize`, `auxiliaryDisplayData`, `outputSelect`, `assetTag`, `auxiliaryPowerOutput`, `scratchPad`, `audioSpeakerVolume`, `speakerSelect`, `audioMicrophoneVolume`, `audioJackConnectionStatus`, `audioMuteScreenBlank`, `audioTreble`, `audioBass`, `audioBalanceLR`, `audioProcessorMode`, `osd`, `sixAxisHueControlBlue`, `sixAxisHueControlCyan`, `sixAxisHueControlGreen`, `sixAxisHueControlMagenta`, `sixAxisHueControlRed`, `sixAxisHueControlYellow`, `sixAxisSaturationControlBlue`, `sixAxisSaturationControlCyan`, `sixAxisSaturationControlGreen`, `sixAxisSaturationControlMagenta`, `sixAxisSaturationControlRed`, `sixAxisSaturationControlYellow`, `adjustZoom`, `autoColorSetup`, `autoSetup`, `autoSetupOnOff`, `backlightControlLegacy`, `backlightLevelWhite`, `backlightLevelRed`, `backlightLevelGreen`, `backlightLevelBlue`, `blockLutOperation`, `clock`, `clockPhase`, `colorSaturation`, `colorTemperatureIncrement`, `colorTemperatureRequest`, `contrast`, `displayApplication`, `fleshToneEnhancement`, `focus`, `gamma`, `grayScaleExpansion`, `horizontalMoire`, `hue`, `luminance`, `lutSize`, `screenOrientation`, `selectColorPreset`, `sharpness`, `singlePointLutOperation`, `stereoVideoMode`, `tvBlackLevel`, `tvContrast`, `tvSharpness`, `userColorVisionCompensation`, `velocityScanModulation`, `verticalMoire`, `videoBlackLevelBlue`, `videoBlackLevelGreen`, `videoBlackLevelRed`, `videoGainBlue`, `videoGainGreen`, `videoGainRed`, `windowBackground`, `windowControlOnOff`, `windowSelect`, `windowSize`, `windowTransparency`, `restoreFactoryDefaults`, `restoreFactoryLuminanceContrastDefaults`, `restoreFactoryGeometryDefaults`, `restoreFactoryColorDefaults`, `restoreFactoryTvDefaults`, `settings`, `blackStabilizer`, `colorPresetC`, `powerControl`, `topLeftScreenPurity`, `topRightScreenPurity`, `bottomLeftScreenPurity`, `bottomRightScreenPurity`.
 - `specifier` - Specifies additional information for a feature. Used by the following: `framebufferBoolProperty`, `framebufferNumericProperty`, `sidecarConnected`. Specific values must be provided.
-- `targetTagID` - Identify a target device via the display's tagID which is a BetterDisplay provided unique numeric ID specific to this app installation. Used by the following: `moveTo`, `mirror`, `stream`, `pip`.
-- `targetUUID` - Identify a target device via the display's UUID assigned by this macOS installation. Used by the following: `moveTo`, `mirror`, `stream`, `pip`.
-- `targetDisplayID` - Identify a target device using the displayID issued by macOS. This ID might change from time-to-time. Used by the following: `moveTo`, `mirror`, `stream`, `pip`.
-- `targetName` (or `targetN`) - Identify a target device using its displayed name in BetterDisplay. Used by the following: `moveTo`, `mirror`, `stream`, `pip`.
-- `targetNameLike` - Identify a target  using a part of its displayed name in BetterDisplay (case insensitive). Used by the following: `moveTo`, `mirror`, `stream`, `pip`.
-- `targetOriginalName` - Identify a target device using its name in BetterDisplay. Used by the following: `moveTo`, `mirror`, `stream`, `pip`.
-- `targetOriginalNameLike` - Identify a target device using a part of its name in BetterDisplay (case insensitive). Used by the following: `moveTo`, `mirror`, `stream`, `pip`.
+- `targetTagID` - Identify a target device via the display's tagID which is a BetterDisplay provided unique numeric ID specific to this app installation. Used by the following: `moveTo`, `mirror`, `stream`, `pip`, `videoFilterWindow`.
+- `targetUUID` - Identify a target device via the display's UUID assigned by this macOS installation. Used by the following: `moveTo`, `mirror`, `stream`, `pip`, `videoFilterWindow`.
+- `targetDisplayID` - Identify a target device using the displayID issued by macOS. This ID might change from time-to-time. Used by the following: `moveTo`, `mirror`, `stream`, `pip`, `videoFilterWindow`.
+- `targetName` (or `targetN`) - Identify a target device using its displayed name in BetterDisplay. Used by the following: `moveTo`, `mirror`, `stream`, `pip`, `videoFilterWindow`.
+- `targetNameLike` - Identify a target  using a part of its displayed name in BetterDisplay (case insensitive). Used by the following: `moveTo`, `mirror`, `stream`, `pip`, `videoFilterWindow`.
+- `targetOriginalName` - Identify a target device using its name in BetterDisplay. Used by the following: `moveTo`, `mirror`, `stream`, `pip`, `videoFilterWindow`.
+- `targetOriginalNameLike` - Identify a target device using a part of its name in BetterDisplay (case insensitive). Used by the following: `moveTo`, `mirror`, `stream`, `pip`, `videoFilterWindow`.
+- `targetSelf` - Can be used to initiate the self-stream with video filters feature for streams. Used by the following: `stream`.
+
+
 
 
 
