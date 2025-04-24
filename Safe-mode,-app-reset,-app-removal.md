@@ -11,7 +11,7 @@ If you encounter any issues, you can try the following (in this order):
 
 ## Safe mode
 
-To start the app in Safe Mode, simply hold the SHIFT key during you launch the app. With safe mode enabled, the app will not connect any dummies, will not restore last brightness/color settings and will try to avoid any other configuration changes during startup. 
+To start the app in Safe Mode, simply hold the SHIFT key during you launch the app. With safe mode enabled, the app will not connect any virtual screens, will not restore last brightness/color settings and will try to avoid any other configuration changes during startup. 
 
 The app confirms safe mode by showing this dialog:
 
@@ -21,9 +21,9 @@ The app confirms safe mode by showing this dialog:
 
 ## Simple app reset
 
-You can simply reset the app settings by opening app `Application` > `Advanced settings & privacy` > `Reset App Settings...`. This should delete all custom settings, remove all dummies and reset the app as if it was freshly installed.
+You can simply reset the app settings by opening app `Application` > `Advanced settings & privacy` > `Reset App Settings...`. This should delete all custom settings, remove all virtual screens and reset the app as if it was freshly installed.
 
-<img width="934" alt="Screenshot 2023-11-07 at 12 03 58" src="https://github.com/waydabber/BetterDisplay/assets/37590873/4e4b9e8a-a5f8-404a-8bab-21f23d3ba53f">
+<img width="897" alt="Screenshot 2025-04-24 at 17 15 36" src="https://github.com/user-attachments/assets/99f6c7f2-1cdc-4ce5-977c-3f3b464bcea3" />
 
 Or for version 1.x:
 
@@ -57,7 +57,7 @@ sudo nvram -c
 
 `rm ~/Library/Preferences/ByHost/com.apple.windowserver*.plist`
 
-5. Navigate to your computer's `/Library/ColorSync/Profiles/Displays` folder and remove all files - this will reset ColorSync data for all previous dummies (you might want to preserve profiles of real displays files if they are not an auto-generated one - usually they are so it is easier to just delete everything there). Or enter the following command:
+5. Navigate to your computer's `/Library/ColorSync/Profiles/Displays` folder and remove all files - this will reset ColorSync data for all previous virtual screens (you might want to preserve profiles of real displays files if they are not an auto-generated one - usually they are so it is easier to just delete everything there). Or enter the following command:
 
 `sudo rm /Library/ColorSync/Profiles/Displays/*`
 
