@@ -14,7 +14,7 @@ Integration features may be activated under Settings > Application > Integration
 <img width="700" alt="Screenshot 2024-01-08 at 17 35 13" src="https://github.com/waydabber/BetterDisplay/assets/37590873/2d5dd1cc-6c47-4b58-a288-f02afc364fc2">
 </div>
 
-## Control integartion
+## Control integration
 
 As of app version v3.5.3, control integration (scripted or networked control of displays, receivers and other devices) can be configured under specific displays/devices as well. A more detailed documentation for the feature will be provided in the future - meanwhile here are some examples on how to configure networked control of your networked display/receiver:
 
