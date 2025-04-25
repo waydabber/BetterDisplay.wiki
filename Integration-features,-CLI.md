@@ -8,11 +8,23 @@ BetterDisplay provides various app integration options.
 
 ## Enabling integration features
 
-Various integration features must be activated under Settings > Application > Integration (CLI and notification based integration are enabled by default).
+Integration features may be activated under Settings > Application > Integration (CLI and notification based integration are enabled by default).
 
 <div align="center">
 <img width="700" alt="Screenshot 2024-01-08 at 17 35 13" src="https://github.com/waydabber/BetterDisplay/assets/37590873/2d5dd1cc-6c47-4b58-a288-f02afc364fc2">
 </div>
+
+## Control integartion
+
+As of app version v3.5.3, control integration (scripted or networked control of displays, receivers and other devices) can be configured under specific displays/devices as well. A more detailed documentation for the feature will be provided in the future - meanwhile here are some examples on how to configure networked control of your networked display/receiver:
+
+- [Display (and other device) control integration support](https://github.com/waydabber/BetterDisplay/issues/4147)
+- [Add parameters for control integration](https://github.com/waydabber/BetterDisplay/issues/4172)
+- [URL (http/s, custom URL scheme) based control integration](https://github.com/waydabber/BetterDisplay/issues/4182)
+- [Shell script (zsh) based control integration](https://github.com/waydabber/BetterDisplay/issues/4181)
+- [Pulling/getting data for control integration (via http/s get or shell script output)](https://github.com/waydabber/BetterDisplay/issues/4184)
+
+(Note: Distributed Notification Center based control integration is also available.)
 
 <!-- *** ------------------------- START OF GENERATED BETTERDISPLAY CLI HELP TEXT -->
 
