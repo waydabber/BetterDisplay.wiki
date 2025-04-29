@@ -30,6 +30,8 @@ Please note that this comparison is only meant to give you a big picture, does n
 | DDC input customization | :free: | | |
 | DDC power control | :free: | | :free: | | :free: |
 | DDC capabilities and auto-config | :free: | | | | |
+| Control integration | :free: | | | | |
+| Custom integration & DDC controls | :moneybag: | | | | |
 | Custom scaled resolution editing | :free: | | |
 | Flexible HiDPI scaling | :moneybag: | | |
 | Disconnect/connect displays | :moneybag: | | |
@@ -38,13 +40,15 @@ Please note that this comparison is only meant to give you a big picture, does n
 | Native, default resolution editing | :free: | |
 | Virtual screen creation | :free: | | |
 | Virtual screen association | :free: | | |
+| Custom virtual screens | :moneybag: | | |
 | Display mode selector menu | :free: | | |
 | Refresh rate selector menu | :free: | | |
-| NTSC refresh rates for Apple Silicon | :free: | | |
+| Unexposed & NTSC refresh rates for Apple Silicon | :free: | | |
 | Color mode selector for Apple Silicon | :free: | | |
 | Resolution slider | :free: | | |
 | Picture in Picture | :moneybag: | | |
-| Custom virtual screens | :moneybag: | | |
+| Video filter window | :moneybag: | | |
+| Full screen video filters | :moneybag: | | |
 | Full screen streaming | :moneybag: | | |
 | Stream/PIP, stretching, off-centering | :moneybag: | | |
 | Stream/PIP rotation, portrait Sidecar | :moneybag: | | |
