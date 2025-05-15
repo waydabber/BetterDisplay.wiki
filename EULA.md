@@ -64,5 +64,3 @@ This Agreement (together with any applicable open-source licenses) constitutes t
 
 ### Acceptance
 BY INSTALLING OR USING THE SOFTWARE, **YOU ACKNOWLEDGE THAT YOU HAVE READ, UNDERSTOOD AND AGREE TO BE BOUND BY THIS AGREEMENT**.
-
-For questions, contact **info@kodeon-software.com**.
