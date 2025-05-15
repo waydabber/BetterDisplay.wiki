@@ -62,5 +62,7 @@ If any provision of this Agreement is held unenforceable, the remaining provisio
 ## 16. Entire Agreement & Updates
 This Agreement (together with any applicable open-source licenses) constitutes the entire agreement between you and Developer. We may update the Agreement from time to time; continued use after an update constitutes acceptance.
 
+---
+
 ### Acceptance
 BY INSTALLING OR USING THE SOFTWARE, **YOU ACKNOWLEDGE THAT YOU HAVE READ, UNDERSTOOD AND AGREE TO BE BOUND BY THIS AGREEMENT**.
