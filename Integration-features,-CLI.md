@@ -1,7 +1,7 @@
 BetterDisplay provides various app integration options.
 
 > [!NOTE] 
-> The article reflects app version v3.5.4
+> The article reflects app version v3.5.6
 
 > [!WARNING] 
 > Some of the features described in this entry require a [[Pro license|Getting a Pro License]].
@@ -31,6 +31,8 @@ As of app version v3.5.3, control integration (scripted or networked control of 
 
 
 
+
+BetterDisplay Version 3.5.6 Internal Pre-Release Build 40810 - Integration Help
 
 ## General overview and syntax
 
@@ -67,7 +69,7 @@ Examples (both commands set the brightness of a display with the name `MyDisplay
 
 ### Syntax for custom URL scheme integration:
 
-`BetterDisplay://operation/[operation/ (…)][?parameter[=value]][&parameter[=value]]`
+`BetterDisplay://operation[/operation (…)][?parameter[=value]][&parameter[=value]]`
 
 Example (raw URL and scripted access using `open` command with proper escaping):
 
@@ -100,7 +102,7 @@ Operations define how a command will be interpreted. Some operations can be comb
 - `get` - Gets a value. Useful for features that can report some kind of value (and optionally minimum and maximum values for features where a range makes sense).
 - `toggle` - Toggle a bool value. Can be used for on/off (togglable) features.
 - `feed` - Updates the value of a custom control without performing a set operation. Can be used to feed/synchronize data to the custom control from an external source.
-- `create` - Create a device. You need to specify `deviceType=VirtualScreen`. You can add other `set` operation parameters to configure the virtual screen or alter its identifiers from default. If an identifier is not provided, the app will provide a default or (if it makes sense) random value.
+- `create` - Create a device. You need to specify `type=VirtualScreen`. You can add other `set` operation parameters to configure the virtual screen or alter its identifiers from default. If an identifier is not provided, the app will provide a default or (if it makes sense) random value.
 - `discard` - Discard a device. Use various device identifiers using identification parameters to narrow the devices you want to discard. Warning: without identifiers, the app will discard all discardable devices without question and any ability to undo - be careful with this!
 - `help` - Provides help about general usage or a specified operation, feature or parameter.
 
@@ -110,11 +112,11 @@ Parameters affect how an operation is carried out. Some parameters can be mixed 
 
 ### Device identification and device listing
 
-- `tagID` - Identify a device via the display's tagID which is a BetterDisplay provided unique numeric ID specific to this app installation.
+- `tagID` - Identify a device or group via tagID which is a BetterDisplay provided unique numeric ID specific to this app installation.
 - `UUID` - Identify a device via the display's UUID assigned by this macOS installation.
 - `displayID` - Identify a device using the displayID issued by macOS. This ID might change from time-to-time.
-- `name` - Identify a device using its displayed name in BetterDisplay.
-- `nameLike` (or `n`) - Identify a device using a part of its displayed name in BetterDisplay (case insensitive).
+- `name` - Identify a device or group using its displayed name in BetterDisplay.
+- `nameLike` (or `n`) - Identify a device or group using a part of its displayed name in BetterDisplay (case insensitive).
 - `originalName` - Identify a device using its name in BetterDisplay.
 - `originalNameLike` - Identify a device using a part of its name in BetterDisplay (case insensitive).
 - `productName` - Identify a device using its product name (as recorded in the display EDID).
@@ -126,7 +128,7 @@ Parameters affect how an operation is carried out. Some parameters can be mixed 
 - `yearOfManufacture` - Identify a device using the year of manufacture.
 - `weekOfManufacture` - Identify a device using the week of manufacture.
 - `registryLocation` - Identify a device using its I/O registry location string.
-- `deviceType` - Identify a device based on its type. Can be `Display` or `VirtualScreen`.
+- `type` (or `deviceType`) - Identify a device or group based on its type. Can be `Display` or `VirtualScreen or `DisplayGroup``.
 - `displayWithMouse` - Identify the display with mouse.
 - `displayWithFocus` - Identify the display with the focused window.
 - `displayWithMainStatus` - Identify the display set as main.
@@ -243,8 +245,8 @@ Parameters affect how an operation is carried out. Some parameters can be mixed 
 - `autoApplyCustomEDID` - Configures custom EDID auto-apply. Bool value (`on` or `off`) is accepted. Device (display) specific feature. Pro feature.
 - `i2cEDID` - Reads the display's EDID using I2C. Device (display) specific feature.
 - `osEDID` - Shows the display EDID recorded by the OS. Might be malformed and have some identifiers removed on newer macOS versions. Device (display) specific feature.
-- `identifier` - Returns the specified identifier's value. Works with `tagID`, `UUID`, `displayID`, `originalName`, `name`, `productName`, `vendor`, `model`, `serial`, `alphanumericSerial`, `yearOfManufacture`, `weekOfManufacture`, `registryLocation`.  Use with the `get` operation. Information retrieval feature. Device (display) specific feature.
-- `identifiers` - Lists display and virtual screen identifiers in a JSON structure.  Use with the `get` operation. Information retrieval feature. Device (display) specific feature.
+- `identifier` - Returns the specified identifier's value. Works with `tagID`, `UUID`, `displayID`, `originalName`, `name`, `productName`, `vendor`, `model`, `serial`, `alphanumericSerial`, `yearOfManufacture`, `weekOfManufacture`, `registryLocation`. Use with the `get` operation. Information retrieval feature. Device (display) specific feature.
+- `identifiers` - Lists display, virtual screen and display group identifiers in a JSON structure.  Use with the `get` operation. Information retrieval feature. Device (display) specific feature.
 - `xdrPresetList` - List Apple Display Presets suitable for a display. Use with the `get` operation.  Use with the `get` operation. Information retrieval feature. Device (display) specific feature.
 - `displayModeList` - Lists available display modes. Use with the `get` operation. Information retrieval feature. Device (display) specific feature.
 - `installedColorProfileURLs` - List installed color profiles.  Use with the `get` operation. Information retrieval feature. Not a device (display) specific feature.
@@ -254,6 +256,12 @@ Parameters affect how an operation is carried out. Some parameters can be mixed 
 - `connectionModeListAll` - Lists all available connection modes. Available on Apple Silicon Macs for natively connected displays. Use with the `get` operation. Information retrieval feature. Device (display) specific feature.
 - `connectionModeList` - Lists available connection modes matching current mode (in terms of resolution, refresh rate, HDR state). Available on Apple Silicon Macs for natively connected displays. Use with the `get` operation. Information retrieval feature. Device (display) specific feature.
 - `refreshRateList` - Lists available refresh rate and VRR state options matching current display mode (in terms of resolution, HDR state), including unexposed (NTSC) timings on Apple Silicon. Use with the `get` operation. Information retrieval feature. Device (display) specific feature.
+- `enabled` - Enable or disable a display group. Bool value (`on` or `off`) is accepted. Display group management feature.
+- `active` - Get the activation status of a display group. Bool value (`on` or `off`) is accepted. Display group management feature. Information retrieval feature.
+- `activationPolicy` - Display group activation policy. Possible values: `always`, `allMembersPresent`, `anyMembersPresent`, `anyTwoMembersPresent`, `anySyncSourceWithTargetMembersPresent`. Specific values must be provided. Display group management feature.
+- `synchronization` - Display group synchronization. Bool value (`on` or `off`) is accepted. Display group management feature.
+- `layoutProtection` - Display group layout protection. Bool value (`on` or `off`) is accepted. Display group management feature.
+- `uiScaleMatching` - Display group UI scale matching. Bool value (`on` or `off`) is accepted. Display group management feature.
 - `nightShiftValue` - Specifies Night Shift value. Pro feature. A contiguous range of values are accepted. Not a device (display) specific feature.
 - `nightShift` - Turns Night Shift on or off. Pro feature. Bool value (`on` or `off`) is accepted. Not a device (display) specific feature.
 - `trueTone` - Turns True Tone on or off. Pro feature. Bool value (`on` or `off`) is accepted. Not a device (display) specific feature.
@@ -294,9 +302,9 @@ Parameters affect how an operation is carried out. Some parameters can be mixed 
 - `partialWidth` - Crop window width (percentage value, relative to the display size). Used by the following: `stream`, `pip`. A contiguous range of values are accepted. Pro feature.
 - `partialHeight` - Crop window height (percentage value, relative to the display size). Used by the following: `stream`, `pip`. A contiguous range of values are accepted. Pro feature.
 - `resume` - Resume stream on connect. Used by the following: `stream`. Bool value (`on` or `off`) is accepted. Pro feature.
-- `priority` - Window priority. Used by the following: `pip`, `videoFilterWindow`. Specific values must be provided. Pro feature. Available values: `normal`, `topmost`, `absolute`.
-- `unmovable` - Unmovable PIP window. Requires the `priority` to be set to `absolute`. Used by the following: `pip`, `videoFilterWindow`. Bool value (`on` or `off`) is accepted. Pro feature.
-- `clickthrough` - Click-through PIP window. Requires `priority` to be set to `absolute`, `unmovable` to be `on` and `alpha` set to a transparent level. Used by the following: `pip`, `videoFilterWindow`. Bool value (`on` or `off`) is accepted. Pro feature.
+- `priority` - Window priority. Used by the following: `pip`, `videoFilterWindow`. Specific values must be provided. Pro feature. Available values: `normal`, `topmost`, `absolute`, `absoluteLockScreen`.
+- `unmovable` - Unmovable PIP window. Used by the following: `pip`, `videoFilterWindow`. Bool value (`on` or `off`) is accepted. Pro feature.
+- `clickthrough` - Click-through PIP window. Used by the following: `pip`, `videoFilterWindow`. Bool value (`on` or `off`) is accepted. Pro feature.
 - `showTitlebar` - Show window titlebar. Used by the following: `pip`, `videoFilterWindow`. Bool value (`on` or `off`) is accepted. Pro feature.
 - `showShadow` - Show window shadow (works only when free aspect ratio is enabled). Used by the following: `pip`, `videoFilterWindow`. Bool value (`on` or `off`) is accepted. Pro feature.
 - `excludePipWindow` - Exclude PIP window. Used by the following: `pip`. Bool value (`on` or `off`) is accepted. Pro feature.
@@ -316,6 +324,8 @@ Parameters affect how an operation is carried out. Some parameters can be mixed 
 - `targetOriginalName` - Identify a target device using its name in BetterDisplay. Used by the following: `moveTo`, `mirror`, `stream`, `pip`, `videoFilterWindow`.
 - `targetOriginalNameLike` - Identify a target device using a part of its name in BetterDisplay (case insensitive). Used by the following: `moveTo`, `mirror`, `stream`, `pip`, `videoFilterWindow`.
 - `targetSelf` - Can be used to initiate the self-stream with video filters feature for streams. Used by the following: `stream`.
+
+
 
 
 
