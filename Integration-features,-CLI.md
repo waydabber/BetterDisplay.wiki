@@ -32,8 +32,6 @@ As of app version v3.5.3, control integration (scripted or networked control of 
 
 
 
-BetterDisplay Version 3.5.6 Internal Pre-Release Build 40810 - Integration Help
-
 ## General overview and syntax
 
 The app supports the following integration methods:
@@ -271,12 +269,15 @@ Parameters affect how an operation is carried out. Some parameters can be mixed 
 - `osdShowBasic` - Turns showing basic native OSD (brightness, volume) on/off (useful for third party OSD app integration). Bool value (`on` or `off`) is accepted. Not a device (display) specific feature.
 - `osdShowCustom` - Turns showing custom OSD on/off (useful for third party OSD app integration). Bool value (`on` or `off`) is accepted. Not a device (display) specific feature.
 - `osdIntegrationNotification` - Turns third party OSD integration app notifications on/off. Bool value (`on` or `off`) is accepted. Not a device (display) specific feature.
+- `appMenu` - Show app menu. Bool value (`on` or `off`) is accepted. Not a device (display) specific feature.
+- `settingsWindow` - Show Settings. Bool value (`on` or `off`) is accepted. Not a device (display) specific feature.
 - `reconfigure` - Redetect/reconfigure displays. No value must be specified. Not a device (display) specific feature.
 - `disconnectAllButMain` - Disconnects all displays except the current main display. Pro feature. No value must be specified. Not a device (display) specific feature.
 - `connectAllDisplays` - Connets all displays (even unlisted ones). Pro feature. No value must be specified. Not a device (display) specific feature.
-- `restartApp` - Restart BetterDisplay. No value must be specified. Not a device (display) specific feature.
+- `restartApp` - Restart app. No value must be specified. Not a device (display) specific feature.
 - `sidecarList` - List Sidecar display names and UUIDs. Information retrieval feature. Not a device (display) specific feature.
 - `sidecarConnected` - Connect a Sidecar display specify Sidecar display's name or UUID using `specifier` Bool value (`on` or `off`) is accepted. Not a device (display) specific feature.
+- `quitApp` - Quit app. No value must be specified. Not a device (display) specific feature.
 
 ### Parameters specific for various features
 
@@ -324,6 +325,8 @@ Parameters affect how an operation is carried out. Some parameters can be mixed 
 - `targetOriginalName` - Identify a target device using its name in BetterDisplay. Used by the following: `moveTo`, `mirror`, `stream`, `pip`, `videoFilterWindow`.
 - `targetOriginalNameLike` - Identify a target device using a part of its name in BetterDisplay (case insensitive). Used by the following: `moveTo`, `mirror`, `stream`, `pip`, `videoFilterWindow`.
 - `targetSelf` - Can be used to initiate the self-stream with video filters feature for streams. Used by the following: `stream`.
+
+
 
 
 
