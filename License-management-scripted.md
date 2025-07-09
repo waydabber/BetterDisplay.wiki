@@ -82,3 +82,11 @@ chown -R "$currentuser":staff "$userpath/BetterDisplay"
 su $currentuser
 $app manageLicense -status 
 ```
+
+## Firewall configuration for licensing
+
+The app should be able to reach the following host via https:
+
+- `v3.paddleapi.com`
+
+It is recommended to whitelist `*.paddle.com` and `*.paddleapi.com` for https traffic.
