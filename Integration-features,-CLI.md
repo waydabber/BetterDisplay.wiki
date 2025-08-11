@@ -356,7 +356,7 @@ This can serve as an alternative for [m1ddc](https://github.com/waydabber/m1ddc)
 
 Setting brightness directly:
 
-`curl ht*tp://localhost:55777/set\?namelike=gp27\&feature=ddc\&vcp=luminance\&value=50`
+`curl http://localhost:55777/set\?namelike=gp27\&feature=ddc\&vcp=luminance\&value=50`
 
 The same with different style (using CLI style and hexadecimal numbers for VCP code and value)
 
@@ -364,7 +364,7 @@ The same with different style (using CLI style and hexadecimal numbers for VCP c
 
 Set a brightness value and then get the current, min (always 0) and max values:
 
-`curl ht*tp://localhost:55777/set/get\?namelike=16p-l\&feature=ddc\&vcp=luminance\&value=30\&min\&max`
+`curl http://localhost:55777/set/get\?namelike=16p-l\&feature=ddc\&vcp=luminance\&value=30\&min\&max`
 
 Get the current value and max values for brightness:
 
