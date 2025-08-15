@@ -39,7 +39,7 @@ The following feature is available in v3.5.3 and later. Requires reboot.
 
 <img width="972" alt="Screenshot 2025-04-20 at 10 46 12" src="https://github.com/user-attachments/assets/64c46353-d095-4c7b-a47b-70c6284b1537" />
 
-## Exhaustive reset (reset all app and display system settings via the Terminal)
+## Exhaustive reset (remove the app and reset all display system settings via the Terminal)
 
 You can reset BetterDisplay and all associated settings and system changes and remove all traces of the app in the following manner:
 
