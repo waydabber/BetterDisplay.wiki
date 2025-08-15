@@ -43,11 +43,6 @@ The following feature is available in v3.5.3 and later. Requires reboot.
 
 You can reset BetterDisplay and all associated settings and system changes and remove all traces of the app in the following manner:
 
-sudo rm /Library/Preferences/com.apple.windowserver.displays.plist
-sudo rm /Library/ColorSync/Profiles/Displays/*
-rm ~/Library/Preferences/ByHost/com.apple.windowserver*.plist
-sudo nvram -c
-
 1. Quit the app
 2. Open Terminal and run the following command to remove app settings: 
 
