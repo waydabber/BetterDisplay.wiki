@@ -3,7 +3,15 @@ If you want to keep your app settings safe or clone the installation to an other
 > [!NOTE] 
 > The article reflects app version v4.0.3
 
-## Exporting app settings
+## Exporting app settings via the app
+
+Starting with app version v4.0.3 you can use the following to export and import app settings (in standard macOS property list format).
+
+<div align="center">
+<img width="600" alt="Screenshot 2025-08-20 at 23 17 00" src="https://github.com/user-attachments/assets/4d49d7cf-a87d-4fee-b66f-86e69a755edd" />
+</div>
+
+## Exporting app settings using Terminal
 
 You can use the following Terminal command to export app settings:
 
@@ -11,7 +19,7 @@ You can use the following Terminal command to export app settings:
 
 This command creates a file named `BetterDisplay.plist` on the desktop which contains the exported app settings.
 
-## Importing settings
+## Importing settings using Terminal
 
 The following command can be used to import app settings from an existing configuration file (provided that a `BetterDisplay.plist` file is located on the Desktop containing exported app settings):
 
@@ -25,7 +33,9 @@ Please note that (depending on app configuration) display settings are tied to a
 
 With app version 4.0.3 you can also use the app's settings to transfer the settings of a disconnected display (the display with the old UUID identifiers from a previous installation/export) to a currently connected display (same display but with new system identifiers). Use `Settings > Displays > the currently connected display > Additional settings > Transfer settings from`:
 
-<img width="877" height="794" alt="Screenshot 2025-08-20 at 18 58 08" src="https://github.com/user-attachments/assets/01d848df-5613-4cb3-9fa1-7787a3aae549" />
+<div align="center">
+<img width="600" alt="Screenshot 2025-08-20 at 18 58 08" src="https://github.com/user-attachments/assets/01d848df-5613-4cb3-9fa1-7787a3aae549" />
+</div>
 
 ## For app version v1.x
 
