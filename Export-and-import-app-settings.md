@@ -1,7 +1,7 @@
 If you want to keep your app settings safe or clone the installation to an other Mac, you can easily export and import BetterDisplay settings.
 
 > [!NOTE] 
-> The article reflects app version v2.0.9
+> The article reflects app version v4.0.3
 
 ## Exporting app settings
 
@@ -22,6 +22,10 @@ Note: this operation overrides app settings. Import should be used only when the
 ### Transplanting display settings to an other Mac
 
 Please note that (depending on app configuration) display settings are tied to a unique system given identifier (UUID) of a display or various display hardware identifiers. Because of this when you import app settings exported on a different Mac (or from a previous macOS installation on the same Mac), display app settings will not apply properly on the new system. In order to fix that, you need to edit the exported settings using a plist editor (XCode or the free version of BBEdit). You can update display identifier data under the key named `storedIdentifier@(...)`. An other way around this (if the target system has a display with the exact same hardware identifiers) is to change the display identification method to `Match basic identifiers` before exporting the settings file (Settings/Displays/(display)/General Settings/Additional settings.../Display identification method).
+
+With app version 4.0.3 you can also use the app's settings to transfer the settings of a disconnected display (the display with the old UUID identifiers from a previous installation/export) to a currently connected display (same display but with new system identifiers). Use `Settings > Displays > the currently connected display > Additional settings > Transfer settings from`:
+
+<img width="877" height="794" alt="Screenshot 2025-08-20 at 18 58 08" src="https://github.com/user-attachments/assets/01d848df-5613-4cb3-9fa1-7787a3aae549" />
 
 ## For app version v1.x
 
