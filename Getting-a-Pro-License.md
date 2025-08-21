@@ -10,9 +10,7 @@ You can also purchase Pro directly in the app - just navigate to `Settings` (gea
 <img width="600" alt="Screenshot 2023-08-20 at 16 07 05" src="https://github.com/waydabber/BetterDisplay/assets/37590873/0d765247-d3dd-4e58-867c-cdaa6fa91b10">
 </div>
 
-### Price and payment options
-
-The **price of a Pro license is $19.99 / €19.99** (Currency may vary and Sales Tax or VAT may also apply depending on country/state).
+### Payment options
 
 You can use the following payment options with in-app purchase:
 
@@ -24,6 +22,8 @@ The following additional options are available at <b>[betterdisplay.pro/buy](htt
 - **Apple Pay** (requires Safari, not available in-app)
 - **Google Pay** (requires Google Chrome, not available in-app)
 - **Alipay** (requires browser based checkout, country set to China)
+
+The price of the Pro license varies slightly by currency and applicable local taxes.
 
 ### Academic/student discount
 
@@ -73,11 +73,13 @@ For more information on licensing, trial, prices and refund, please read the [Li
 
 ## Licenses and BetterDisplay app versions
 
-- Pro for the app version v2.x is a free upgrade to all who purchased v1.x Pro.
-- Pro for the app version v3.x is a free upgrade to all who purchased v2.x Pro.
-- Those who purchased Pro earlier than the first v2.x preview release date (Jun 14, 2023) must purchase a new license to use v3.x. _Note: the app does not currently enforce this requirement (v1.x Pro licenses can technically be used to activate Pro for v3.x in order to simplify the upgrade process and provide some leeway to users who cannot afford to buy a new license and thus support app development right away)._
-- Licenses purchased with v2.x and v3.x can be used to activate all older versions (app downgrade for compatibility reasons).
-- If you purchase a license using an older version of the app, the license key can be used to activate newer versions of the app.
+- Any Pro purchase (either at https://betterdisplay.pro or through in-app purchase using any version of the app) is considered a v4.x purchase since July 15, 2025.
+- Pro access for app version v2.x is a free upgrade for users who purchased v1.x Pro.
+- Pro access for app version v3.x is a free upgrade for users who purchased v2.x Pro.
+- Pro access for app version v4.x is a free upgrade for users who purchased v3.x Pro.
+- Users who purchased Pro before the first v2.x preview release date (June 14, 2023) must purchase a new license to use v3.x.
+- Users who purchased Pro before the first v3.x preview release date (July 15, 2023) must purchase a new license to use v4.x.
+- Licenses purchased for v2.x, v3.x or v4.x can be used to activate all older versions (downgrades are supported for compatibility purposes).
 
 ## Transferring a license to a new computer
 
@@ -106,7 +108,7 @@ If the license was not deactivated before using Migration Assistant to transfer 
 
 ### Lack of network connectivity
 
-This can be caused by a network configuration issue or possibly some kind of third party security/firewall app preventing the Paddle licensing component from effectively communicate with Paddle's activation servers to verify the license code. If the app is prevented from communicating, the app menu's `Tools` > `Check for Updates` feature should not work either - this should give an easy way to confirm whether this is an issue. 
+This can be caused by a network configuration issue or possibly some kind of third party security/firewall app preventing the Paddle licensing component from effectively communicate with Paddle's activation servers (`*.paddleapi.com`) to verify the license code. If the app is prevented from communicating, the app menu's `Tools` > `Check for Updates` feature should not work either - this should give an easy way to confirm whether this is an issue. 
 
 The best course of action is to troubleshoot network connectivity issues or allow the app to communicate by configuring the security/firewall app accordingly.
 
