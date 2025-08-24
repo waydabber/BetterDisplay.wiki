@@ -8,7 +8,7 @@ If you want to keep your app settings safe or clone the installation to an other
 Starting with app version v4.0.3 you can use the following to export and import app settings (in standard macOS property list format).
 
 <div align="center">
-<img width="600" alt="Screenshot 2025-08-20 at 23 17 00" src="https://github.com/user-attachments/assets/4d49d7cf-a87d-4fee-b66f-86e69a755edd" />
+<img width="690" src="https://github.com/user-attachments/assets/646a70ef-d445-42f7-8e5a-ad8736dbb6de" />
 </div>
 
 ## Exporting app settings using Terminal
@@ -34,7 +34,7 @@ Please note that (depending on app configuration) display settings are tied to a
 With app version 4.0.3 you can also use the app's settings to transfer the settings of a disconnected display (the display with the old UUID identifiers from a previous installation/export) to a currently connected display (same display but with new system identifiers). Use `Settings > Displays > the currently connected display > Additional settings > Transfer settings from`:
 
 <div align="center">
-<img width="600" alt="Screenshot 2025-08-20 at 18 58 08" src="https://github.com/user-attachments/assets/01d848df-5613-4cb3-9fa1-7787a3aae549" />
+<img width="690" src="https://github.com/user-attachments/assets/6290ebe3-56d0-4ce2-87f9-49b7f2385e4f" />
 </div>
 
 ## For app version v1.x
