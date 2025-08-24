@@ -1,4 +1,4 @@
-You can support development by purchasing a BetterDisplay Pro license at <b>[betterdisplay.pro/buy](https://betterdisplay.pro/buy)</b>
+You can support development by purchasing a BetterDisplay Pro license at <b>[betterdisplay.pro/buy](https://betterdisplay.pro/buy)</b>.
 
 <div align="center">
 <a href="https://betterdisplay.pro/buy"><img width="530" src="https://github.com/waydabber/BetterDisplay/assets/37590873/6a732657-1e72-4b98-91e6-7a56abb716d3"></a>
@@ -10,7 +10,9 @@ You can also purchase Pro directly in the app - just navigate to `Settings` (gea
 <img width="600" alt="Screenshot 2023-08-20 at 16 07 05" src="https://github.com/waydabber/BetterDisplay/assets/37590873/0d765247-d3dd-4e58-867c-cdaa6fa91b10">
 </div>
 
-### Payment options
+### Price and payment options
+
+**$21.99 / €19.99** — price, currency, and taxes may vary by country or state.
 
 You can use the following payment options with in-app purchase:
 
