@@ -80,7 +80,7 @@ For more information on licensing, trial, prices and refund, please read the [Li
 - Pro access for app version v3.x is a free upgrade for users who purchased v2.x Pro.
 - Pro access for app version v4.x is a free upgrade for users who purchased v3.x Pro.
 - Users who purchased Pro before the first v2.x preview release date (June 14, 2023) must purchase a new license to use v3.x.
-- Users who purchased Pro before the first v3.x preview release date (July 15, 2023) must purchase a new license to use v4.x.
+- Users who purchased Pro before the first v3.x preview release date (July 15, 2024) must purchase a new license to use v4.x.
 - Licenses purchased for v2.x, v3.x or v4.x can be used to activate all older versions (downgrades are supported for compatibility purposes).
 
 ## Transferring a license to a new computer
