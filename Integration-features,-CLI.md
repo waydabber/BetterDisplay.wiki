@@ -425,6 +425,10 @@ Managing display groups:
 
 - https://github.com/waydabber/BetterDisplay/issues/4383#issuecomment-2913084514
 
+Managing Sidecar:
+
+- https://github.com/waydabber/BetterDisplay/issues/2784#issuecomment-2013682755
+
 ## CLI access by installing `betterdisplaycli`
 
 Traditional CLI operations can be accessed by using the app binary embedded in the Application Bundle. If the app is installed under `/Applications`, you can an absolute path whenever you are using CLI commands. For example this will print the help:
