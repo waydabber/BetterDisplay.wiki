@@ -1,7 +1,7 @@
 BetterDisplay provides various app integration options.
 
 > [!NOTE] 
-> The article reflects app version v3.5.6
+> The article reflects app version v4.0.4
 
 > [!WARNING] 
 > Some of the features described in this entry require a [[Pro license|Getting a Pro License]].
@@ -31,6 +31,7 @@ As of app version v3.5.3, control integration (scripted or networked control of 
 
 
 
+BetterDisplay Version 4.0.4 Build 45613 - Integration Help
 
 ## General overview and syntax
 
@@ -205,7 +206,7 @@ Parameters affect how an operation is carried out. Some parameters can be mixed 
 - `hdr` - Turns HDR mode on or off. Requires third party HDR capable display. Pro feature. Bool value (`on` or `off`) is accepted. Device (display) specific feature.
 - `brightnessUpscaling` - Turns software brightness upscaling on or off. Requires XDR or HDR display. Pro feature. Bool value (`on` or `off`) is accepted. Device (display) specific feature.
 - `nativeBrightnessUpscaling` - Turns native brightness upscaling on or off. Requires a built-in XDR display. Pro feature. Bool value (`on` or `off`) is accepted. Device (display) specific feature.
-- `connected` - Connects or disconnects a display or virtual screen. For displays, connection management capable connection is required. Pro feature. Bool value (`on` or `off`) is accepted. Device (display) specific feature.
+- `connected` - Connects or disconnects a display or virtual screen. For displays, connection management capable connection and Pro is required. Bool value (`on` or `off`) is accepted. Device (display) specific feature.
 - `autoBrightness` - Turns auto brightness on or off. Requires an Apple display. Bool value (`on` or `off`) is accepted. Device (display) specific feature.
 - `notch` - Turns the Apple Liquid Retina Display "ears" and "notch" area on or off. Requires a compatible display and works with certain resolutions only that have notched and notchless alternatives. Pro feature. Bool value (`on` or `off`) is accepted. Device (display) specific feature.
 - `main` - Sets a display as a main display (unsetting is only possible by designating an other display as main) or get its main status. Bool value (`on` or `off`) is accepted. Device (display) specific feature.
@@ -273,11 +274,12 @@ Parameters affect how an operation is carried out. Some parameters can be mixed 
 - `settingsWindow` - Show Settings. Bool value (`on` or `off`) is accepted. Not a device (display) specific feature.
 - `reconfigure` - Redetect/reconfigure displays. No value must be specified. Not a device (display) specific feature.
 - `disconnectAllButMain` - Disconnects all displays except the current main display. Pro feature. No value must be specified. Not a device (display) specific feature.
-- `connectAllDisplays` - Connets all displays (even unlisted ones). Pro feature. No value must be specified. Not a device (display) specific feature.
+- `connectAllDisplays` - Connects all displays (even unlisted ones). Pro feature. No value must be specified. Not a device (display) specific feature.
 - `restartApp` - Restart app. No value must be specified. Not a device (display) specific feature.
 - `sidecarList` - List Sidecar display names and UUIDs. Information retrieval feature. Not a device (display) specific feature.
 - `sidecarConnected` - Connect a Sidecar display specify Sidecar display's name or UUID using `specifier` Bool value (`on` or `off`) is accepted. Not a device (display) specific feature.
 - `quitApp` - Quit app. No value must be specified. Not a device (display) specific feature.
+- `appMenuIcon` - Configure app menu icon by providing an SF Symbol name like `face.smiling`. Provide no value to reset default. Specific values must be provided. Not a device (display) specific feature.
 
 ### Parameters specific for various features
 
@@ -325,6 +327,8 @@ Parameters affect how an operation is carried out. Some parameters can be mixed 
 - `targetOriginalName` - Identify a target device using its name in BetterDisplay. Used by the following: `moveTo`, `mirror`, `stream`, `pip`, `videoFilterWindow`.
 - `targetOriginalNameLike` - Identify a target device using a part of its name in BetterDisplay (case insensitive). Used by the following: `moveTo`, `mirror`, `stream`, `pip`, `videoFilterWindow`.
 - `targetSelf` - Can be used to initiate the self-stream with video filters feature for streams. Used by the following: `stream`.
+
+
 
 
 
