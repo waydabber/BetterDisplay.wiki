@@ -1,6 +1,6 @@
 You can support development by purchasing a BetterDisplay Pro license at <b>[betterdisplay.pro/buy](https://betterdisplay.pro/buy)</b>.
 
-With a Pro license, you’ll get access to the current main version of the app and all previous versions for full compatibility. Your purchase also includes at least one year of free updates — including any major upgrades released during that time. Best of all, the Pro license is perpetual (not a subscription), so the versions you unlock are yours to keep and use.
+With a Pro license, you’ll get full access to the current main version of the app (and all previous versions if needed for compatibility). Your purchase also includes at least one year of free updates — including any major upgrades released during that time. Best of all, the Pro license is perpetual (not a subscription), so the versions you unlock are yours to keep and use.
 
 <div align="center">
 <a href="https://betterdisplay.pro/buy"><img width="530" src="https://github.com/waydabber/BetterDisplay/assets/37590873/6a732657-1e72-4b98-91e6-7a56abb716d3"></a>
