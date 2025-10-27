@@ -617,3 +617,7 @@ Enable screen stream mouse cursor auto-warp - https://github.com/waydabber/Bette
 `defaults write pro.betterdisplay.BetterDisplay screenStreamMouseHalo NO`
 
 Disable the mouse halo (dashed circle) on screen stream targets - https://github.com/waydabber/BetterDisplay/issues/3912
+
+`defaults write pro.betterdisplay.BetterDisplay sliderRevealAnimation YES`
+
+Animate app menu sliders when they appear - https://github.com/waydabber/BetterDisplay/issues/4761
