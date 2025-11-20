@@ -1,7 +1,7 @@
 BetterDisplay provides various app integration options.
 
 > [!NOTE] 
-> The article reflects app version v4.0.4
+> The article reflects app version v4.1.0
 
 > [!WARNING] 
 > Some of the features described in this entry require a [[Pro license|Getting a Pro License]].
@@ -31,7 +31,7 @@ As of app version v3.5.3, control integration (scripted or networked control of 
 
 
 
-BetterDisplay Version 4.0.4 Build 45613 - Integration Help
+BetterDisplay Version 4.1.0 Pre-Release Build 46906 - Integration Help
 
 ## General overview and syntax
 
@@ -197,9 +197,12 @@ Parameters affect how an operation is carried out. Some parameters can be mixed 
 - `refreshRate` - Refresh rate (in Hz). Can be used in conjunction with traditional display mode selectors, like `resolution`, `hiDPI` as well. Specific values must be provided. Device (display) specific feature.
 - `colorDepth` - Color depth (typically: 8 or 10 bits per channel). Setting this value works on Intel Macs only. Specific values must be provided. Device (display) specific feature.
 - `placement` - Display placement in the global coordinate space of the display layout (in `XxY` format). Uses logical pixels. Specific values must be provided. Device (display) specific feature.
-- `moveTo` - Move display next to an other display in the display layout using direction specifiers. A target display (relative to which the display is moved) must be specified. Specific values must be provided. No value must be specified. Device (display) specific feature. Pro feature. Available values: `topLeftCorner`, `topLeft`, `top`, `topRight`, `topRightCorner`, `leftTop`, `left`, `leftBottom`, `rightTop`, `right`, `rightBottom`, `bottomLeftCorner`, `bottomLeft`, `bottom`, `bottomRight`, `bottomRightCorner`.
+- `moveTo` - Move display next to another display in the display layout using direction specifiers. A target display (relative to which the display is moved) must be specified. Specific values must be provided. No value must be specified. Device (display) specific feature. Pro feature. Available values: `topLeftCorner`, `topLeft`, `top`, `topRight`, `topRightCorner`, `leftTop`, `left`, `leftBottom`, `rightTop`, `right`, `rightBottom`, `bottomLeftCorner`, `bottomLeft`, `bottom`, `bottomRight`, `bottomRightCorner`.
 - `framebufferBoolProperty` - Set a boolean framebuffer property. Use `specifier` to specify the framebuffer property name. Bool value (`on` or `off`) is accepted. Device (display) specific feature.
 - `framebufferNumericProperty` - Set a numeric framebuffer property. Use `specifier` to specify the framebuffer property name. Specific values must be provided. Device (display) specific feature.
+- `sendRemoteKey` - Send device remote key event if supported by the device. Use `specifier` to specify the controller if multiple controllers support virtual remotes. Specific values must be provided. Device (display) specific feature. No value must be specified.
+- `sendRemoteKeyPress` - Send device remote key press event if supported by the device. Use `specifier` to specify the controller if multiple controllers support virtual remotes. Specific values must be provided. Device (display) specific feature. No value must be specified.
+- `sendRemoteKeyRelease` - Send device remote key release event if supported by the device. Use `specifier` to specify the controller if multiple controllers support virtual remotes. Specific values must be provided. Device (display) specific feature. No value must be specified.
 - `mute` - Display mute. Works on devices with volume control (DDC volume and optionally DDC mute). Bool value (`on` or `off`) is accepted. Device (display) specific feature.
 - `hardwareBacklight` - Turns Hardware backlight on or off. Works on displays with backlight technology and proper DDC support. Bool value (`on` or `off`) is accepted. Device (display) specific feature.
 - `hiDPI` - Turns HiDPI rendering on or off. Works with resolutions that have both LoDPI and HiDPI alternatives. Bool value (`on` or `off`) is accepted. Device (display) specific feature.
@@ -209,7 +212,7 @@ Parameters affect how an operation is carried out. Some parameters can be mixed 
 - `connected` - Connects or disconnects a display or virtual screen. For displays, connection management capable connection and Pro is required. Bool value (`on` or `off`) is accepted. Device (display) specific feature.
 - `autoBrightness` - Turns auto brightness on or off. Requires an Apple display. Bool value (`on` or `off`) is accepted. Device (display) specific feature.
 - `notch` - Turns the Apple Liquid Retina Display "ears" and "notch" area on or off. Requires a compatible display and works with certain resolutions only that have notched and notchless alternatives. Pro feature. Bool value (`on` or `off`) is accepted. Device (display) specific feature.
-- `main` - Sets a display as a main display (unsetting is only possible by designating an other display as main) or get its main status. Bool value (`on` or `off`) is accepted. Device (display) specific feature.
+- `main` - Sets a display as a main display (unsetting is only possible by designating another display as main) or get its main status. Bool value (`on` or `off`) is accepted. Device (display) specific feature.
 - `gpuDithering` - GPU dithering. Bool value (`on` or `off`) is accepted. Device (display) specific feature.
 - `inverted` - Invert colors (using color table adjustments). Bool value (`on` or `off`) is accepted. Device (display) specific feature.
 - `suspendImageAdjustments` - Suspend various software image adjustments (except for brightness) for the display. Bool value (`on` or `off`) is accepted. Device (display) specific feature.
@@ -255,6 +258,7 @@ Parameters affect how an operation is carried out. Some parameters can be mixed 
 - `connectionModeListAll` - Lists all available connection modes. Available on Apple Silicon Macs for natively connected displays. Use with the `get` operation. Information retrieval feature. Device (display) specific feature.
 - `connectionModeList` - Lists available connection modes matching current mode (in terms of resolution, refresh rate, HDR state). Available on Apple Silicon Macs for natively connected displays. Use with the `get` operation. Information retrieval feature. Device (display) specific feature.
 - `refreshRateList` - Lists available refresh rate and VRR state options matching current display mode (in terms of resolution, HDR state), including unexposed (NTSC) timings on Apple Silicon. Use with the `get` operation. Information retrieval feature. Device (display) specific feature.
+- `remoteKeyList` - List known remote key codes if supported by the device. Use `specifier` to specify the controller if multiple controllers support virtual remotes. Information retrieval feature. Device (display) specific feature.
 - `enabled` - Enable or disable a display group. Bool value (`on` or `off`) is accepted. Display group management feature.
 - `active` - Get the activation status of a display group. Bool value (`on` or `off`) is accepted. Display group management feature. Information retrieval feature.
 - `activationPolicy` - Display group activation policy. Possible values: `always`, `allMembersPresent`, `anyMembersPresent`, `anyTwoMembersPresent`, `anySyncSourceWithTargetMembersPresent`. Specific values must be provided. Display group management feature.
@@ -262,6 +266,7 @@ Parameters affect how an operation is carried out. Some parameters can be mixed 
 - `layoutProtection` - Display group layout protection. Bool value (`on` or `off`) is accepted. Display group management feature.
 - `uiScaleMatching` - Display group UI scale matching. Bool value (`on` or `off`) is accepted. Display group management feature.
 - `nightShiftValue` - Specifies Night Shift value. Pro feature. A contiguous range of values are accepted. Not a device (display) specific feature.
+- `ambientLight` - Returns the current ambinet light level. Use with get. Pro feature. A contiguous range of values are accepted. Not a device (display) specific feature.
 - `nightShift` - Turns Night Shift on or off. Pro feature. Bool value (`on` or `off`) is accepted. Not a device (display) specific feature.
 - `trueTone` - Turns True Tone on or off. Pro feature. Bool value (`on` or `off`) is accepted. Not a device (display) specific feature.
 - `darkMode` - Turns Dark Mode on or off. Pro feature. Bool value (`on` or `off`) is accepted. Not a device (display) specific feature.
@@ -327,22 +332,6 @@ Parameters affect how an operation is carried out. Some parameters can be mixed 
 - `targetOriginalName` - Identify a target device using its name in BetterDisplay. Used by the following: `moveTo`, `mirror`, `stream`, `pip`, `videoFilterWindow`.
 - `targetOriginalNameLike` - Identify a target device using a part of its name in BetterDisplay (case insensitive). Used by the following: `moveTo`, `mirror`, `stream`, `pip`, `videoFilterWindow`.
 - `targetSelf` - Can be used to initiate the self-stream with video filters feature for streams. Used by the following: `stream`.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 
