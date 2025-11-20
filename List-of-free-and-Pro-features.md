@@ -21,6 +21,10 @@ Please note that this comparison is only meant to give you a big picture, does n
 | Software dimming (overlay) | :free: | :free: | |
 | Combined dimming | :free: | :free: | |
 | Dimming to black | :free: | :free: | |
+| LG webOS TV control | :free: | | |
+| Samsung Tizen TV control | :free: | | |
+| Philips Android TV control | :free: | | |
+| Yamaha AVR control | :free: | | |
 | DDC support for most Macs | :free: | :free: | :free: |
 | DDC via the M1/M2 built-in HDMI | :free: | | |
 | DDC for Intel 2018 mini built-in HDMI | :free: | | |
