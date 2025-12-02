@@ -1,12 +1,3 @@
-<div align="center">
-<table align="center"><tr><td align="center">
-<b>🎉 Cyber Monday Sale LIVE - <b>33%-off</b> code: <code>BFCM2025</code></b><br/>
-<sub>
-Ends Today • Don’t miss out!
-</sub>
-</td></tr></table>
-</div>
-
 Support app development and get extra features by purchasing a BetterDisplay Pro license at <b>[betterdisplay.pro/buy](https://betterdisplay.pro/buy)</b>.
 
 With a Pro license, you’ll get full access to the current main version of the app (and all previous versions if needed for compatibility). Your purchase also includes at least one year of free updates — including any major upgrades released during that time. Best of all, the Pro license is perpetual (not a subscription), so the versions you unlock are yours to keep and use.
