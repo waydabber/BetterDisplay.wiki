@@ -1,7 +1,7 @@
 BetterDisplay provides various app integration options.
 
 > [!NOTE] 
-> The article reflects app version v4.1.0
+> The article reflects app version v4.1.1
 
 > [!WARNING] 
 > Some of the features described in this entry require a [[Pro license|Getting a Pro License]].
@@ -31,7 +31,6 @@ As of app version v3.5.3, control integration (scripted or networked control of 
 
 
 
-BetterDisplay Version 4.1.0 Pre-Release Build 46906 - Integration Help
 
 ## General overview and syntax
 
@@ -332,6 +331,8 @@ Parameters affect how an operation is carried out. Some parameters can be mixed 
 - `targetOriginalName` - Identify a target device using its name in BetterDisplay. Used by the following: `moveTo`, `mirror`, `stream`, `pip`, `videoFilterWindow`.
 - `targetOriginalNameLike` - Identify a target device using a part of its name in BetterDisplay (case insensitive). Used by the following: `moveTo`, `mirror`, `stream`, `pip`, `videoFilterWindow`.
 - `targetSelf` - Can be used to initiate the self-stream with video filters feature for streams. Used by the following: `stream`.
+
+
 
 
 
