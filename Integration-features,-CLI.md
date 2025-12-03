@@ -591,15 +591,19 @@ The app supports the macOS Shortcuts apps via the App Intents framework as well.
 
 ## Some additional unexposed app settings reachable via terminal commands
 
-`defaults write pro.betterdisplay.BetterDisplayDEV pipShowResizePercent NO`
+`defaults write pro.betterdisplay.BetterDisplay pipShowResizePercent NO`
 
 Hide PIP window resize percentage information - https://github.com/waydabber/BetterDisplay/issues/3870
 
-`defaults write pro.betterdisplay.BetterDisplayDEV pipAutoWarp YES`
+`defaults write pro.betterdisplay.BetterDisplay pipAutoWarp YES`
+
+Let the app activate with all valid licenses
+
+`defaults write pro.betterdisplay.BetterDisplay disallowActivationWithOutdatedLicense NO`
 
 Enable PIP mouse cursor auto-warp - https://github.com/waydabber/BetterDisplay/issues/3569
 
-`defaults write pro.betterdisplay.BetterDisplayDEV screenStreamAutoWarp YES`
+`defaults write pro.betterdisplay.BetterDisplay screenStreamAutoWarp YES`
 
 Enable screen stream mouse cursor auto-warp - https://github.com/waydabber/BetterDisplay/issues/3569
 
