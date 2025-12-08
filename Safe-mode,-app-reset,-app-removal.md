@@ -33,7 +33,7 @@ Or for version 1.x:
 
 This reset will not remove license files, so you don't have to activate the app again.
 
-## Reset display system settings from the app from the app
+## Reset display system settings from the app
 
 The following feature is available in v3.5.3 and later. Requires reboot.
 
