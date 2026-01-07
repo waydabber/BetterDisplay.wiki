@@ -506,7 +506,7 @@ https://github.com/waydabber/betterdisplaycli
 
 ## OSD notification dispatch integration
 
-BetterDisplay can send notifications to third party applications that can then use this information to present an alternate OSD GUI for the app. Such a feature is implemented in [MediaMate](https://wouter01.github.io/MediaMate/) from version 3.0 and newer.
+BetterDisplay can send notifications to third party applications that can then use this information to present an alternate OSD GUI for the app. Such a feature is implemented in [MediaMate](https://wouter01.github.io/MediaMate/), [DynamicLakePro](https://www.dynamiclake.com) from version 3.0 and newer.
 
 The feature must be enabled under Settings > Application > Integration to work:
 
