@@ -74,7 +74,7 @@ Please note that this comparison is only meant to give you a big picture, does n
 | Prevent sleep while connected for display | :moneybag: | | |
 | macOS Shortcuts app (App Intents) | :free: | | |
 | HTTP, custom URL scheme | :free: | | |
-| [MediaMate](https://wouter01.github.io/MediaMate/) integration | :moneybag: | | |
+| External HUD/notch app integration | :free: | | |
 | Custom display groups | :moneybag: | | |
 | Basic brightness syncing | :free: | :free: | |
 | Advanced brightness & image adjustments syncing | :moneybag: | | |
