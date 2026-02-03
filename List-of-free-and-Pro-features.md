@@ -34,6 +34,7 @@ Please note that this comparison is only meant to give you a big picture, does n
 | DDC input customization | :free: | | |
 | DDC power control | :free: | | :free: | | :free: |
 | DDC capabilities and auto-config | :free: | | | | |
+| DDC and color control for DisplayLink | :free: | | | | |
 | Control integration | :free: | | | | |
 | Custom integration & DDC controls | :moneybag: | | | | |
 | Custom scaled resolution editing | :free: | | |
