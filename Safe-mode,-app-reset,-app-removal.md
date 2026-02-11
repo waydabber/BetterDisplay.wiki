@@ -48,7 +48,7 @@ You can reset BetterDisplay and all associated settings and system changes and r
 
 `defaults delete pro.betterdisplay.BetterDisplay`
 
-(or: `defaults delete me.waydabber.BetterDummy` for v1.x or)
+(or: `defaults delete me.waydabber.BetterDummy` for v1.x)
 
 3. Navigate to your computer's `/Library/Preferences` folder in Finder and remove the file `com.apple.windowserver.displays.plist` - or enter the following command:
 
