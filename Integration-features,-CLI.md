@@ -1,7 +1,7 @@
 BetterDisplay provides various app integration options.
 
 > [!NOTE] 
-> The article reflects app version v4.1.1
+> The article reflects app version v4.1.5
 
 > [!WARNING] 
 > Some of the features described in this entry require a [[Pro license|Getting a Pro License]].
@@ -233,7 +233,6 @@ Parameters affect how an operation is carried out. Some parameters can be mixed 
 - `hardwareFactoryReset` - Reset factory settings for a display. Requires a DDC compatible external display that supports this feature. No value must be specified. Device (display) specific feature.
 - `resetColorAdjustments` - Reset software color adjustments. Requires a display with color table manipulation support. No value must be specified. Device (display) specific feature.
 - `reinitialize` - Reinitialize display connection and reload custom configuration. Works with natively connected displays with EDID. No value must be specified. Device (display) specific feature.
-- `resetVMM7100` - Reset VMM7100 HDMI adapter if present. No value must be specified. Not a device (display) specific feature.
 - `colorProfileReset` - Reset color profile to factory setting for a display. No value must be specified. Device (display) specific feature.
 - `xdrPresetReset` - Reset Apple Display Preset to factory setting for a display. No value must be specified. Device (display) specific feature.
 - `standardFramebuffer` - Set framebuffer color mapping to normal. No value must be specified. Device (display) specific feature.
@@ -279,6 +278,8 @@ Parameters affect how an operation is carried out. Some parameters can be mixed 
 - `reconfigure` - Redetect/reconfigure displays. No value must be specified. Not a device (display) specific feature.
 - `disconnectAllButMain` - Disconnects all displays except the current main display. Pro feature. No value must be specified. Not a device (display) specific feature.
 - `connectAllDisplays` - Connects all displays (even unlisted ones). Pro feature. No value must be specified. Not a device (display) specific feature.
+- `swapIdenticalDisplays` - Swap identical displays. Pro feature. No value must be specified. Not a device (display) specific feature.
+- `resetVMM7100` - Reset VMM7100 HDMI adapter if present. No value must be specified. Not a device (display) specific feature.
 - `restartApp` - Restart app. No value must be specified. Not a device (display) specific feature.
 - `sidecarList` - List Sidecar display names and UUIDs. Information retrieval feature. Not a device (display) specific feature.
 - `sidecarConnected` - Connect a Sidecar display specify Sidecar display's name or UUID using `specifier` Bool value (`on` or `off`) is accepted. Not a device (display) specific feature.
@@ -331,6 +332,8 @@ Parameters affect how an operation is carried out. Some parameters can be mixed 
 - `targetOriginalName` - Identify a target device using its name in BetterDisplay. Used by the following: `moveTo`, `mirror`, `stream`, `pip`, `videoFilterWindow`.
 - `targetOriginalNameLike` - Identify a target device using a part of its name in BetterDisplay (case insensitive). Used by the following: `moveTo`, `mirror`, `stream`, `pip`, `videoFilterWindow`.
 - `targetSelf` - Can be used to initiate the self-stream with video filters feature for streams. Used by the following: `stream`.
+
+
 
 
 
