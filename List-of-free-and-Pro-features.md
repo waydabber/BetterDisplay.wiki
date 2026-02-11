@@ -8,8 +8,6 @@ Please note that this comparison is only meant to give you a big picture, does n
 | --- | :-: | :-: | :-: |
 | Easy to use GUI | :free: | :free: | |
 | Multi-method brightness control | :free: | :free: | |
-| Native XDR brightness upscaling (Apple Silicon) | :moneybag: | | |
-| Native XDR brightness upscaling nits counter | :moneybag: | | |
 | Color table XDR/HDR brightness upscaling (Apple Silicon) | :moneybag: | | |
 | Metal XDR/HDR brightness upscaling (Apple Silicon, Intel) | :moneybag: | | |
 | Native brightness and volume keys | :free: | :free: | |
