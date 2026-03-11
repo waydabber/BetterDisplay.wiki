@@ -1,7 +1,7 @@
 BetterDisplay provides various app integration options.
 
 > [!NOTE] 
-> The article reflects app version v4.1.5
+> The article reflects app version v4.2.2
 
 > [!WARNING] 
 > Some of the features described in this entry require a [[Pro license|Getting a Pro License]].
@@ -31,6 +31,8 @@ As of app version v3.5.3, control integration (scripted or networked control of 
 
 
 
+
+BetterDisplay Version 4.2.2 Build 48115 - Integration Help
 
 ## General overview and syntax
 
@@ -165,6 +167,9 @@ Parameters affect how an operation is carried out. Some parameters can be mixed 
 - `quantization` - Software color quantization. Works on displays with color table manipulation support. Pro feature. A contiguous range of values are accepted. Device (display) specific feature.
 - `contrast` - Software contrast. Works on displays with color table manipulation support. A contiguous range of values are accepted. Device (display) specific feature.
 - `underscan` - Underscan. Works on displays with backling framebuffers that have underscan control support. A contiguous range of values are accepted. Device (display) specific feature.
+- `gaussianBlur` - Software gaussian blur. Works on displays with compositor filter configured. Pro feature. A contiguous range of values are accepted. Device (display) specific feature.
+- `saturation` - Software saturation. Works on displays with compositor filter configured. Pro feature. A contiguous range of values are accepted. Device (display) specific feature.
+- `hue` - Software color quantization. Works on displays with compositor filter configured. Pro feature. A contiguous range of values are accepted. Device (display) specific feature.
 - `ddc` - Sends a direct DDC command to the display. Requires a natively connected display with DDC enabled. Specify `set` and `get` for DDC write and read. Use the `vcp` parameter to specify the DDC control code. Use `value` to provide value for a `set` operation. Specific values must be provided. Device (display) specific feature.
 - `ddcAlt` - Sends a direct DDC command to the display using an alternate addressing (mostly used by some LG displays to control input source). Requires a natively connected display with DDC enabled. Use the `vcp` parameter to specify the DDC control code. Use `value` to provide value for a `set` or `feed` operation. Specific values must be provided. Device (display) specific feature.
 - `control` - Invokes a custom (or predefined) control by its CLI designation. Use the `specifier` parameter to specify the (custom) control name. Use `value` to provide value (if relevant) for a `set` operation. A contiguous range of values are accepted. Bool value (`on` or `off`) is accepted. No value must be specified. Device (display) specific feature.
@@ -202,6 +207,7 @@ Parameters affect how an operation is carried out. Some parameters can be mixed 
 - `sendRemoteKey` - Send device remote key event if supported by the device. Use `specifier` to specify the controller if multiple controllers support virtual remotes. Specific values must be provided. Device (display) specific feature. No value must be specified.
 - `sendRemoteKeyPress` - Send device remote key press event if supported by the device. Use `specifier` to specify the controller if multiple controllers support virtual remotes. Specific values must be provided. Device (display) specific feature. No value must be specified.
 - `sendRemoteKeyRelease` - Send device remote key release event if supported by the device. Use `specifier` to specify the controller if multiple controllers support virtual remotes. Specific values must be provided. Device (display) specific feature. No value must be specified.
+- `changeInputSource` - Switch input source on the device. Use `specifier` to specify the controller if multiple controllers support input source change. Specific values must be provided. Device (display) specific feature. No value must be specified.
 - `mute` - Display mute. Works on devices with volume control (DDC volume and optionally DDC mute). Bool value (`on` or `off`) is accepted. Device (display) specific feature.
 - `hardwareBacklight` - Turns Hardware backlight on or off. Works on displays with backlight technology and proper DDC support. Bool value (`on` or `off`) is accepted. Device (display) specific feature.
 - `hiDPI` - Turns HiDPI rendering on or off. Works with resolutions that have both LoDPI and HiDPI alternatives. Bool value (`on` or `off`) is accepted. Device (display) specific feature.
@@ -257,6 +263,8 @@ Parameters affect how an operation is carried out. Some parameters can be mixed 
 - `connectionModeList` - Lists available connection modes matching current mode (in terms of resolution, refresh rate, HDR state). Available on Apple Silicon Macs for natively connected displays. Use with the `get` operation. Information retrieval feature. Device (display) specific feature.
 - `refreshRateList` - Lists available refresh rate and VRR state options matching current display mode (in terms of resolution, HDR state), including unexposed (NTSC) timings on Apple Silicon. Use with the `get` operation. Information retrieval feature. Device (display) specific feature.
 - `remoteKeyList` - List known remote key codes if supported by the device. Use `specifier` to specify the controller if multiple controllers support virtual remotes. Information retrieval feature. Device (display) specific feature.
+- `inputSourceList` - List input sources if the device supports input source change. Use `specifier` to specify the controller if multiple controllers support virtual remotes. Use the `changeInputSource` command to switch to an input source. Information retrieval feature. Device (display) specific feature.
+- `configuredControllerList` - Lists the configured controllers for a device. Controller names can be used with `specifier` for certain operations to specify the controller when the operation is supported by multiple controllers. Information retrieval feature. Device (display) specific feature.
 - `enabled` - Enable or disable a display group. Bool value (`on` or `off`) is accepted. Display group management feature.
 - `active` - Get the activation status of a display group. Bool value (`on` or `off`) is accepted. Display group management feature. Information retrieval feature.
 - `activationPolicy` - Display group activation policy. Possible values: `always`, `allMembersPresent`, `anyMembersPresent`, `anyTwoMembersPresent`, `anySyncSourceWithTargetMembersPresent`. Specific values must be provided. Display group management feature.
@@ -332,9 +340,6 @@ Parameters affect how an operation is carried out. Some parameters can be mixed 
 - `targetOriginalName` - Identify a target device using its name in BetterDisplay. Used by the following: `moveTo`, `mirror`, `stream`, `pip`, `videoFilterWindow`.
 - `targetOriginalNameLike` - Identify a target device using a part of its name in BetterDisplay (case insensitive). Used by the following: `moveTo`, `mirror`, `stream`, `pip`, `videoFilterWindow`.
 - `targetSelf` - Can be used to initiate the self-stream with video filters feature for streams. Used by the following: `stream`.
-
-
-
 
 
 
@@ -461,7 +466,7 @@ The following Swift struct defines the JSON data structure that a notification s
 
 The notification about the request must be sent with the following notification name:
 
-`com.betterdisplay.BetterDisplay.request`
+`pro.betterdisplay.BetterDisplay.request`
 
 #### Example code
 
@@ -472,7 +477,7 @@ let integrationNotificationRequestData = IntegrationNotificationRequestData(uuid
 do {
  let encodedIntegrationNotificationRequestData = try JSONEncoder().encode(integrationNotificationRequestData)
  if let encodedIntegrationNotificationRequestDataString = String(data: encodedIntegrationNotificationRequestData, encoding: .utf8) {
-  DistributedNotificationCenter.default().postNotificationName("com.betterdisplay.BetterDisplay.request", object: encodedIntegrationNotificationRequestDataString, userInfo: nil, deliverImmediately: true)
+  DistributedNotificationCenter.default().postNotificationName("pro.betterdisplay.BetterDisplay.request", object: encodedIntegrationNotificationRequestDataString, userInfo: nil, deliverImmediately: true)
  }
 } catch {}
 ```
@@ -499,7 +504,7 @@ All fields are optional.
 
 BetterDisplay sends the response with the following notification name:
 
-`com.betterdisplay.BetterDisplay.response`
+`pro.betterdisplay.BetterDisplay.response`
 
 ### `betterdisplaycli` code
 
@@ -574,7 +579,7 @@ ControlTarget can have the following values as of now. This info helps the prese
 Getting the notification is simple. Just add somewhere an observer:
 
 ```swift
-  DistributedNotificationCenter.default.addObserver(self, selector: #selector(osdNotificationBetterDisplay), name: .init("com.betterdisplay.BetterDisplay.osd"), object: nil)
+  DistributedNotificationCenter.default.addObserver(self, selector: #selector(osdNotificationBetterDisplay), name: .init("pro.betterdisplay.BetterDisplay.osd"), object: nil)
 
   @objc func integrationOsdNotification(notification: NSNotification) {
     guard let notificationString = notification.object as? String else {
@@ -588,6 +593,8 @@ Getting the notification is simple. Just add somewhere an observer:
 ```
 
 Some additional considerations: https://github.com/waydabber/BetterDisplay/issues/2532#issuecomment-1921127320
+
+Please note that app versions prior to v4.2.2 used `com.betterdisplay.BetterDisplay` as DNC prefix. Versions after v4.2.2 prefer `pro.betterdisplay.BetterDisplay` but can still receive commands using the old prefix and send OSD notifications using the old prefix.
 
 ## App Intents support (macOS Shortcuts)
 
