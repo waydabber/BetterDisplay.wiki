@@ -506,13 +506,28 @@ BetterDisplay sends the response with the following notification name:
 
 `pro.betterdisplay.BetterDisplay.response`
 
-### `betterdisplaycli` code
+### Legacy DNC prefix compatibility
+
+Please note that app versions prior to v4.2.1 used `com.betterdisplay.BetterDisplay` as DNC prefix. Versions after v4.2.2 prefer `pro.betterdisplay.BetterDisplay` but can still receive commands using the old prefix and send OSD notifications using the old prefix.
+
+### App launch and shutdown DNC notifications
+
+Starting from app version v4.2.1, the app sends the following DNC notifications on startup and quit:
+
+- on startup: `pro.betterdisplay.BetterDisplay.launched`
+- on (orderly) quit: `pro.betterdisplay.BetterDisplay.terminated`
+
+No notification is be sent in case of an unexpected quit. The contents of the notifications are irrelevant and not-defined. Launch notification is only sent if integration is enabled (this is the default). The launch notification is sent only after completing the app completes initial self- and device configuration and the app is ready for normal operation.
+
+(note: there are no legacy prefix `com.betterdisplay…` equivalents for these notifications).
+
+### Example `betterdisplaycli` code
 
 Check out `betterdisplaycli` which serves as a simple CLI tool for BetterDisplay and its code also demonstrates how to integrate your app using notification dispatch:
 
 https://github.com/waydabber/betterdisplaycli
 
-## OSD notification dispatch integration
+## OSD notification dispatch integration using DNC
 
 BetterDisplay can send notifications to third party applications that can then use this information to present an alternate OSD GUI for the app. Such a feature is implemented in [MediaMate](https://wouter01.github.io/MediaMate/), [DynamicLakePro](https://www.dynamiclake.com) from version 3.0 and newer.
 
@@ -593,21 +608,6 @@ Getting the notification is simple. Just add somewhere an observer:
 ```
 
 Some additional considerations: https://github.com/waydabber/BetterDisplay/issues/2532#issuecomment-1921127320
-
-## Legacy DNC prefix compatibility
-
-Please note that app versions prior to v4.2.1 used `com.betterdisplay.BetterDisplay` as DNC prefix. Versions after v4.2.2 prefer `pro.betterdisplay.BetterDisplay` but can still receive commands using the old prefix and send OSD notifications using the old prefix.
-
-## App launch and shutdown DNC notifications
-
-Starting from app version v4.2.1, the app sends the following DNC notifications on startup and quit:
-
-- on startup: `pro.betterdisplay.BetterDisplay.launched`
-- on (orderly) quit: `pro.betterdisplay.BetterDisplay.terminated`
-
-No notification is be sent in case of an unexpected quit. The contents of the notifications are irrelevant and not-defined. Launch notification is only sent if integration is enabled (this is the default). The launch notification is sent only after completing the app completes initial self- and device configuration and the app is ready for normal operation.
-
-(note: there are no legacy prefix `com.betterdisplay…` equivalents for these notifications).
 
 ## App Intents support (macOS Shortcuts)
 
