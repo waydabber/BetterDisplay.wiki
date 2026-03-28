@@ -39,7 +39,7 @@ Currency and tax level vary by location. You can customize your location during 
 
 ### Purchasing multiple licenses
 
-If you want to purchase multiple licenses, you can do so by specifying the number of licenses using the web based checkout process at <b>[betterdisplay.pro/buy](https://betterdisplay.pro/buy)</b>.
+If you want to purchase multiple licenses, you can do so by specifying the number of licenses using the web based checkout process at <b>[betterdisplay.pro](https://betterdisplay.pro)</b>.
 
 After successfully completing the checkout process, Paddle will send you an email with the license codes specified during checkout.
 
