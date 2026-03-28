@@ -3,7 +3,7 @@ Support app development and get extra features by purchasing a BetterDisplay Pro
 With a Pro license, you’ll get full access to the current main version of the app (and all previous versions if needed for compatibility). Your purchase also includes at least one year of free updates — including any major upgrades released during that time. Best of all, the Pro license is perpetual (not a subscription), so the versions you unlock are yours to keep and use.
 
 <div align="center">
-<a href="https://betterdisplay.pro"><img width="530" src="https://github.com/waydabber/BetterDisplay/assets/37590873/6a732657-1e72-4b98-91e6-7a56abb716d3"></a>
+<a href="https://betterdisplay.pro/#buy"><img width="530" src="https://github.com/waydabber/BetterDisplay/assets/37590873/6a732657-1e72-4b98-91e6-7a56abb716d3"></a>
 </div>
 
 You can also purchase Pro directly in the app - just navigate to `Settings` (gear icon) > `Pro` and click on `Buy BetterDisplay Pro` and follow the checkout instructions:
@@ -21,7 +21,7 @@ You can use the following payment options with in-app purchase:
 - **Credit/debit card**
 - **PayPal**
 
-The following additional options are available at <b>[betterdisplay.pro/buy](https://betterdisplay.pro/buy)</b>:
+Various other payment options are available at <b>[betterdisplay.pro](https://betterdisplay.pro)</b>, including:
 
 - **Apple Pay** (requires Safari, not available in-app)
 - **Google Pay** (requires Google Chrome, not available in-app)
@@ -31,7 +31,7 @@ The price of the Pro license varies slightly by currency and applicable local ta
 
 ### Academic/student discount
 
-A 25% (calculated for USD checkout, percentage might slightly vary for other currencies) student discount is available for [studentappcentre.com](https://www.studentappcentre.com/App/BetterDisplay) premium members. A 7 day free membership is available for new subscribers (student/academic verification required) at studentappcentre.com during which one can get the discounted coupon code for the app (keeping the studentappcentre.com subscription after 7 days is optional).
+A 25% student discount is available for [studentappcentre.com](https://www.studentappcentre.com/App/BetterDisplay) premium members. A 7 day free membership is available for new subscribers (student/academic verification required) at studentappcentre.com during which one can get the discounted coupon code for the app (keeping the studentappcentre.com subscription after 7 days is optional).
 
 ### Specifying currency, tax amount, VAT number and business details
 
