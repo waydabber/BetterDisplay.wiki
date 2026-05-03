@@ -638,3 +638,7 @@ Disable the mouse halo (dashed circle) on screen stream targets - https://github
 `defaults write pro.betterdisplay.BetterDisplay sliderRevealAnimation YES`
 
 Animate app menu sliders when they appear - https://github.com/waydabber/BetterDisplay/issues/4761
+
+`defaults write pro.betterdisplay.BetterDisplay disablePreventSystemSleep YES`
+
+Disable system sleep prevention on EDID operations.
