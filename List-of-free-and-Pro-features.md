@@ -10,11 +10,13 @@ Please note that this comparison is only meant to give you a big picture, does n
 | Multi-method brightness control | :free: | :free: | |
 | Color table XDR/HDR brightness upscaling (Apple Silicon) | :moneybag: | | |
 | Metal XDR/HDR brightness upscaling (Apple Silicon, Intel) | :moneybag: | | |
+| Direct XDR brightness upscaling (Apple Silicon, macOS 26.3+) | :moneybag: | | |
+| Native XDR brightness upscaling (Apple Silicon, up to macOS 26.2) | :moneybag: | | |
 | Native brightness and volume keys | :free: | :free: | |
 | Basic custom keyboard shortcuts | :free: | :free: | |
 | Advanced custom keyboard shortcuts | :moneybag: | | |
-| Basic native OSD support | :free: | :free: | |
-| Combined native OSD support | :free: | :free: | |
+| Native or native-looking OSD (depending on OS version) | : free: | :free: | |
+| OSD nits output | :moneybag: | :free: | |
 | Software dimming (color table) | :free: | :free: | |
 | Software dimming (overlay) | :free: | :free: | |
 | Combined dimming | :free: | :free: | |
@@ -44,6 +46,7 @@ Please note that this comparison is only meant to give you a big picture, does n
 | Virtual screen creation | :free: | | |
 | Virtual screen association | :free: | | |
 | Custom virtual screens | :moneybag: | | |
+| HDR virtual screens | :moneybag: | | |
 | Display mode selector menu | :free: | | |
 | Refresh rate selector menu | :free: | | |
 | Unexposed & NTSC refresh rates for Apple Silicon | :free: | | |
@@ -69,6 +72,7 @@ Please note that this comparison is only meant to give you a big picture, does n
 | EDID override (Intel) | :moneybag: | | |
 | Color profile selector | :free: | | | :moneybag: | | |
 | SDR/HDR color profile auto-switch | :moneybag: | | |
+| Forced-HDR mode to unlock resolution limitations | :moneybag: | | |
 | Command Line Integration | :free: | | :free: |
 | Prevent sleep while connected for display | :moneybag: | | |
 | macOS Shortcuts app (App Intents) | :free: | | |
@@ -77,6 +81,7 @@ Please note that this comparison is only meant to give you a big picture, does n
 | Custom display groups | :moneybag: | | |
 | Basic brightness syncing | :free: | :free: | |
 | Advanced brightness & image adjustments syncing | :moneybag: | | |
+| Nits-based normalized brightness syncing | :moneybag: | | |
 | Resolution syncing / UI scale matching | :moneybag: | | |
 | Advanced layout management | :moneybag: | | |
 | Open source | | ✅ | ✅ |
