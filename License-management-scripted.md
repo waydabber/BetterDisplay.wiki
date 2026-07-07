@@ -1,7 +1,4 @@
-Activating and deactivating licenses via command line comes handy in a corporate environment using automated license management solutions.
-
-> [!WARNING]
-> License management CLI features are not accessible by using `betterdisplaycli`, you need to use the app binary itself!
+BetterDisplay Pro supports both manual installation and automated/managed deployment workflows. For corporate environments, license activation and deactivation can be performed non-interactively via command-line scripting, which can be incorporated into MDM/Jamf/Kandji/Intune-style deployment workflows or similar macOS management tools.
 
 ## CLI license management features
 
