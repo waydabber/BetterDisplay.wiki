@@ -1,13 +1,7 @@
 Activating and deactivating licenses via command line comes handy in a corporate environment using automated license management solutions.
 
-> [!NOTE]
-> The article reflects app version v2.3.0
-
 > [!WARNING]
 > License management CLI features are not accessible by using `betterdisplaycli`, you need to use the app binary itself!
-
-> [!WARNING]
-> Prior to app version v3.x always **use absolute path** to access the app binary. Using a relative path with v2.x versions will result in no response and may also instantly deactivate the local copy.
 
 ## CLI license management features
 
@@ -33,7 +27,7 @@ When the app is already activated, the license key can be omitted (the output wi
 
 `/Applications/BetterDisplay.app/Contents/MacOS/BetterDisplay manageLicense -activationsJSON -key=<license key>`
 
-Prior to app version v3.3.1 you can use this command to get the info in a legacy structure (retained for compatibility after v3.3.1):
+Use the following command to get the info in a legacy structure (retained for compatibility after app version v3.3.1):
 
 `/Applications/BetterDisplay.app/Contents/MacOS/BetterDisplay manageLicense -activations`
 
