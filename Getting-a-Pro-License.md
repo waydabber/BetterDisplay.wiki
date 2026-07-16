@@ -77,13 +77,12 @@ For more information on licensing, trial, prices and refund, please read the [Li
 
 ## Licenses and BetterDisplay app versions
 
-- Any Pro purchase (either at https://betterdisplay.pro or through in-app purchase using any version of the app) is considered a v4.x purchase since July 15, 2025.
-- Pro access for app version v2.x is a free upgrade for users who purchased v1.x Pro.
-- Pro access for app version v3.x is a free upgrade for users who purchased v2.x Pro.
-- Pro access for app version v4.x is a free upgrade for users who purchased v3.x Pro.
-- Users who purchased Pro before the first v2.x preview release date (June 14, 2023) must purchase a new license to use v3.x.
-- Users who purchased Pro before the first v3.x preview release date (July 15, 2024) must purchase a new license to use v4.x.
-- Licenses purchased for v2.x, v3.x or v4.x can be used to activate all older versions (downgrades are supported for compatibility purposes).
+A Pro license purchase covers the current major app version, all previous app versions (downgrade for compatibility purposes) + at least one year of free updates, including a major version upgrade.
+
+- Pro for v5.x is a free upgrade for users who purchased Pro after January 1, 2025 (all v4.x and some v3.x Pro purchases).
+- Pro for v4.x is a free upgrade for users who purchased Pro after July 15, 2024 (all v3.x purchases).
+- Pro for v3.x is a free upgrade for users who purchased Pro after June 14, 2023 (all v2.x purchases) 
+- Pro for v2.x is a free upgrade for all users.
 
 ## Transferring a license to a new computer
 
@@ -93,7 +92,7 @@ When you transfer to a computer, it is best to deactivate the license on the old
 <img width="600" alt="Screenshot 2023-08-20 at 16 05 10" src="https://github.com/waydabber/BetterDisplay/assets/37590873/1c71cd48-27d9-4622-8cac-9b981192da4a">
 </div>
 
-If the license was not deactivated before using Migration Assistant to transfer user settings, the Paddle license file is carried over from the old Mac to the new one. However, since the hardware identifiers changed, the license will not work on the new Mac. On the current app versions you'll see a notification about it and you can simply activate your new mac using your license key. If needed, the app will automatically invalidate the old activation even if the previous Mac is no longer available or was wiped.
+If the license was not deactivated before using Migration Assistant to transfer user settings, the Paddle license file is carried over from the old Mac to the new one. However, since the hardware identifiers changed, the license will not work on the new Mac. On the current app versions you'll see a notification about it and you can simply activate your new Mac using your license key. If needed, the app will automatically invalidate the old activation even if the previous Mac is no longer available or was wiped.
 
 > [!NOTE]
 > For older app versions, after using Migration Assistant without deactivating the original license first, you might need to open the activation dialog, disregard the fact that the license key is pre-filled and the app is seemingly activated (while Pro features are unavailable), then hit the `Deactivate` button and then enter the activation details again. If the app cannot be activated due to lack of activation slots and your old computer is no longer available to deactivate the license on it, you can use the app's command line features to invalidate an old activation remotely (see below).
