@@ -1,7 +1,7 @@
 BetterDisplay provides various app integration options.
 
 > [!NOTE] 
-> The article reflects app version v4.4.0
+> The article reflects app version v5.0.5
 
 > [!WARNING] 
 > Some of the features described in this entry require a [[Pro license|Getting a Pro License]].
@@ -90,6 +90,7 @@ The listening port can be customized under Settings. Example uses local access v
 
 With URLs you can use `%20` to substitute for space.
 
+
 ## Operations
 
 Operations define how a command will be interpreted. Some operations can be combined (for example `set` or `toggle` with `get` to both set and get a value.
@@ -102,6 +103,8 @@ Operations define how a command will be interpreted. Some operations can be comb
 - `create` - Create a device. You need to specify `type=VirtualScreen`. You can add other `set` operation parameters to configure the virtual screen or alter its identifiers from default. If an identifier is not provided, the app will provide a default or (if it makes sense) random value.
 - `discard` - Discard a device. Use various device identifiers using identification parameters to narrow the devices you want to discard. Warning: without identifiers, the app will discard all discardable devices without question and any ability to undo - be careful with this!
 - `help` - Provides help about general usage or a specified operation, feature or parameter.
+- `exit` - Closes the console window without producing output. Console only.
+- `clear` - Clears the console window without producing output. Console only.
 
 ## Parameters
 
@@ -167,9 +170,31 @@ Parameters affect how an operation is carried out. Some parameters can be mixed 
 - `gaussianBlur` - Software gaussian blur. Works on displays with compositor filter configured. Pro feature. A contiguous range of values are accepted. Device (display) specific feature.
 - `saturation` - Software saturation. Works on displays with compositor filter configured. Pro feature. A contiguous range of values are accepted. Device (display) specific feature.
 - `hue` - Software color quantization. Works on displays with compositor filter configured. Pro feature. A contiguous range of values are accepted. Device (display) specific feature.
+- `filterHighlight` - Software highlight adjustment. Works on displays with compositor filter configured. Pro feature. A contiguous range of values are accepted. Device (display) specific feature.
+- `filterShadow` - Software shadow adjustment. Works on displays with compositor filter configured. Pro feature. A contiguous range of values are accepted. Device (display) specific feature.
+- `filterVibrance` - Software vibrance adjustment. Works on displays with compositor filter configured. Pro feature. A contiguous range of values are accepted. Device (display) specific feature.
+- `filterSepia` - Software sepia filter. Works on displays with compositor filter configured. Pro feature. A contiguous range of values are accepted. Device (display) specific feature.
+- `filterVignette` - Software vignette filter. Works on displays with compositor filter configured. Pro feature. A contiguous range of values are accepted. Device (display) specific feature.
+- `filterPixellateScale` - Software pixellate filter. Works on displays with compositor filter configured. Pro feature. A contiguous range of values are accepted. Device (display) specific feature.
+- `filterCrystallizeRadius` - Software crystallize filter. Works on displays with compositor filter configured. Pro feature. A contiguous range of values are accepted. Device (display) specific feature.
+- `filterHexagonalPixellate` - Software hexagonal pixellate filter. Works on displays with compositor filter configured. Pro feature. A contiguous range of values are accepted. Device (display) specific feature.
+- `filterPointillize` - Software pointillize filter. Works on displays with compositor filter configured. Pro feature. A contiguous range of values are accepted. Device (display) specific feature.
+- `filterEdges` - Software edges filter. Works on displays with compositor filter configured. Pro feature. A contiguous range of values are accepted. Device (display) specific feature.
+- `filterEdgeWorkRadius` - Software edge work filter. Works on displays with compositor filter configured. Pro feature. A contiguous range of values are accepted. Device (display) specific feature.
+- `filterCMYKHalftone` - Software CMYK halftone filter. Works on displays with compositor filter configured. Pro feature. A contiguous range of values are accepted. Device (display) specific feature.
+- `filterDotScreen` - Software dot screen filter. Works on displays with compositor filter configured. Pro feature. A contiguous range of values are accepted. Device (display) specific feature.
+- `filterHatchedScreen` - Software hatched screen filter. Works on displays with compositor filter configured. Pro feature. A contiguous range of values are accepted. Device (display) specific feature.
+- `filterLineScreen` - Software line screen filter. Works on displays with compositor filter configured. Pro feature. A contiguous range of values are accepted. Device (display) specific feature.
+- `filterNoiseReduction` - Software noise reduction filter. Works on displays with compositor filter configured. Pro feature. A contiguous range of values are accepted. Device (display) specific feature.
+- `filterMotionBlur` - Software motion blur filter. Works on displays with compositor filter configured. Pro feature. A contiguous range of values are accepted. Device (display) specific feature.
+- `filterUnsharpMask` - Software unsharp mask filter. Works on displays with compositor filter configured. Pro feature. A contiguous range of values are accepted. Device (display) specific feature.
+- `filterSharpenLuminance` - Software sharpness filter. Works on displays with compositor filter configured. Pro feature. A contiguous range of values are accepted. Device (display) specific feature.
+- `filterBloomIntensity` - Software bloom filter. Works on displays with compositor filter configured. Pro feature. A contiguous range of values are accepted. Device (display) specific feature.
+- `filterGloomIntensity` - Software gloom filter. Works on displays with compositor filter configured. Pro feature. A contiguous range of values are accepted. Device (display) specific feature.
 - `brightnessNits` - Display brightness in nits. A contiguous range of values are accepted. Device (display) specific feature.
 - `softwareBrightnessNits` - Current software brightness control level in nits (if hardware brightness is taken as 100%). A contiguous range of values are accepted. Device (display) specific feature. Information retrieval feature.
 - `hardwareBrightnessNits` - Current hardware brightness control level in nits according to current hardware and software brightness settings. A contiguous range of values are accepted. Device (display) specific feature. Information retrieval feature.
+- `ambientLight` - Returns the current ambient light level for the display when a supported sensor output method is available. Use with get. Pro feature. A contiguous range of values are accepted. Device (display) specific feature.
 - `ddc` - Sends a direct DDC command to the display. Requires a natively connected display with DDC enabled. Specify `set` and `get` for DDC write and read. Use the `vcp` parameter to specify the DDC control code. Use `value` to provide value for a `set` operation. Specific values must be provided. Device (display) specific feature.
 - `ddcAlt` - Sends a direct DDC command to the display using an alternate addressing (mostly used by some LG displays to control input source). Requires a natively connected display with DDC enabled. Use the `vcp` parameter to specify the DDC control code. Use `value` to provide value for a `set` or `feed` operation. Specific values must be provided. Device (display) specific feature.
 - `control` - Invokes a custom (or predefined) control by its CLI designation. Use the `specifier` parameter to specify the (custom) control name. Use `value` to provide value (if relevant) for a `set` operation. A contiguous range of values are accepted. Bool value (`on` or `off`) is accepted. No value must be specified. Device (display) specific feature.
@@ -202,8 +227,8 @@ Parameters affect how an operation is carried out. Some parameters can be mixed 
 - `colorDepth` - Color depth (typically: 8 or 10 bits per channel). Specific values must be provided. Device (display) specific feature.
 - `placement` - Display placement in the global coordinate space of the display layout (in `XxY` format). Uses logical pixels. Specific values must be provided. Device (display) specific feature.
 - `moveTo` - Move display next to another display in the display layout using direction specifiers. A target display (relative to which the display is moved) must be specified. Specific values must be provided. No value must be specified. Device (display) specific feature. Pro feature. Available values: `topLeftCorner`, `topLeft`, `top`, `topRight`, `topRightCorner`, `leftTop`, `left`, `leftBottom`, `rightTop`, `right`, `rightBottom`, `bottomLeftCorner`, `bottomLeft`, `bottom`, `bottomRight`, `bottomRightCorner`.
-- `framebufferBoolProperty` - Set a boolean framebuffer property. Use `specifier` to specify the framebuffer property name. Bool value (`on` or `off`) is accepted. Device (display) specific feature.
-- `framebufferNumericProperty` - Set a numeric framebuffer property. Use `specifier` to specify the framebuffer property name. Specific values must be provided. Device (display) specific feature.
+- `framebufferBoolProperty` - Set a boolean framebuffer property. Use `specifier` to specify the framebuffer property name. Available on Apple Silicon Macs only. Bool value (`on` or `off`) is accepted. Device (display) specific feature.
+- `framebufferNumericProperty` - Set a numeric framebuffer property. Use `specifier` to specify the framebuffer property name. Available on Apple Silicon Macs only. Specific values must be provided. Device (display) specific feature.
 - `sendRemoteKey` - Send device remote key event if supported by the device. Use `specifier` to specify the controller if multiple controllers support virtual remotes. Specific values must be provided. Device (display) specific feature. No value must be specified.
 - `sendRemoteKeyPress` - Send device remote key press event if supported by the device. Use `specifier` to specify the controller if multiple controllers support virtual remotes. Specific values must be provided. Device (display) specific feature. No value must be specified.
 - `sendRemoteKeyRelease` - Send device remote key release event if supported by the device. Use `specifier` to specify the controller if multiple controllers support virtual remotes. Specific values must be provided. Device (display) specific feature. No value must be specified.
@@ -218,13 +243,19 @@ Parameters affect how an operation is carried out. Some parameters can be mixed 
 - `autoBrightness` - Turns auto brightness on or off. Requires an Apple display. Bool value (`on` or `off`) is accepted. Device (display) specific feature.
 - `notch` - Turns the Apple Liquid Retina Display "ears" and "notch" area on or off. Requires a compatible display and works with certain resolutions only that have notched and notchless alternatives. Pro feature. Bool value (`on` or `off`) is accepted. Device (display) specific feature.
 - `main` - Sets a display as a main display (unsetting is only possible by designating another display as main) or get its main status. Bool value (`on` or `off`) is accepted. Device (display) specific feature.
-- `gpuDithering` - GPU dithering. Bool value (`on` or `off`) is accepted. Device (display) specific feature.
-- `inverted` - Invert colors (using color table adjustments). Bool value (`on` or `off`) is accepted. Device (display) specific feature.
+- `gpuDithering` - GPU dithering. Available on Apple Silicon Macs only. Bool value (`on` or `off`) is accepted. Device (display) specific feature.
+- `inverted` - Invert colors using the available image adjustment controller. Bool value (`on` or `off`) is accepted. Device (display) specific feature.
+- `filterMonochrome` - Software monochrome filter. Works on displays with compositor filter configured. Pro feature. Bool value (`on` or `off`) is accepted. Device (display) specific feature.
+- `filterThermal` - Software thermal filter. Works on displays with compositor filter configured. Pro feature. Bool value (`on` or `off`) is accepted. Device (display) specific feature.
+- `filterXRay` - Software X-Ray filter. Works on displays with compositor filter configured. Pro feature. Bool value (`on` or `off`) is accepted. Device (display) specific feature.
+- `filterMedian` - Software median filter. Works on displays with compositor filter configured. Pro feature. Bool value (`on` or `off`) is accepted. Device (display) specific feature.
+- `filterComic` - Software comic effect filter. Works on displays with compositor filter configured. Pro feature. Bool value (`on` or `off`) is accepted. Device (display) specific feature.
 - `suspendImageAdjustments` - Suspend various software image adjustments (except for brightness) for the display. Bool value (`on` or `off`) is accepted. Device (display) specific feature.
 - `mirror` - Mirror display. One or more target display must be specified. Bool value (`on` or `off`) is accepted. Device (display) specific feature.
 - `stream` - Enable/disable streaming for a display or alter stream settings by providing additional parameters. Use `specifier` to specify the appropriate stream (or omit for the default stream `1`). Bool value (`on` or `off`) is accepted. Device (display) specific feature. Pro feature.
 - `pip` - Enable/disable picture in picture for a specified display or alter PIP settings by providing additional parameters. Use `specifier` to specify the appropriate PIP window (or omit for the default window `1`). Must also be specified (without value) if a stream specific setting is changed. Bool value (`on` or `off`) is accepted. Device (display) specific feature. Pro feature.
 - `videoFilterWindow` - Enable/disable video filter window or alter its settings by providing additional parameters. Use `specifier` to specify the appropriate video filter window (or omit for the default window `1`). Must also be specified (without value) if a stream specific setting is changed. Bool value (`on` or `off`) is accepted. Pro feature.
+- `contentStreamWindow` - Enable/disable selected content streaming or alter its settings by providing additional parameters. Use `specifier` to specify the appropriate selected content stream window (or omit for the default window `1`). Source selection and configuration management are available in the app menu. Must also be specified (without value) if a stream specific setting is changed. Bool value (`on` or `off`) is accepted. Pro feature.
 - `protectResolution` - Enable/disable resolution protection. Setting it to `on` protects current setting. Bool value (`on` or `off`) is accepted. Device (display) specific feature. Pro feature.
 - `protectRefreshRate` - Enable/disable refresh rate protection. Setting it to `on` protects current setting. Bool value (`on` or `off`) is accepted. Device (display) specific feature. Pro feature.
 - `protectHDR` - Enable/disable HDR state protection. Setting it to `on` protects current setting. Bool value (`on` or `off`) is accepted. Device (display) specific feature. Pro feature.
@@ -237,32 +268,33 @@ Parameters affect how an operation is carried out. Some parameters can be mixed 
 - `protectAll` - Enable/disable all protection. Setting it to `on` turns on all protections that can be activated for a display. Bool value (`on` or `off`) is accepted. Device (display) specific feature. Pro feature.
 - `hardwarePowerOff` - Turns a display off. Requires a DDC compatible external display that supports this feature. No value must be specified. Device (display) specific feature.
 - `hardwareFactoryReset` - Reset factory settings for a display. Requires a DDC compatible external display that supports this feature. No value must be specified. Device (display) specific feature.
-- `sendCEC` - Sends an HDMI-CEC command through DisplayPort AUX DPCD CEC tunneling where supported. Use with `perform`, for example `-sendCEC=volumeUp`. The target can be selected with `CECAddress` and defaults to `tv`. Use `volume+X` or `volume-X` to change volume by multiple steps, for example `-sendCEC=volume+5`. Use `-sendCEC=input` or `input:mac` to ask the TV to switch to this Mac's HDMI input, or `input:2` / `input:1.2` / `input:2.0.0.0` to broadcast a specific HDMI-CEC physical address. Device (display) specific feature. Available values: `volumeUp`, `volumeDown`, `mute`, `standby`, `wake`, `input`, `select`, `up`, `down`, `left`, `right`, `rootMenu`, `setupMenu`, `contentsMenu`, `exit`.
-- `resetColorAdjustments` - Reset software color adjustments. Requires a display with color table manipulation support. No value must be specified. Device (display) specific feature.
-- `reinitialize` - Reinitialize display connection and reload custom configuration. Works with natively connected displays with EDID. No value must be specified. Device (display) specific feature.
+- `sendCEC` - Sends an HDMI-CEC command through DisplayPort AUX DPCD CEC tunneling where supported. Use with `perform`, for example `-sendCEC=volumeUp`. The target can be selected with `CECAddress` and defaults to `tv`. Use `volume+X` or `volume-X` to change volume by multiple steps, for example `-sendCEC=volume+5`. Use `-sendCEC=input` or `input:mac` to ask the TV to switch to this Mac's HDMI input, or `input:2` / `input:1.2` / `input:2.0.0.0` to broadcast a specific HDMI-CEC physical address. Available on Apple Silicon Macs only. Device (display) specific feature. Available values: `volumeUp`, `volumeDown`, `mute`, `standby`, `wake`, `input`, `select`, `up`, `down`, `left`, `right`, `rootMenu`, `setupMenu`, `contentsMenu`, `exit`.
+- `resetColorAdjustments` - Reset software image adjustments. No value must be specified. Device (display) specific feature.
+- `reinitialize` - Reinitialize display connection and reload custom configuration. Works with natively connected displays on Apple Silicon Macs. No value must be specified. Device (display) specific feature.
 - `colorProfileReset` - Reset color profile to factory setting for a display. No value must be specified. Device (display) specific feature.
 - `xdrPresetReset` - Reset Apple Display Preset to factory setting for a display. No value must be specified. Device (display) specific feature.
-- `standardFramebuffer` - Set framebuffer color mapping to normal. No value must be specified. Device (display) specific feature.
-- `invertedFramebuffer` - Set framebuffer color mapping to inverted. No value must be specified. Device (display) specific feature.
-- `grayscaleFramebuffer` - Set framebuffer color mapping to grayscale. No value must be specified. Device (display) specific feature.
-- `invertedGrayscaleFramebuffer` - Set framebuffer color mapping to inverted grayscale. No value must be specified. Device (display) specific feature.
-- `customEDID` - Custom EDID binary in Base64 format. Use `set` and `get` to set and retrieve the currently configured data. Specific values must be provided. Device (display) specific feature.
+- `standardFramebuffer` - Set framebuffer color mapping to normal. Available on Apple Silicon Macs only. No value must be specified. Device (display) specific feature.
+- `invertedFramebuffer` - Set framebuffer color mapping to inverted. Available on Apple Silicon Macs only. No value must be specified. Device (display) specific feature.
+- `grayscaleFramebuffer` - Set framebuffer color mapping to grayscale. Available on Apple Silicon Macs only. No value must be specified. Device (display) specific feature.
+- `invertedGrayscaleFramebuffer` - Set framebuffer color mapping to inverted grayscale. Available on Apple Silicon Macs only. No value must be specified. Device (display) specific feature.
+- `customEDID` - Custom EDID binary in Base64 format. Use `set` and `get` to set and retrieve the currently configured data. Volatile custom EDID application is available on Apple Silicon Macs only. Specific values must be provided. Device (display) specific feature.
 - `applyCustomEDID` - Apply custom EDID. use `customEDID` to set the EDID data to be applied. Works on Apple Silicon Macs only. No value must be specified. Device (display) specific feature. Pro feature.
 - `applyFactoryEDID` - Restore the factory EDID. Works on Apple Silicon Macs only. No value must be specified. Device (display) specific feature. Pro feature.
 - `autoApplyCustomEDID` - Configures custom EDID auto-apply. Bool value (`on` or `off`) is accepted. Device (display) specific feature. Pro feature.
 - `i2cEDID` - Reads the display's EDID using I2C. Device (display) specific feature.
 - `osEDID` - Shows the display EDID recorded by the OS. Device (display) specific feature.
 - `EDIDReport` - Gets an Extended Display Identification Data (EDID) report for the display. Use with `get`. Provides decoded display identity, timing, color, CTA extension and raw EDID information. Information retrieval feature. Device (display) specific feature.
-- `rawDPCD` - Dumps raw DisplayPort Configuration Data (DPCD) bytes as a 16-byte-per-line hex dump. Use with `get`. Optional value sets the start address and size, for example `-rawDPCD=0x1000+4K`. Full zero lines are omitted unless `+0` is added, for example `-rawDPCD=+4K+0`. Information retrieval feature. Device (display) specific feature.
-- `DPCDReport` - Gets a DisplayPort Configuration Data (DPCD) report for the display. Use with `get`. Provides decoded DPCD register information, HDMI-CEC tunneling capability information and non-zero raw DPCD blocks. Information retrieval feature. Device (display) specific feature.
-- `CECReport` - Gets an HDMI-CEC report through DisplayPort AUX DPCD CEC tunneling where supported. Use with `get`. Probes basic device information such as power status, physical address, vendor ID and OSD name. Information retrieval feature. Device (display) specific feature.
-- `DSCReport` - Gets a Display Stream Compression (DSC) report for the display. Use with `get`. Provides the current DSC PPS payload and decoded DSC stream fields. Information retrieval feature. Device (display) specific feature.
+- `rawDPCD` - Dumps raw DisplayPort Configuration Data (DPCD) bytes as a 16-byte-per-line hex dump. Use with `get`. Optional value sets the start address and size, for example `-rawDPCD=0x1000+4K`. Full zero lines are omitted unless `+0` is added, for example `-rawDPCD=+4K+0`. Available on Apple Silicon Macs only. Information retrieval feature. Device (display) specific feature.
+- `DPCDReport` - Gets a DisplayPort Configuration Data (DPCD) report for the display. Use with `get`. Provides decoded DPCD register information, HDMI-CEC tunneling capability information and non-zero raw DPCD blocks. Available on Apple Silicon Macs only. Information retrieval feature. Device (display) specific feature.
+- `CECReport` - Gets an HDMI-CEC report through DisplayPort AUX DPCD CEC tunneling where supported. Use with `get`. Probes basic device information such as power status, physical address, vendor ID and OSD name. Available on Apple Silicon Macs only. Information retrieval feature. Device (display) specific feature.
+- `DSCReport` - Gets a Display Stream Compression (DSC) report for the display. Use with `get`. Provides the current DSC PPS payload and decoded DSC stream fields. Available on Apple Silicon Macs only. Information retrieval feature. Device (display) specific feature.
 - `identifier` - Returns the specified identifier's value. Works with `tagID`, `UUID`, `displayID`, `originalName`, `name`, `productName`, `vendor`, `model`, `serial`, `alphanumericSerial`, `yearOfManufacture`, `weekOfManufacture`, `registryLocation`. Use with the `get` operation. Information retrieval feature. Device (display) specific feature.
 - `identifiers` - Lists display, virtual screen and display group identifiers in a JSON structure.  Use with the `get` operation. Information retrieval feature. Device (display) specific feature.
 - `xdrPresetList` - List Apple Display Presets suitable for a display. Use with the `get` operation.  Use with the `get` operation. Information retrieval feature. Device (display) specific feature.
 - `displayModeList` - Lists available display modes. Use with the `get` operation. Information retrieval feature. Device (display) specific feature.
 - `installedColorProfileURLs` - List installed color profiles.  Use with the `get` operation. Information retrieval feature. Not a device (display) specific feature.
 - `displayInformation` - Gets the detailed display information report. Use with `get`. Provides the same text output as the Display Information export. Information retrieval feature. Device (display) specific feature.
+- `appleBrightnessReport` - Gets an Apple brightness report for Apple displays. Use with `get`. Provides useful Apple display brightness data such as brightness capability, brightness state, color adaptation, HDR/EDR and high-brightness boost state when available. Information retrieval feature. Device (display) specific feature.
 - `ddcCapabilities` - Explores DDC capabilities by parsing the DDC capabilities string and attempting to read supported commands. Use with `get`. Provides a brief report. Device (display) specific feature.
 - `ddcCapabilitiesString` - Gets the DDC capabilities string from the display. Use with `get`. Provides the unparsed string. Device (display) specific feature.
 - `preferredConnectionMode` - Shows preferred connection mode. Available on Apple Silicon Macs for natively connected displays. Use with the `get` operation. Information retrieval feature. Device (display) specific feature.
@@ -279,7 +311,6 @@ Parameters affect how an operation is carried out. Some parameters can be mixed 
 - `layoutProtection` - Display group layout protection. Bool value (`on` or `off`) is accepted. Display group management feature.
 - `uiScaleMatching` - Display group UI scale matching. Bool value (`on` or `off`) is accepted. Display group management feature.
 - `nightShiftValue` - Specifies Night Shift value. Pro feature. A contiguous range of values are accepted. Not a device (display) specific feature.
-- `ambientLight` - Returns the current ambinet light level. Use with get. Pro feature. A contiguous range of values are accepted. Not a device (display) specific feature.
 - `nightShift` - Turns Night Shift on or off. Pro feature. Bool value (`on` or `off`) is accepted. Not a device (display) specific feature.
 - `trueTone` - Turns True Tone on or off. Pro feature. Bool value (`on` or `off`) is accepted. Not a device (display) specific feature.
 - `darkMode` - Turns Dark Mode on or off. Pro feature. Bool value (`on` or `off`) is accepted. Not a device (display) specific feature.
@@ -290,11 +321,12 @@ Parameters affect how an operation is carried out. Some parameters can be mixed 
 - `osdIntegrationNotification` - Turns third party OSD integration app notifications on/off. Bool value (`on` or `off`) is accepted. Not a device (display) specific feature.
 - `appMenu` - Show app menu. Bool value (`on` or `off`) is accepted. Not a device (display) specific feature.
 - `settingsWindow` - Show Settings. Bool value (`on` or `off`) is accepted. Not a device (display) specific feature.
+- `consoleLog` - Show app logs in the console. Bool value (`on` or `off`) is accepted. Not a device (display) specific feature.
 - `reconfigure` - Redetect/reconfigure displays. No value must be specified. Not a device (display) specific feature.
 - `disconnectAllButMain` - Disconnects all displays except the current main display. Pro feature. No value must be specified. Not a device (display) specific feature.
 - `connectAllDisplays` - Connects all displays (even unlisted ones). Pro feature. No value must be specified. Not a device (display) specific feature.
 - `swapIdenticalDisplays` - Swap identical displays. Pro feature. No value must be specified. Not a device (display) specific feature.
-- `resetVMM7100` - Reset VMM7100 HDMI adapter if present. No value must be specified. Not a device (display) specific feature.
+- `resetVMM7100` - Reset VMM7100 HDMI adapter if present. Available on Apple Silicon Macs only. No value must be specified. Not a device (display) specific feature.
 - `restartApp` - Restart app. No value must be specified. Not a device (display) specific feature.
 - `sidecarList` - List Sidecar display names and UUIDs. Information retrieval feature. Not a device (display) specific feature.
 - `sidecarConnected` - Connect a Sidecar display specify Sidecar display's name or UUID using `specifier` Bool value (`on` or `off`) is accepted. Not a device (display) specific feature.
@@ -305,34 +337,35 @@ Parameters affect how an operation is carried out. Some parameters can be mixed 
 
 - `addConfiguration` - Add an additional configuration. Configuration ID needs to be specified, otherwise the first available slot will be used as ID. Used by the following: `stream`, `pip`, `videoFilterWindow`. No value must be specified. Pro feature.
 - `removeConfiguration` - Remove a configuration. Configuration ID needs to be specified. Used by the following: `stream`, `pip`, `videoFilterWindow`. No value must be specified. Pro feature.
-- `freeAspect` - Free aspect ratio. Used by the following: `stream`, `pip`. Bool value (`on` or `off`) is accepted. Pro feature.
-- `integerScaling` - Integer scaling. Used by the following: `stream`, `pip`. Bool value (`on` or `off`) is accepted. Pro feature.
+- `freeAspect` - Free aspect ratio. Used by the following: `stream`, `pip`, `contentStreamWindow`. Bool value (`on` or `off`) is accepted. Pro feature.
+- `integerScaling` - Integer scaling. Used by the following: `stream`, `pip`, `contentStreamWindow`. Bool value (`on` or `off`) is accepted. Pro feature.
 - `directPixelMapping` - Direct (1:1) pixel mapping. Used by the following: `stream`. Bool value (`on` or `off`) is accepted. Pro feature.
-- `rotateBy` - Rotate image. Valid values are `0`, `90`, `180`, `270`. Used by the following: `stream`, `pip`. Specific values must be provided. Pro feature.
-- `flipHorizontal` - Flip horizontally. Used by the following: `stream`, `pip`. Bool value (`on` or `off`) is accepted. Pro feature.
-- `flipVertical` - Flip vertically. Used by the following: `stream`, `pip`. Bool value (`on` or `off`) is accepted. Pro feature.
-- `horizontalLocation` - Horizontal alignment. Used by the following: `stream`. Specific values must be provided. Pro feature. Available values: `left`, `center`, `right`.
-- `verticalLocation` - Vertical alignment. Used by the following: `stream`. Specific values must be provided. Pro feature. Available values: `top`, `center`, `bottom`.
-- `cursorShown` - Show mouse cursor. Used by the following: `stream`, `pip`. Bool value (`on` or `off`) is accepted. Pro feature.
+- `rotateBy` - Rotate image. Valid values are `0`, `90`, `180`, `270`. Used by the following: `stream`, `pip`, `contentStreamWindow`. Specific values must be provided. Pro feature.
+- `flipHorizontal` - Flip horizontally. Used by the following: `stream`, `pip`, `contentStreamWindow`. Bool value (`on` or `off`) is accepted. Pro feature.
+- `flipVertical` - Flip vertically. Used by the following: `stream`, `pip`, `contentStreamWindow`. Bool value (`on` or `off`) is accepted. Pro feature.
+- `horizontalLocation` - Horizontal alignment. Used by the following: `stream`, `contentStreamWindow`. Specific values must be provided. Pro feature. Available values: `left`, `center`, `right`.
+- `verticalLocation` - Vertical alignment. Used by the following: `stream`, `contentStreamWindow`. Specific values must be provided. Pro feature. Available values: `top`, `center`, `bottom`.
+- `cursorShown` - Show mouse cursor. Used by the following: `stream`, `pip`, `contentStreamWindow`. Bool value (`on` or `off`) is accepted. Pro feature.
 - `streamUnderscan` - Stream underscan. Used by the following: `stream`. A contiguous range of values are accepted. Pro feature.
-- `zoom` - Zoom level. Used by the following: `stream`. A contiguous range of values are accepted. Pro feature.
-- `videoFilters` - Video filters. Used by the following: `stream`, `pip`. Bool value (`on` or `off`) is accepted. Pro feature.
-- `renderHDR` - HDR rendering for video filters. Used by the following: `stream`, `pip`. Bool value (`on` or `off`) is accepted. Pro feature.
-- `alpha` - Stream and PIP window alpha (transparency, percentage value expected). Used by the following: `stream`, `pip`, `videoFilterWindow`. A contiguous range of values are accepted. Pro feature.
+- `zoom` - Zoom level. Used by the following: `stream`, `contentStreamWindow`. A contiguous range of values are accepted. Pro feature.
+- `videoFilters` - Video filters. Used by the following: `stream`, `pip`, `contentStreamWindow`. Bool value (`on` or `off`) is accepted. Pro feature.
+- `renderHDR` - HDR rendering for video filters. Used by the following: `stream`, `pip`, `contentStreamWindow`. Bool value (`on` or `off`) is accepted. Pro feature.
+- `alpha` - Stream window alpha (transparency, percentage value expected). Used by the following: `stream`, `pip`, `videoFilterWindow`, `contentStreamWindow`. A contiguous range of values are accepted. Pro feature.
+- `fpsTarget` - Target frame rate for stream capture. Use `0` for unlimited or an integer value from `1` to `200` frames per second. Used by the following: `stream`, `pip`, `videoFilterWindow`, `contentStreamWindow`. A contiguous range of values are accepted. Pro feature.
 - `partial` - Crop image. Used by the following: `stream`, `pip`. Bool value (`on` or `off`) is accepted. Pro feature.
 - `partialOriginX` - Crop window origin X (percentage value, relative to the display size). Used by the following: `stream`, `pip`. A contiguous range of values are accepted. Pro feature.
 - `partialOriginY` - Crop window origin Y (percentage value, relative to the display size). Used by the following: `stream`, `pip`. A contiguous range of values are accepted. Pro feature.
 - `partialWidth` - Crop window width (percentage value, relative to the display size). Used by the following: `stream`, `pip`. A contiguous range of values are accepted. Pro feature.
 - `partialHeight` - Crop window height (percentage value, relative to the display size). Used by the following: `stream`, `pip`. A contiguous range of values are accepted. Pro feature.
 - `resume` - Resume stream on connect. Used by the following: `stream`. Bool value (`on` or `off`) is accepted. Pro feature.
-- `priority` - Window priority. Used by the following: `pip`, `videoFilterWindow`. Specific values must be provided. Pro feature. Available values: `normal`, `topmost`, `absolute`, `absoluteLockScreen`.
-- `unmovable` - Unmovable PIP window. Used by the following: `pip`, `videoFilterWindow`. Bool value (`on` or `off`) is accepted. Pro feature.
-- `clickthrough` - Click-through PIP window. Used by the following: `pip`, `videoFilterWindow`. Bool value (`on` or `off`) is accepted. Pro feature.
-- `showTitlebar` - Show window titlebar. Used by the following: `pip`, `videoFilterWindow`. Bool value (`on` or `off`) is accepted. Pro feature.
-- `showShadow` - Show window shadow (works only when free aspect ratio is enabled). Used by the following: `pip`, `videoFilterWindow`. Bool value (`on` or `off`) is accepted. Pro feature.
+- `priority` - Window priority. Used by the following: `pip`, `videoFilterWindow`, `contentStreamWindow`. Specific values must be provided. Pro feature. Available values: `normal`, `topmost`, `absolute`, `absoluteLockScreen`.
+- `unmovable` - Lock window position. Used by the following: `pip`, `videoFilterWindow`, `contentStreamWindow`. Bool value (`on` or `off`) is accepted. Pro feature.
+- `clickthrough` - Mouse click-through window. Used by the following: `pip`, `videoFilterWindow`, `contentStreamWindow`. Bool value (`on` or `off`) is accepted. Pro feature.
+- `showTitlebar` - Show window titlebar. Used by the following: `pip`, `videoFilterWindow`, `contentStreamWindow`. Bool value (`on` or `off`) is accepted. Pro feature.
+- `showShadow` - Show window shadow. Used by the following: `pip`, `videoFilterWindow`, `contentStreamWindow`. Bool value (`on` or `off`) is accepted. Pro feature.
 - `excludePipWindow` - Exclude PIP window. Used by the following: `pip`. Bool value (`on` or `off`) is accepted. Pro feature.
-- `magnification` - Magnification. Used by the following: `pip`. A contiguous range of values are accepted. Pro feature.
-- `autoStart` - Start automatically. Used by the following: `pip`, `videoFilterWindow`. Bool value (`on` or `off`) is accepted. Pro feature.
+- `magnification` - Magnification. Used by the following: `pip`, `contentStreamWindow`. A contiguous range of values are accepted. Pro feature.
+- `autoStart` - Start automatically. Used by the following: `pip`, `videoFilterWindow`, `contentStreamWindow`. Bool value (`on` or `off`) is accepted. Pro feature.
 - `originX` - Window origin X (percentage value, relative to the target display size). Used by the following: `pip`, `videoFilterWindow`. A contiguous range of values are accepted. Pro feature.
 - `originY` - Window origin Y (percentage value, relative to the target display size, zero is the bottom of the screen). Used by the following: `pip`, `videoFilterWindow`. A contiguous range of values are accepted. Pro feature.
 - `width` - Window width (percentage value, relative to the target display size). Used by the following: `pip`, `videoFilterWindow`. A contiguous range of values are accepted. Pro feature.
