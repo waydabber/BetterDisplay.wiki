@@ -1,5 +1,3 @@
----
-
 > [!IMPORTANT]
 > This wiki contains **legacy documentation that is no longer maintained** and will be phased out.
 >
