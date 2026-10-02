@@ -1,3 +1,10 @@
+> [!IMPORTANT]
+> This **legacy wiki article** is no longer maintained, may contain outdated information and will be phased out.
+>
+> For current information on this topic, please read the **[How does macOS scaling work, and what are HiDPI and LoDPI?](https://betterdisplay.pro/guide/faq/scaling/macos-scaling-hidpi-lodpi/)** article in the **BetterDisplay Guide**.
+
+---
+
 A brief explanation of macOS scaling, LoDPI and HiDPI resolutions.
 
 ## What is LoDPI and HiDPI?

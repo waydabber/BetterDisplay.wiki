@@ -1,3 +1,10 @@
+> [!IMPORTANT]
+> This **legacy wiki article** is no longer maintained, may contain outdated information and will be phased out.
+>
+> For current information on integration and command-line access, please see **[Integration overview](https://betterdisplay.pro/guide/integration/)** and **[CLI reference](https://betterdisplay.pro/guide/integration/cli-reference/)** in the **BetterDisplay Guide**.
+
+---
+
 BetterDisplay provides various app integration options.
 
 > [!NOTE] 

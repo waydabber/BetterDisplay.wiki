@@ -1,3 +1,10 @@
+> [!IMPORTANT]
+> This **legacy wiki article** is no longer maintained, may contain outdated information and will be phased out.
+>
+> For current information on this topic, please read the **[Enable Night Shift for a television](https://betterdisplay.pro/guide/tutorials/enable-night-shift-for-televisions/)** article in the **BetterDisplay Guide**.
+
+---
+
 Night Shift automatically shifts the colors of your display to the warmer end of the color spectrum after dark. [More info on the Night Shift feature in macOS](https://support.apple.com/en-us/102191).
 
 > [!NOTE] 

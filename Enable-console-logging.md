@@ -1,3 +1,10 @@
+> [!IMPORTANT]
+> This **legacy wiki article** is no longer maintained, may contain outdated information and will be phased out.
+>
+> For current information on this topic, please read the **[Enable macOS Console logging](https://betterdisplay.pro/guide/integration/macos-console-logging/)** article in the **BetterDisplay Guide**.
+
+---
+
 If you want to debug what BetterDisplay is doing, you can do so by looking at the log entries created by the app.
 
 > [!NOTE] 

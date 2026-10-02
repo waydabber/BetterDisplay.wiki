@@ -1,3 +1,10 @@
+> [!IMPORTANT]
+> This **legacy wiki article** is no longer maintained, may contain outdated information and will be phased out.
+>
+> For current information on this topic, please read the **[Increase desktop brightness on an XDR or HDR display](https://betterdisplay.pro/guide/tutorials/xdr-and-hdr-brightness-upscaling/)** article in the **BetterDisplay Guide**.
+
+---
+
 The XDR/HDR upscaling feature lets you to increase your display's brightness beyond the standard 100% limit (which corresponds to the maximum SDR - Standard Dynamic Range - brightness of your display).
 
 > [!NOTE] 

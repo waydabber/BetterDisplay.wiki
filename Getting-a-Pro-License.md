@@ -1,3 +1,10 @@
+> [!IMPORTANT]
+> This **legacy wiki article** is no longer maintained, may contain outdated information and will be phased out.
+>
+> For current information on this topic, please read the **[Getting a Pro license](https://betterdisplay.pro/guide/licensing/getting-a-pro-license/)** article in the **BetterDisplay Guide**.
+
+---
+
 Support app development and get extra features by purchasing a BetterDisplay Pro license at the app's official website, <b>[betterdisplay.pro](https://betterdisplay.pro)</b>.
 
 With a Pro license, you’ll get full access to the current main version of the app (and all previous versions if needed for compatibility). Your purchase also includes at least one year of free updates — including any major upgrades released during that time. Best of all, the Pro license is perpetual (not a subscription), so the versions you unlock are yours to keep and use.

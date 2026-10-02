@@ -1,3 +1,10 @@
+> [!IMPORTANT]
+> This **legacy wiki article** is no longer maintained, may contain outdated information and will be phased out.
+>
+> For current information on exporting and importing app settings, please read the **[Startup and Advanced Settings & Privacy](https://betterdisplay.pro/guide/interface-reference/settings/application/startup-and-privacy/#manage-app-settings)** article in the **BetterDisplay Guide**.
+
+---
+
 If you want to keep your app settings safe or clone the installation to an other Mac, you can easily export and import BetterDisplay settings.
 
 > [!NOTE] 

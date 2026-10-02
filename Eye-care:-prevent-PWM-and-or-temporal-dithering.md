@@ -1,3 +1,10 @@
+> [!IMPORTANT]
+> This **legacy wiki article** is no longer maintained, may contain outdated information and will be phased out.
+>
+> For current information on this topic, please read the **[Reduce PWM and temporal dithering](https://betterdisplay.pro/guide/tutorials/reduce-pwm-and-temporal-dithering/)** article in the **BetterDisplay Guide**.
+
+---
+
 Two common issues with computer monitors that cause eye strain for people who are sensitive to high frequency flickering are the following:
 
 - **PWM** is a technique (Pulse Width Modulation) used in some displays to control brightness or achieve a dimming effect. It involves rapidly turning the screen's LED backlight (or for OLED screens, pixels) on and off at a specific high frequency, creating the illusion of different brightness levels.

@@ -1,3 +1,10 @@
+> [!IMPORTANT]
+> This **legacy wiki article** is no longer maintained, may contain outdated information and will be phased out.
+>
+> For current information on this topic, please read the **[Set up a flipped screen for a DIY teleprompter](https://betterdisplay.pro/guide/tutorials/diy-teleprompter-flipped-screen/)** article in the **BetterDisplay Guide**.
+
+---
+
 With BetterDisplay you can use a streamed virtual screen to flip your display. This is especially useful for DIY teleprompter setups. You can use an iPad (Sidecar) as a teleprompter with this as well.
 
 > [!NOTE] 

@@ -1,3 +1,10 @@
+> [!IMPORTANT]
+> This **legacy wiki article** is no longer maintained, may contain outdated information and will be phased out.
+>
+> For current information on this topic, please read the **[Set up a fully scalable HiDPI desktop](https://betterdisplay.pro/guide/tutorials/fully-scalable-hidpi-desktop/)** article in the **BetterDisplay Guide**.
+
+---
+
 BetterDisplay gives you both HiDPI resolutions when it is unavailable and flexible scaling for your displays (so you are not constrained to the 3-6 default resolution option macOS typically offers by default).
 
 > [!NOTE] 

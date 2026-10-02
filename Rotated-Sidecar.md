@@ -1,3 +1,10 @@
+> [!IMPORTANT]
+> This **legacy wiki article** is no longer maintained, may contain outdated information and will be phased out.
+>
+> For current information on this topic, please read the **[Rotate Sidecar into portrait orientation](https://betterdisplay.pro/guide/tutorials/rotated-sidecar/)** article in the **BetterDisplay Guide**.
+
+---
+
 With BetterDisplay you can use a streamed virtual screen to rotate your iPad Sidecar display to achieve portrait Sidecar and scale Sidecar display resolutions beyond the natively available ones.
 
 > [!NOTE] 

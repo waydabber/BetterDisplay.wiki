@@ -1,3 +1,10 @@
+> [!IMPORTANT]
+> This **legacy wiki article** is no longer maintained, may contain outdated information and will be phased out.
+>
+> For current information on this topic, please read the **[Free and Pro features](https://betterdisplay.pro/guide/licensing/free-and-pro-features/)** article in the **BetterDisplay Guide**.
+
+---
+
 This page compares prominent features of [BetterDisplay](https://betterdisplay.pro), [MonitorControl](https://github.com/MonitorControl/MonitorControl), and [m1ddc](https://github.com/waydabber/m1ddc). MonitorControl and m1ddc are free, open-source tools to which BetterDisplay’s developer, [@waydabber](https://github.com/waydabber), also contributes.
 
 The comparison focuses on built-in capabilities rather than every configuration or workflow possible through external tools. BetterDisplay entries describe version 5 unless otherwise noted.

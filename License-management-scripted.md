@@ -1,3 +1,10 @@
+> [!IMPORTANT]
+> This **legacy wiki article** is no longer maintained, may contain outdated information and will be phased out.
+>
+> For current information on this topic, please read the **[Scripted license management](https://betterdisplay.pro/guide/licensing/scripted-management/)** article in the **BetterDisplay Guide**.
+
+---
+
 BetterDisplay Pro supports both manual installation and automated/managed deployment workflows. For corporate environments, license activation and deactivation can be performed non-interactively via command-line scripting, which can be incorporated into MDM/Jamf/Kandji/Intune-style deployment workflows or similar macOS management tools.
 
 ## CLI license management features

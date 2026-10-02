@@ -1,3 +1,10 @@
+> [!IMPORTANT]
+> This **legacy wiki article** is no longer maintained, may contain outdated information and will be phased out.
+>
+> For current information on this topic, please read the **[Use the working part of a damaged screen](https://betterdisplay.pro/guide/tutorials/use-the-working-part-of-a-damaged-screen/)** article in the **BetterDisplay Guide**.
+
+---
+
 With BetterDisplay you can utilize parts of a broken display by blanking out broken areas (practically as long as they are located towards the edge of the display).
 
 > [!NOTE] 
