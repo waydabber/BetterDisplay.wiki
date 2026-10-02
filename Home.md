@@ -1,7 +1,11 @@
-The (seemingly distant) goal of this Wiki is to serve as a User's Guide (once it's complete) which synthesizes all information regarding how to use the app, best practices and FAQs for easy access.
+---
 
-> [!WARNING] 
-> This Wiki is under construction, new contents are added from time to time.
+> [!IMPORTANT]
+> This wiki contains **legacy documentation that is no longer maintained** and will be phased out.
+>
+> For current information on the app interface, tutorials, FAQs, integrations, and licensing, **visit the searchable [BetterDisplay Guide](https://betterdisplay.pro/guide)**.
+
+---
 
 ### Contents
 
