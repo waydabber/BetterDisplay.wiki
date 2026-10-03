@@ -1,7 +1,7 @@
 > [!IMPORTANT]
 > This wiki contains **legacy documentation that is no longer maintained** and will be phased out.
 >
-> For current information on the app interface, tutorials, FAQs, integrations, and licensing, **visit the searchable [BetterDisplay Guide at betterdisplay.pro/guide](https://betterdisplay.pro/guide)**.
+> For current information on the app interface, tutorials, FAQs, integrations, and licensing, **visit the searchable BetterDisplay Guide at [betterdisplay.pro/guide](https://betterdisplay.pro/guide)**.
 
 ---
 
