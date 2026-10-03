@@ -2,6 +2,10 @@
 > This **legacy wiki article** is no longer maintained, may contain outdated information and will be phased out.
 >
 > For current information on Safe Mode and resetting app and display settings, please read the **[How can I reset BetterDisplay if my settings cause a black screen or other problems?](https://betterdisplay.pro/guide/faq/general/reset-app-settings/)** article in the **BetterDisplay Guide**.
+>
+> [Starting the App in Safe Mode](https://betterdisplay.pro/guide/faq/general/reset-app-settings/#try-safe-mode-first)
+> [Return the App To Its Defaults](https://betterdisplay.pro/guide/interface-reference/settings/application/startup-and-privacy/#return-the-app-to-its-defaults)
+> [Reset Display Settings](https://betterdisplay.pro/guide/interface-reference/settings/displays/overview/#reset-display-settings)
 
 ---
 
