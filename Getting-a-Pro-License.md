@@ -7,7 +7,7 @@
 
 Support app development and get extra features by purchasing a BetterDisplay Pro license at the app's official website, <b>[betterdisplay.pro](https://betterdisplay.pro)</b>.
 
-With a Pro license, you’ll get full access to the current main version of the app (and all previous versions if needed for compatibility). Your purchase also includes at least one year of free updates — including any major upgrades released during that time. Best of all, the Pro license is perpetual (not a subscription), so the versions you unlock are yours to keep and use.
+With a Pro license, you get full access to the current major version of the app at the time of purchase, plus all previous versions if needed for compatibility. Purchases made on or after July 1, 2026 include at least two years of free updates, including any major upgrades released during that period (for earlier purchases, the previous minimum of one year applies). Your Pro license is perpetual, with no subscription, so you can keep using every version covered by your license.
 
 <div align="center">
 <a href="https://betterdisplay.pro/#buy"><img width="530" src="https://github.com/waydabber/BetterDisplay/assets/37590873/6a732657-1e72-4b98-91e6-7a56abb716d3"></a>
@@ -84,7 +84,9 @@ For more information on licensing, trial, prices and refund, please read the [Li
 
 ## Licenses and BetterDisplay app versions
 
-A Pro license purchase covers the current major app version, all previous app versions (downgrade for compatibility purposes) + at least one year of free updates, including a major version upgrade.
+Current Pro license purchases cover the current major app version, all previous app versions (downgrade for compatibility purposes) + at least two years of free updates, including a major version upgrade.
+
+For older versions here is the free upgrade policy:
 
 - Pro for v5.x is a free upgrade for users who purchased Pro after January 1, 2025 (all v4.x and some v3.x Pro purchases).
 - Pro for v4.x is a free upgrade for users who purchased Pro after July 15, 2024 (all v3.x purchases).
