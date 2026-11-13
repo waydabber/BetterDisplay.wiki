@@ -1,52 +1,41 @@
 > [!IMPORTANT]
-> This wiki contains **legacy documentation that is no longer maintained** and will be phased out.
+> This GitHub wiki is now retired. The **[BetterDisplay Guide](https://betterdisplay.pro/guide/)** covers app usage and all topics previously covered by the wiki.
 >
-> For current information on the app interface, tutorials, FAQs, integrations, and licensing, **visit the searchable BetterDisplay Guide at [betterdisplay.pro/guide](https://betterdisplay.pro/guide)**.
+> The Guide is available at **[betterdisplay.pro/guide](https://betterdisplay.pro/guide/)**
 
----
+# BetterDisplay Guide
 
-### Contents
+The [BetterDisplay Guide](https://betterdisplay.pro/guide/) is the main documentation for BetterDisplay. It brings together illustrated explanations of the app, practical tutorials, troubleshooting, automation examples and licensing information in one searchable place.
 
-#### HiDPI, scaling
+Whether you want to make text easier to read, adjust brightness, configure several monitors, work with virtual screens or automate your setup, the Guide helps you find the relevant features and understand how to use them. It covers everyday adjustments as well as advanced configuration, with explanations of technical terms along the way.
 
-- [Fully scalable HiDPI desktop](https://github.com/waydabber/BetterDisplay/wiki/Fully-scalable-HiDPI-desktop)
-- [MacOS scaling, HiDPI, LoDPI explanation](https://github.com/waydabber/BetterDisplay/wiki/MacOS-scaling,-HiDPI,-LoDPI-explanation)
+## Explore the Guide
 
-### Brightness and image control
+Use [Search](https://betterdisplay.pro/guide/search/) to look for a feature, setting, technical term or problem. Search covers article titles, headings and content, so you do not need to know which section contains the answer. Try terms such as "HiDPI", "brightness", "Sidecar", "wake" or "license activation".
 
-- [XDR and HDR brightness upscaling (extra brightness)](https://github.com/waydabber/BetterDisplay/wiki/XDR-and-HDR-brightness-upscaling)
-- [Enable Night Shift for televisions](https://github.com/waydabber/BetterDisplay/wiki/Enable-Night-Shift-for-televisions)
-- [Eye care: prevent PWM and/or temporal dithering](https://github.com/waydabber/BetterDisplay/wiki/Eye-care:-prevent-PWM-and-or-temporal-dithering)
+You can also browse the [Guide contents](https://betterdisplay.pro/guide/). Articles link to related explanations, helping you move from a quick answer to a tutorial or detailed reference when you need more information.
 
-#### Streaming/Sidecar
+### Application UI
 
-- [DIY teleprompter flipped screen](https://github.com/waydabber/BetterDisplay/wiki/DIY-teleprompter-flipped-screen)
-- [Rotated Sidecar](https://github.com/waydabber/BetterDisplay/wiki/Rotated-Sidecar)
-- [Salvage parts of a damaged screen by using virtual screen streaming](https://github.com/waydabber/BetterDisplay/wiki/Salvage-parts-of-a-damaged-screen-by-using-virtual-screen-streaming)
+- [App Menu overview](https://betterdisplay.pro/guide/interface-reference/app-menu/) - Learn how to navigate the menu and find everyday display adjustments, controls and shared tools.
+- [Settings overview](https://betterdisplay.pro/guide/interface-reference/settings/) - Understand how to configure displays, groups, keyboard controls and the app's behavior.
 
-### App usage
+### FAQ, Tutorials
 
-- [Integration features, CLI](https://github.com/waydabber/BetterDisplay/wiki/Integration-features,-CLI)
-- [Safe mode, app reset, app removal](https://github.com/waydabber/BetterDisplay/wiki/Safe-mode,-app-reset,-app-removal)
-- [Export and import app settings](https://github.com/waydabber/BetterDisplay/wiki/Export-and-import-app-settings)
-- [Enable console logging](https://github.com/waydabber/BetterDisplay/wiki/Enable-console-logging)
+- [Frequently Asked Questions](https://betterdisplay.pro/guide/faq/) - Find answers and troubleshooting for scaling, image quality, brightness, connections, sleep and wake, audio, virtual screens and more.
+- [Tutorials](https://betterdisplay.pro/guide/tutorials/) - Follow practical setups from preparation through numbered steps, result checks, troubleshooting and undoing changes.
+- [Technical terms](https://betterdisplay.pro/guide/technical-reference/) - Learn what terms such as HiDPI, HDR, DDC, EDID and virtual screen mean, with examples and links to relevant features.
 
-#### Licenses, features
+### Automation and integration
 
-- [Getting a Pro License](https://github.com/waydabber/BetterDisplay/wiki/Getting-a-Pro-License)
-- [List of free and Pro features](https://github.com/waydabber/BetterDisplay/wiki/List-of-free-and-Pro-features)
-- [License management via command line, scripted activation, MDM](https://github.com/waydabber/BetterDisplay/wiki/License-management-scripted)
+- [Integration overview](https://betterdisplay.pro/guide/integration/) - Choose an integration method and learn how to enable access.
+- [CLI reference](https://betterdisplay.pro/guide/integration/cli-reference/) - Look up command syntax, operations and parameters.
+- [CLI examples](https://betterdisplay.pro/guide/integration/cli-examples/) - Build commands for common display tasks and repeatable configurations.
+- [macOS Shortcuts](https://betterdisplay.pro/guide/integration/shortcuts/) - Explore the available actions and examples for automating display controls.
 
-You can browse the available Wiki entries in the `Pages` section as well.
+### Licensing and Pro features
 
-### More resources
-
-- Besides looking at the Wiki entries, you can search for answers under [Discussions](https://github.com/waydabber/BetterDisplay/discussions)
-- Join the app's [Discord server](https://discord.gg/aKe5yCWXSp) and search in it's extensive chat history - most questions have been answered several times over.
-- The app's Discord server has a [forum section](https://discord.com/channels/903276571773771796/1138380220165009499), your questions might be answered there.
-- Regarding development news, take a look at the [dev_news channel](https://discord.com/channels/903276571773771796/1132651313973436517) of the app's Discord server.
-- If you are interested in joining the localization effort (to make the app available in your language), take a look at the [Localization Effort discussion](https://github.com/waydabber/BetterDisplay/discussions/2165)
-- The app's Privacy Policy is available [here](https://github.com/waydabber/BetterDisplay/discussions/1658).
-- Read the License Terms [here](https://github.com/waydabber/BetterDisplay/discussions/739).
-- [Thanks to the early backers of BetterDisplay](https://github.com/waydabber/BetterDisplay/discussions/2703) (then BetterDummy).
-- The latest internal builds are available here: https://github.com/waydabber/BetterDisplay/releases/tag/pre
+- [Licensing overview](https://betterdisplay.pro/guide/licensing/) - Find information about purchases, activation, version coverage and license management.
+- [Getting a Pro license](https://betterdisplay.pro/guide/licensing/getting-a-pro-license/) - Learn how to purchase, activate and transfer a license, and troubleshoot activation.
+- [Free and Pro features](https://betterdisplay.pro/guide/licensing/free-and-pro-features/) - Compare feature availability, including comparisons with MonitorControl and m1ddc.
+- [License terms, refunds and privacy](https://betterdisplay.pro/guide/licensing/terms/) - Read the terms covering personal and business use, upgrades, refunds and privacy.
